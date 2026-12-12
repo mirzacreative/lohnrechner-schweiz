@@ -1,0 +1,358 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: quellensteuer-wallis-2026.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-12-12), link it from index.html and from quellensteuer-kantone.html (Wallis cell), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: this draft follows the site's existing template (quellensteuer-wallis-2026.html) with the same 84.500 CHF example. RATE: 9,0% (Tarif A0) — the expected 9,0% CONFIRMED from the live comparison table: the live Tessin and St. Gallen comparison tables (checked live 2026-12-12) both list Wallis at 9,0% (after Basel-Landschaft 9,0%, before Freiburg 9,5%) with deductions 22'730.50 CHF and netto 61'769.50 CHF — matching this draft's recomputation exactly. Sitemap check 2026-12-12: quellensteuer-wallis-2026.html ABSENT from the live sitemap (St. Gallen present, dated 2026-12-12; Tessin, Thurgau etc. present) — no duplicate. Figures: AHV/IV/EO 4'478.50, ALV 929.50, NBU 1'267.50, BVG 8'450.00, Quellensteuer 7'605.00 (9,0%), total deductions 22'730.50 CHF (26,9%), netto 61'769.50 CHF/year = 4'751.50 CHF/month (13), 5'147.46 CHF (12). All figures recomputed in Python with half-up rounding. The rate is IDENTICAL to Bern/Basel-Stadt/Basel-Landschaft — this post distinguishes Wallis on canton specifics (bilingual Alpine canton in the southwest, Rhone valley, borders France and Italy, capital Sion, cross-border context in general terms only), NOT on the rate, and says so plainly. Labelled simplified/preliminary throughout; no invented Wallis statistics; ESTV disclaimer. Comparison values follow the live Kantonsubersicht table as reproduced in the Tessin/St. Gallen comparison tables.
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quellensteuer Wallis 2026: Was bleibt netto?</title>
+<meta name="description" content="Quellensteuer Wallis 2026: Von 84.500 CHF brutto bleiben 61.770 CHF netto. Abzüge im Detail, Kantonsvergleich mit Bern, Zürich, Genf und Zug.">
+<meta name="keywords" content="quellensteuer wallis 2026, quellensteuer wallis satz, nettolohn wallis 6500, lohnrechner schweiz wallis, quellensteuer kantone vergleich">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="Quellensteuer Wallis 2026: Was bleibt netto?">
+<meta property="og:description" content="Quellensteuer Wallis 2026: Von 84.500 CHF brutto bleiben 61.770 CHF netto. Vereinfachte Richtwerte, Tarif A0, mit Kantonsvergleich.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quellensteuer Wallis 2026: Was bleibt netto?">
+<meta name="twitter:description" content="Quellensteuer Wallis 2026: Von 84.500 CHF brutto bleiben 61.770 CHF netto. Vereinfachte Richtwerte, Tarif A0, mit Kantonsvergleich.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LohnRechner Schweiz",
+  "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+  "inLanguage": "de-CH"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Quellensteuer Wallis 2026: Was bleibt netto?",
+  "inLanguage": "de-CH",
+  "author": {
+    "@type": "Organization",
+    "name": "LohnRechner Schweiz"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LohnRechner Schweiz"
+  },
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "description": "Quellensteuer Wallis 2026: Von 84.500 CHF brutto bleiben 61.770 CHF netto. Abzüge im Detail, Kantonsvergleich mit Bern, Zürich, Genf und Zug.",
+  "mainEntityOfPage": "https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html",
+  "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html#article"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Quellensteuer Wallis",
+      "item": "https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-wallis-2026.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie viel bleibt von 6'500 CHF brutto im Wallis netto übrig?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mit 6'500 CHF im Monat und 13. Monatslohn (84'500 CHF im Jahr), B-Bewilligung, ledig, ohne Kinder und Alter 35 bleiben 61'769.50 CHF netto im Jahr, also 4'751.50 CHF im Monat. Die Abzüge sind AHV/IV/EO 4'478.50 CHF, ALV 929.50 CHF, NBU 1'267.50 CHF, BVG 8'450 CHF und Quellensteuer Wallis 7'605.00 CHF (9,0%, vereinfacht)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie hoch ist der Quellensteuersatz im Wallis 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der vereinfachte Richtwert dieser Website beträgt 9,0% (Tarif A0, ledig, ohne Kinder, Stand Oktober 2026, vorläufig), abgelesen aus der Kantonsübersicht dieser Website und am 12. Dezember 2026 erneut geprüft. Der Satz ist derselbe wie in Bern, Basel-Stadt und Basel-Landschaft; die echten Tarife sind monatsweise nach Lohnhöhe gestaffelt; massgebend sind die offiziellen ESTV-Tarifdokumente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zahlt man im Wallis mehr Quellensteuer als in Zürich?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja — nach den vereinfachten Richtwerten der Kantonsübersicht liegt das Wallis mit 9,0% um 0,5 Prozentpunkte über Zürich (8,5%): Bei gleichem Bruttolohn von 84'500 CHF bleiben im Wallis 61'769.50 CHF netto, in Zürich 62'192.00 CHF — also 422.50 CHF weniger im Jahr."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wer muss im Wallis Quellensteuer zahlen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Personen mit B-Bewilligung und Grenzgänger mit G-Bewilligung. Personen mit C-Bewilligung und Schweizer Pass werden ordentlich besteuert. Entscheidend ist der Aufenthaltsstatus, nicht der Wunsch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sind die Zahlen für das Wallis endgültig?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein — es sind vereinfachte Richtwerte (Tarif A0, ledig, ohne Kinder, Stand Oktober 2026, vorläufig). Die echten Tarife sind monatsweise nach Lohnhöhe gestaffelt. Massgebend sind die offiziellen ESTV-Tarifdokumente und der Steuerbescheid des Kantons Wallis."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html" class="active" aria-current="page">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Quellensteuer Wallis 2026: Was vom Lohn bleibt</h1>
+    <p class="lead">6'500 CHF brutto im Wallis: 4'751.50 CHF netto pro Monat (13. Monatslohn). Das Beispiel: 6.500 CHF/Monat, 13. Monatslohn = 84.500 CHF/Jahr; ledig, ohne Kinder, Tarif A0, Alter 35, Stand Oktober 2026, vorläufig/vereinfacht. AHV/IV/EO 5,3% = 4'478.50 CHF; ALV 1,10% = 929.50 CHF; NBU 1,5% = 1'267.50 CHF; BVG 10% = 8'450 CHF; Quellensteuer Wallis 9,0% = 7'605.00 CHF; Abzüge gesamt 22'730.50 CHF (26,9%); Nettolohn 61'769.50 CHF/Jahr = 4'751.50 CHF/Monat (13), 5'147.46 CHF (12); 73,1% des Bruttolohns. Wichtig vorweg, plain gesagt: Der vereinfachte Satz von 9,0% ist derselbe wie in Bern und in beiden Basel — das Wallis unterscheidet sich in dieser Rechnung nicht durch den Satz, sondern dadurch, dass es der zweisprachige Alpenkanton im Südwesten ist, im Rhonetal, an den Grenzen zu Frankreich und Italien, mit Sitten als Hauptort. Alle Sätze sind vereinfachte Durchschnittswerte (Tarif A0) aus der Kantonsübersicht dieser Website — massgebend sind die offiziellen ESTV-Tarifdokumente.</p>
+  </div>
+</section>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › Quellensteuer Wallis 2026</nav>
+
+  <article class="card prose" aria-labelledby="titel">
+    <h2 id="titel">Die Antwort in Kürze</h2>
+    <p>Mit einem Monatslohn von <strong>6'500 CHF</strong> und 13. Monatslohn — also <strong>84'500 CHF im Jahr</strong> — bleiben im Kanton Wallis <strong>61'769.50 CHF netto im Jahr</strong>, also <strong>4'751.50 CHF im Monat</strong>. Das gilt für eine ledige Person ohne Kinder, Tarif A0, Alter 35, mit B-Bewilligung, nach den vereinfachten Richtwerten dieser Website (Stand Oktober 2026, vorläufig). Die Abzüge sind: AHV/IV/EO 5,3% = 4'478.50 CHF, ALV 1,10% = 929.50 CHF, NBU 1,5% = 1'267.50 CHF, BVG 10% = 8'450 CHF und Quellensteuer Wallis 9,0% = 7'605.00 CHF — zusammen 22'730.50 CHF, also 26,9% des Bruttolohns. Der Satz von 9,0% wurde am 12. Dezember 2026 erneut geprüft: Er steht in der Kantonsübersicht dieser Website, in der Reihenfolge nach Basel-Landschaft (ebenfalls 9,0%) und vor Freiburg (9,5%), und entspricht der Zeile für das Wallis in der live veröffentlichten Vergleichstabelle des Tessin-Beitrags und des St.-Gallen-Beitrags, die die Werte der <a href="quellensteuer-kantone.html">Quellensteuer Kantone</a> wiedergeben. Das Wallis gehört damit zur teureren Hälfte der Kantone: Es teilt sich den Satz von 9,0% mit Bern, Basel-Stadt und Basel-Landschaft, liegt einen halben Prozentpunkt über Zürich, St. Gallen und den anderen 8,5%-Kantonen, einen ganzen Prozentpunkt über dem Tessin und dem Thurgau (8,0%) und 1,5 Prozentpunkte unter Genf (10,5%). Wer den Lohn für einen anderen Kanton oder eine andere Familiensituation schätzen will, nutzt den <a href="index.html">Lohnrechner Schweiz</a>.</p>
+    <p>Dieser Beitrag ist der erste eigene Kantonsbeitrag für das Wallis auf dieser Website: Bislang stand der Walliser Satz nur in der Kantonsübersicht und in den Vergleichstabellen der anderen Kantonsbeiträge — in der St.-Gallen-Tabelle hiess es ausdrücklich, für das Wallis gebe es noch keinen eigenen Beitrag. Das ändert dieser Beitrag, ohne an der Rechnung etwas zu ändern: Das Beispiel, das Modell und die Abzüge ausserhalb der Quellensteuer sind dieselben wie in allen anderen Kantonsbeiträgen, damit die Kantone direkt vergleichbar bleiben. Was sich ändert, ist allein der Satz — und die kantonsspezifische Einordnung, die diesen Beitrag vom Bern- oder Basel-Beitrag unterscheidet, obwohl die Zahlen dort dieselben sind.</p>
+    <h2>Wer zahlt im Wallis Quellensteuer — und wer nicht?</h2>
+    <p>Ob Quellensteuer anfällt, entscheidet der Aufenthaltsstatus, nicht der Wunsch und nicht der Kanton. Die Übersicht auf dieser Website unterscheidet vier Fälle, die auch für das Wallis gelten. Wer eine B-Bewilligung (Aufenthalt) hat, ist quellensteuerpflichtig: Der Arbeitgeber zieht die Steuer direkt vom Lohn ab und überweist sie an den Kanton. Wer eine G-Bewilligung (Grenzgänger) hat — also ausserhalb der Schweiz wohnt und im Wallis arbeitet — ist ebenfalls quellensteuerpflichtig; die Schweiz zieht die Quellensteuer ab, und die definitive Besteuerung richtet sich nach dem Doppelbesteuerungsabkommen mit dem Wohnsitzstaat. Wer eine C-Bewilligung (Niederlassung) hat oder den Schweizer Pass besitzt, wird dagegen ordentlich besteuert: einmal pro Jahr über die Steuererklärung, getrennt an Bund, Kanton, Gemeinde und Kirche. Wer eine C-Bewilligung erhält oder eine Person mit Schweizer Pass oder C-Bewilligung heiratet, wechselt in der Regel in die ordentliche Besteuerung. Umgekehrt kann der Kanton in manchen Fällen auch bei C-Bewilligung eine nachträgliche ordentliche Veranlagung verlangen.</p>
+    <p>Für das Wallis ist der G-Fall in allgemeiner Hinsicht besonders zu beachten: Der Kanton liegt im Südwesten der Schweiz, im Rhonetal, und grenzt an Frankreich und an Italien, sodass Arbeitnehmende aus dem benachbarten Ausland hier arbeiten, ohne im Kanton zu wohnen. Für sie ist die Quellensteuer der erste, aber nicht unbedingt der letzte Steuerabzug auf denselben Lohn — das Doppelbesteuerungsabkommen mit dem Wohnsitzstaat entscheidet, ob die in der Schweiz abgezogene Steuer die endgültige Belastung ist oder im Wohnsitzstaat angerechnet oder erstattet wird. Die Details dazu stehen in der <a href="quellensteuer-kantone.html">Kantonsübersicht</a>; die Zahlen in diesem Beitrag gelten für den Standardfall Tarif A0 mit B-Bewilligung. Dieser Beitrag nennt bewusst keine Walliser Statistiken zu Grenzgängern oder Einwohnerzahlen: Die Rechnung braucht sie nicht, und erfundene Zahlen würden ihr schaden. Was er dagegen klar sagt, ist die sprachliche Besonderheit des Kantons: Das Wallis ist zweisprachig — im Unterwallis wird überwiegend Französisch, im Oberwallis Deutsch gesprochen — und wer hier arbeitet, sollte nicht davon ausgehen, dass eine einzige Sprache überall ausreicht. An der Quellensteuer-Rechnung ändert die Sprache nichts; am Arbeitsalltag kann sie viel ändern.</p>
+    <h2>Die Rechnung Schritt für Schritt: 6'500 CHF im Wallis</h2>
+    <p>Das Beispiel ist dasselbe wie in allen Kantonsbeiträgen dieser Website, damit die Kantone direkt vergleichbar sind: 6'500 CHF im Monat, 13. Monatslohn, also 84'500 CHF im Jahr; ledig, ohne Kinder, Tarif A0, Alter 35. Alle Abzüge werden als vereinfachte, proportionale Richtwerte berechnet — die echten Quellensteuertarife sind monatsweise nach Lohnhöhe gestaffelt, und die BVG-Beiträge steigen mit dem Alter, sodass die echten Werte vom Modell abweichen können. Die Rechnung im Einzelnen:</p>
+    <table>
+      <tr><th>Abzug</th><th>Satz</th><th>Betrag/Jahr</th><th>Erklärung</th></tr>
+      <tr><td>AHV/IV/EO</td><td>5,3%</td><td>4'478.50 CHF</td><td>Alters-, Hinterlassenen-, Invaliden- und Erwerbsersatzversicherung</td></tr>
+      <tr><td>ALV</td><td>1,10%</td><td>929.50 CHF</td><td>Arbeitslosenversicherung</td></tr>
+      <tr><td>NBU</td><td>1,5%</td><td>1'267.50 CHF</td><td>Nichtberufsunfallversicherung</td></tr>
+      <tr><td>BVG</td><td>10%</td><td>8'450 CHF</td><td>Berufliche Vorsorge (Pensionskasse), vereinfachter Satz</td></tr>
+      <tr><td><strong>Quellensteuer Wallis</strong></td><td><strong>9,0%</strong></td><td><strong>7'605.00 CHF</strong></td><td>Vereinfachter Durchschnittswert, Tarif A0, Stand Oktober 2026</td></tr>
+      <tr><td><strong>Abzüge gesamt</strong></td><td><strong>26,9%</strong></td><td><strong>22'730.50 CHF</strong></td><td>Summe aller Abzüge</td></tr>
+      <tr><td><strong>Nettolohn</strong></td><td><strong>73,1%</strong></td><td><strong>61'769.50 CHF</strong></td><td>84'500 − 22'730.50 = 61'769.50 CHF/Jahr</td></tr>
+    </table>
+    <p>Auf den Monat umgerechnet sind das 4'751.50 CHF bei 13 Monatslöhnen und 5'147.46 CHF, wenn derselbe Jahresnettolohn auf 12 Monate verteilt wird. Der Unterschied ist nur eine Frage der Verteilung, nicht der Höhe: Mit 13. Monatslohn kommt im Dezember (oder je nach Regelung im November) ein zusätzlicher Monatslohn dazu, der in der 12er-Rechnung schon in jedem Monat steckt. Wer zwei Stellenangebote vergleicht, sollte deshalb immer den Jahresnettolohn vergleichen und fragen, ob ein 13. Monatslohn vereinbart ist — ein Angebot mit 6'500 CHF und 13. Monatslohn ist in diesem Modell 4'751.50 CHF netto im Jahr mehr wert als dasselbe Monatsgehalt ohne 13. Monatslohn, also genau ein zusätzlicher Monatslohn netto. Wie der Rechner im Detail funktioniert, erklärt unsere Seite <a href="lohnrechner-schweiz-erklaert.html">Lohnrechner Schweiz erklärt</a>.</p>
+    <p>Ein Blick auf die Zusammensetzung lohnt sich, weil er zeigt, wo das Geld hingeht: Von den 22'730.50 CHF Abzügen sind 15'125.50 CHF Sozial- und Vorsorgeabzüge, die in jedem Kanton dieses Modells gleich sind, und nur 7'605.00 CHF sind Quellensteuer. Wer also den Kanton wechselt, wechselt nur den kleineren Teil der Abzüge — die Sozialabzüge bleiben. Das ist auch der Grund, warum die Spannweite zwischen den Kantonen, so beträchtlich sie in Franken aussieht, in Prozent des Lohns bescheiden bleibt: Zwischen dem günstigsten und dem teuersten Kanton liegen 3,0 Prozentpunkte Quellensteuer, also rund 3'800 CHF im Jahr bei diesem Lohn. Umgekehrt heisst das: Wer den Nettolohn verbessern will, sollte zuerst auf den Bruttolohn, den 13. Monatslohn und die Pensionskasse schauen — und erst dann auf den Kanton.</p>
+    <h2>Wallis im Vergleich: Zürich, Bern, Genf, Zug, Uri und Jura</h2>
+    <p>Der gleiche Bruttolohn — 6'500 CHF im Monat, 13. Monatslohn, 84'500 CHF im Jahr — ergibt je nach Kanton einen deutlich anderen Nettolohn. Alle Werte sind vereinfachte Richtwerte nach demselben Modell (Tarif A0, ledig, ohne Kinder, Stand Oktober 2026, vorläufig); nur der Quellensteuersatz ändert sich:</p>
+    <table>
+      <tr><th>Kanton</th><th>Quellensteuer (vereinfacht)</th><th>Abzüge gesamt</th><th>Netto/Jahr</th><th>Netto/Monat (13.)</th></tr>
+      <tr><td>Zug</td><td>6,0%</td><td>20'195.50 CHF</td><td>64'304.50 CHF</td><td><strong>4'946.50 CHF</strong></td></tr>
+      <tr><td>Schwyz</td><td>6,0%</td><td>20'195.50 CHF</td><td>64'304.50 CHF</td><td><strong>4'946.50 CHF</strong></td></tr>
+      <tr><td>Nidwalden</td><td>6,5%</td><td>20'618.00 CHF</td><td>63'882.00 CHF</td><td><strong>4'914.00 CHF</strong></td></tr>
+      <tr><td>Obwalden</td><td>6,5%</td><td>20'618.00 CHF</td><td>63'882.00 CHF</td><td><strong>4'914.00 CHF</strong></td></tr>
+      <tr><td><strong>Uri</strong></td><td><strong>7,0%</strong></td><td><strong>21'040.50 CHF</strong></td><td><strong>63'459.50 CHF</strong></td><td><strong>4'881.50 CHF</strong></td></tr>
+      <tr><td><strong>Appenzell I.Rh.</strong></td><td><strong>7,0%</strong></td><td><strong>21'040.50 CHF</strong></td><td><strong>63'459.50 CHF</strong></td><td><strong>4'881.50 CHF</strong></td></tr>
+      <tr><td>Appenzell A.Rh.</td><td>7,5%</td><td>21'463.00 CHF</td><td>63'037.00 CHF</td><td><strong>4'849.00 CHF</strong></td></tr>
+      <tr><td>Graubünden</td><td>7,5%</td><td>21'463.00 CHF</td><td>63'037.00 CHF</td><td><strong>4'849.00 CHF</strong></td></tr>
+      <tr><td>Thurgau</td><td>8,0%</td><td>21'885.50 CHF</td><td>62'614.50 CHF</td><td><strong>4'816.50 CHF</strong></td></tr>
+      <tr><td>Tessin</td><td>8,0%</td><td>21'885.50 CHF</td><td>62'614.50 CHF</td><td><strong>4'816.50 CHF</strong></td></tr>
+      <tr><td>Aargau</td><td>8,5%</td><td>22'308.00 CHF</td><td>62'192.00 CHF</td><td><strong>4'784.00 CHF</strong></td></tr>
+      <tr><td>Luzern</td><td>8,5%</td><td>22'308.00 CHF</td><td>62'192.00 CHF</td><td><strong>4'784.00 CHF</strong></td></tr>
+      <tr><td>Zürich</td><td>8,5%</td><td>22'308.00 CHF</td><td>62'192.00 CHF</td><td><strong>4'784.00 CHF</strong></td></tr>
+      <tr><td>Glarus</td><td>8,5%</td><td>22'308.00 CHF</td><td>62'192.00 CHF</td><td><strong>4'784.00 CHF</strong></td></tr>
+      <tr><td><strong>Schaffhausen</strong></td><td><strong>8,5%</strong></td><td><strong>22'308.00 CHF</strong></td><td><strong>62'192.00 CHF</strong></td><td><strong>4'784.00 CHF</strong></td></tr>
+      <tr><td>St. Gallen</td><td>8,5%</td><td>22'308.00 CHF</td><td>62'192.00 CHF</td><td><strong>4'784.00 CHF</strong></td></tr>
+      <tr><td>Bern</td><td>9,0%</td><td>22'730.50 CHF</td><td>61'769.50 CHF</td><td><strong>4'751.50 CHF</strong></td></tr>
+      <tr><td>Basel-Stadt</td><td>9,0%</td><td>22'730.50 CHF</td><td>61'769.50 CHF</td><td><strong>4'751.50 CHF</strong></td></tr>
+      <tr><td>Basel-Landschaft</td><td>9,0%</td><td>22'730.50 CHF</td><td>61'769.50 CHF</td><td><strong>4'751.50 CHF</strong></td></tr>
+      <tr><td><strong>Wallis</strong></td><td><strong>9,0%</strong></td><td><strong>22'730.50 CHF</strong></td><td><strong>61'769.50 CHF</strong></td><td><strong>4'751.50 CHF</strong></td></tr>
+      <tr><td>Freiburg</td><td>9,5%</td><td>23'153.00 CHF</td><td>61'347.00 CHF</td><td><strong>4'719.00 CHF</strong></td></tr>
+      <tr><td>Solothurn</td><td>9,5%</td><td>23'153.00 CHF</td><td>61'347.00 CHF</td><td><strong>4'719.00 CHF</strong></td></tr>
+      <tr><td>Jura</td><td>10,0%</td><td>23'575.50 CHF</td><td>60'924.50 CHF</td><td><strong>4'686.50 CHF</strong></td></tr>
+      <tr><td>Waadt</td><td>10,0%</td><td>23'575.50 CHF</td><td>60'924.50 CHF</td><td><strong>4'686.50 CHF</strong></td></tr>
+      <tr><td>Neuenburg</td><td>10,0%</td><td>23'575.50 CHF</td><td>60'924.50 CHF</td><td><strong>4'686.50 CHF</strong></td></tr>
+      <tr><td>Genf</td><td>10,5%</td><td>23'998.00 CHF</td><td>60'502.00 CHF</td><td><strong>4'654.00 CHF</strong></td></tr>
+    </table>
+    <p>Die Spannweite ist beträchtlich: Zwischen Zug (64'304.50 CHF) und Genf (60'502.00 CHF) liegen 3'802.50 CHF netto im Jahr — fast 320 CHF im Monat — bei exakt demselben Bruttolohn. Das Wallis liegt mit 61'769.50 CHF in der teureren Hälfte des Feldes, 2'535.00 CHF unter Zug und 1'267.50 CHF über Genf. Gegenüber Zürich und St. Gallen (62'192.00 CHF) bleiben 422.50 CHF weniger im Jahr — genau ein halber Prozentpunkt Quellensteuer auf 84'500 CHF. Gegenüber dem Tessin und dem Thurgau (62'614.50 CHF) sind es 845.00 CHF weniger — genau ein ganzer Prozentpunkt. Gegenüber Bern, Basel-Stadt und Basel-Landschaft besteht kein Unterschied: Alle vier Kantone teilen sich den vereinfachten Satz von 9,0%. Die Tendenz, die auch die Kantonsübersicht festhält, gilt weiterhin: Die Zentralschweiz (Zug, Schwyz, Nidwalden, Obwalden) und Appenzell Innerrhoden liegen am tiefsten; Genf, Waadt, Neuenburg und Jura am höchsten. Wer zwischen zwei Kantonen wählt, sollte den Unterschied aber nicht überschätzen: Wohnkosten, Wegzeiten und der 13. Monatslohn wiegen in der Praxis oft schwerer als ein halber Prozentpunkt Quellensteuer. Die Einzelbeiträge zu den Kantonen an beiden Enden der Skala sind die zu <a href="quellensteuer-zuerich-2026.html">Zürich</a>, <a href="quellensteuer-bern-2026.html">Bern</a>, <a href="quellensteuer-genf-2026.html">Genf</a>, <a href="quellensteuer-zug-2026.html">Zug</a>, <a href="quellensteuer-schwyz-2026.html">Schwyz</a>, <a href="quellensteuer-appenzell-ausserrhoden-2026.html">Appenzell Ausserrhoden</a>, <a href="quellensteuer-appenzell-innerrhoden-2026.html">Appenzell Innerrhoden</a>, <a href="quellensteuer-waadt-2026.html">Waadt</a>, <a href="quellensteuer-neuenburg-2026.html">Neuenburg</a> und <a href="quellensteuer-jura-2026.html">Jura</a> sowie die Beiträge zu <a href="quellensteuer-graubuenden-2026.html">Graubünden</a>, <a href="quellensteuer-thurgau-2026.html">Thurgau</a>, <a href="quellensteuer-tessin-2026.html">Tessin</a> und <a href="quellensteuer-st-gallen-2026.html">St. Gallen</a>.</p>
+    <h2>Was das Wallis von Bern unterscheidet — und was nicht</h2>
+    <p>Weil Satz und Rechnung identisch sind, lohnt es sich, plain zu sagen, worin sich die beiden Kantone in diesem Beitrag unterscheiden — und worin nicht. Nicht unterscheiden sie sich in einem einzigen Franken dieser Rechnung: 7'605.00 CHF Quellensteuer, 22'730.50 CHF Abzüge gesamt, 61'769.50 CHF netto — alle drei Zahlen sind in Bern und im Wallis dieselben, weil das Modell nur den Satz variiert und der Satz derselbe ist. Wer also ein Angebot im Wallis mit einem Angebot in Bern vergleicht, vergleicht mit dieser Rechnung zwei gleiche Nettolöhne und muss die Entscheidung an allem anderen festmachen: am Arbeitsort selbst, an der Sprache, an den Wegen und an den Wohnkosten. Unterscheiden tun sich die Kantone in ihrer Lage und Sprache: Das Wallis ist der zweisprachige Alpenkanton im Südwesten, im Rhonetal zwischen hohen Bergen, mit Sitten als Hauptort und mit Grenzen zu Frankreich und Italien; Bern liegt im Mittelland und ist der Hauptstadtkanton, deutschsprachig mit einem französischsprachigen Teil im Berner Jura. Für Arbeitnehmende aus Frankreich oder Italien, oder mit Französisch als Arbeitssprache, kann das Wallis der naheliegendere Arbeitsort sein, ohne dass sich an der Quellensteuer-Rechnung etwas ändert — im Unterwallis wird Französisch gesprochen, und die Nähe zur französischen Grenze prägt den Arbeitsmarkt in allgemeiner Hinsicht. Auch die Grenzgänger-Situation ist im Wallis in allgemeiner Hinsicht zu beachten: Wer ausserhalb der Schweiz wohnt und im Wallis arbeitet, pendelt über eine Staatsgrenze, nicht nur über eine Kantonsgrenze, und sollte das Doppelbesteuerungsabkommen prüfen — die in der Schweiz abgezogene Quellensteuer ist dann nicht zwingend die endgültige Steuerlast. Dieser Beitrag behauptet darüber hinaus nichts: keine Zahlen zu Grenzgängern, keine Ranglisten zu Löhnen oder Mieten, keine Walliser Besonderheiten, die nicht aus der Kantonsübersicht dieser Website stammen. Wer mehr über das Wallis als Arbeitsort wissen will, braucht dafür andere Quellen als eine Quellensteuer-Tabelle — und sollte sie auch benutzen.</p>
+    <p>Der Vergleich mit Bern zeigt auch, warum die Kantonsreihe dieser Website mehr ist als eine Tabelle mit 26 Zeilen: Jeder Kanton bekommt denselben Rechenweg, aber eine eigene Einordnung, und erst die Einordnung macht aus dem Satz eine Entscheidungshilfe. Ein Satz von 9,0% sagt nichts darüber aus, ob ein Arbeitsort passt; er sagt nur, wie viel von 84'500 CHF nach den vereinfachten Richtwerten übrig bleibt. Ob das Wallis oder Bern der bessere Arbeitsort ist, hängt von der Stelle, der Sprache, dem Weg und dem Leben ausserhalb der Arbeit ab — und von nichts, was in dieser Tabelle steht. Die Tabelle ist der Anfang der Entscheidung, nicht ihr Ende.</p>
+    <h2>Andere Löhne im Wallis: 5'500 bis 9'000 CHF</h2>
+    <p>Die gleiche Rechnung — AHV 5,3%, ALV 1,10%, NBU 1,5%, BVG 10%, Quellensteuer Wallis 9,0%, alles vereinfachte Richtwerte — für andere Monatslöhne mit 13. Monatslohn:</p>
+    <table>
+      <tr><th>Brutto/Monat</th><th>Brutto/Jahr</th><th>Abzüge gesamt</th><th>Netto/Jahr</th><th>Netto/Monat (13.)</th></tr>
+      <tr><td>5'500 CHF</td><td>71'500 CHF</td><td>19'233.50 CHF</td><td>52'266.50 CHF</td><td><strong>4'020.50 CHF</strong></td></tr>
+      <tr><td>6'500 CHF</td><td>84'500 CHF</td><td>22'730.50 CHF</td><td>61'769.50 CHF</td><td><strong>4'751.50 CHF</strong></td></tr>
+      <tr><td>7'500 CHF</td><td>97'500 CHF</td><td>26'227.50 CHF</td><td>71'272.50 CHF</td><td><strong>5'482.50 CHF</strong></td></tr>
+      <tr><td>9'000 CHF</td><td>117'000 CHF</td><td>31'473.00 CHF</td><td>85'527.00 CHF</td><td><strong>6'579.00 CHF</strong></td></tr>
+    </table>
+    <p>Weil alle Abzüge in diesem vereinfachten Modell proportional zum Lohn sind, bleibt der Nettoanteil konstant bei 73,1%: Von 5'500 CHF brutto bleiben 4'020.50 CHF, von 9'000 CHF brutto bleiben 6'579.00 CHF. In der Realität ist der Verlauf nicht ganz so glatt: Die echten Quellensteuertarife sind progressiv gestaffelt, und die BVG-Beiträge steigen mit dem Alter. Bei einer Lohnerhöhung von 6'500 auf 7'500 CHF im Monat — also 13'000 CHF mehr brutto im Jahr — bleiben nach diesem Modell 9'503.00 CHF netto übrig, also rund 73% der Erhöhung. Wer sein Gehalt verhandelt, sollte deshalb nicht nur auf den Bruttobetrag schauen, sondern auch auf den 13. Monatslohn, auf Spesen und auf die Pensionskasse: Ein besserer Vorsorgeplan oder ein 13. Monatslohn, wo es ihn noch nicht gibt, kann mehr wert sein als ein paar hundert Franken mehr Bruttolohn. Wie der Schweizer Lohnrechner im Detail funktioniert, erklärt unsere Seite <a href="lohnrechner-schweiz-erklaert.html">Lohnrechner Schweiz erklärt</a>.</p>
+    <p>Die Proportionalität hat eine praktische Folge für Verhandlungen: Jeder Franken mehr brutto ist nach diesem Modell 73,1 Rappen mehr netto wert, egal ob die Erhöhung klein oder gross ist. Das macht die Verhandlung berechenbar — 500 CHF mehr im Monat sind 6'500 CHF mehr brutto im Jahr und 4'751.50 CHF mehr netto, also genau ein zusätzlicher Monatslohn netto im Jahr —, aber es ist eben auch nur das Modell. In der Realität, mit gestaffelten Tarifen und altersabhängigen BVG-Sätzen, kann der Wert einer Erhöhung leicht davon abweichen, nach oben oder nach unten. Wer den genauen Wert für seine Situation braucht, rechnet mit dem <a href="index.html">Lohnrechner</a> und mit den offiziellen ESTV-Tarifdokumenten, nicht mit dieser Tabelle allein.</p>
+    <h2>Verheiratet oder mit Kindern: So sinkt die Quellensteuer</h2>
+    <p>Alle Zahlen in diesem Beitrag gelten für Tarif A0 — ledig, ohne Kinder. Wer verheiratet ist oder Kinder hat, zahlt in der Regel deutlich weniger Quellensteuer: Die Tarife B (verheiratet, Alleinverdiener) und C (verheiratet, Doppelverdiener) sowie die Kinderabzüge senken den Quellensteuersatz spürbar. Im Wallis kann der Unterschied zwischen Tarif A0 und einem Familientarif mehrere hundert Franken im Monat betragen. Wichtig ist dabei die Reihenfolge: Zuerst bestimmt der Tarif, welcher Prozentsatz auf den Lohn angewendet wird, und erst dann wird gerechnet. Wer seinen Tarif nicht kennt, sollte ihn beim Arbeitgeber oder beim kantonalen Steueramt erfragen, statt mit dem A0-Satz zu rechnen und sich zu wundern, warum die Lohnabrechnung anders aussieht. Auch die Kirchensteuer spielt eine Rolle: Wer kirchensteuerpflichtig ist, zahlt je nach Kanton und Konfession einen Zuschlag, der in den vereinfachten Richtwerten dieser Website nicht enthalten ist. Die Tarife mit Kindern — etwa A1, B1 und so weiter — senken die Belastung pro Kind weiter. Für eine Schätzung mit Familientarif ist der <a href="index.html">Lohnrechner</a> der bessere Ausgangspunkt als diese A0-Tabelle, und massgebend bleiben in jedem Fall die offiziellen ESTV-Tarifdokumente des Kantons Wallis.</p>
+    <p>Gerade bei Familientarifen zeigt sich, warum der A0-Satz nur ein Ausgangspunkt ist: Zwei Personen mit demselben Bruttolohn von 84'500 CHF können, je nach Tarif, Nettolöhne haben, die um mehrere tausend Franken im Jahr auseinanderliegen — und keine von beiden hat "falsch" gerechnet. Der Unterschied liegt nicht in der Rechnung, sondern in der Ausgangslage, und wer seinen eigenen Fall schätzen will, muss mit seinem eigenen Tarif rechnen. Die A0-Tabelle ist dafür da, Kantone zu vergleichen; der eigene Lohn braucht den eigenen Tarif. Wer das verwechselt, vergleicht Äpfel mit Birnen und wundert sich über die Differenz.</p>
+    <h2>Wohnen in einem anderen Kanton, arbeiten im Wallis</h2>
+    <p>Die Quellensteuer richtet sich nach dem Arbeitskanton, nicht nach dem Wohnkanton: Wer im Wallis arbeitet, dessen Arbeitgeber zieht die Walliser Quellensteuer ab — auch dann, wenn die Person in einem anderen Kanton wohnt. Das ist der Grund, warum dieser Beitrag für mehr Menschen relevant ist als nur für die Einwohnerinnen und Einwohner des Kantons. Umgekehrt gilt dasselbe: Wer im Wallis wohnt, aber in Zürich arbeitet, unterliegt der Zürcher Quellensteuer. Bei einem Wechsel des Arbeitskantons mitten im Jahr ändert sich der Abzug ab dem Monat des Wechsels; die Monate davor bleiben nach dem alten Kanton abgerechnet. Wer im Ausland wohnt und im Wallis arbeitet, hat eine G-Bewilligung und sollte zusätzlich das Doppelbesteuerungsabkommen prüfen: Die in der Schweiz abgezogene Quellensteuer ist dann nicht zwingend die endgültige Steuerlast, sondern wird im Wohnsitzstaat angerechnet oder erstattet, je nach Abkommen und Verfahren. Diese Website kann das Abkommen nicht im Einzelnen abbilden — massgebend sind die ESTV-Dokumente und, im Zweifel, eine Auskunft des Steueramts. Was der Beitrag aber sicher sagen kann: Der vereinfachte Satz von 9,0% ist der Ausgangspunkt für die Schätzung, nicht das Endergebnis einer grenzüberschreitenden Steuererklärung.</p>
+    <h2>Fazit</h2>
+    <p>Von 84'500 CHF brutto im Jahr bleiben im Wallis 61'769.50 CHF netto — 4'751.50 CHF im Monat bei 13 Monatslöhnen, nach den vereinfachten Richtwerten (Tarif A0, ledig, ohne Kinder, Stand Oktober 2026). Der Quellensteuersatz von 9,0% liegt in der teureren Hälfte der Schweiz: gleichauf mit Bern, Basel-Stadt und Basel-Landschaft, einen halben Prozentpunkt über Zürich und St. Gallen, einen ganzen Prozentpunkt über dem Tessin und dem Thurgau — und 1,5 Prozentpunkte unter Genf. Wer im Wallis arbeitet — ob mit B- oder G-Bewilligung —, kann mit dieser Rechnung in wenigen Minuten prüfen, ob die eigene Lohnabrechnung plausibel ist, und wer ein Angebot aus einem anderen Kanton vergleicht, sieht sofort, wie viel des Unterschieds auf die Quellensteuer zurückgeht und wie viel auf alles andere: auf den Arbeitsort im Rhonetal, auf die Zweisprachigkeit, auf die Wege und auf die Wohnkosten. Für die endgültigen Zahlen bleiben die offiziellen ESTV-Tarifdokumente und der Steuerbescheid massgebend; für die schnelle, vergleichbare Schätzung ist der <a href="index.html">Lohnrechner Schweiz</a> da, und die <a href="quellensteuer-kantone.html">Kantonsübersicht</a> zeigt alle 26 Kantone im Überblick — jetzt, mit diesem Beitrag, auch das Wallis im Einzelnen.</p>
+  </article>
+
+  <section class="card faq">
+    <h2>Häufige Fragen zur Quellensteuer Wallis 2026</h2>
+    <details>
+      <summary>Wie viel bleibt von 6'500 CHF brutto im Wallis netto übrig?</summary>
+      <p>Mit 6'500 CHF im Monat und 13. Monatslohn (84'500 CHF im Jahr), B-Bewilligung, ledig, ohne Kinder und Alter 35 bleiben 61'769.50 CHF netto im Jahr, also 4'751.50 CHF im Monat. Die Abzüge sind AHV/IV/EO 4'478.50 CHF, ALV 929.50 CHF, NBU 1'267.50 CHF, BVG 8'450 CHF und Quellensteuer Wallis 7'605.00 CHF (9,0%, vereinfacht).</p>
+    </details>
+    <details>
+      <summary>Wie hoch ist der Quellensteuersatz im Wallis 2026?</summary>
+      <p>Der vereinfachte Richtwert dieser Website beträgt 9,0% (Tarif A0, ledig, ohne Kinder, Stand Oktober 2026, vorläufig), abgelesen aus der Kantonsübersicht dieser Website und am 12. Dezember 2026 erneut geprüft — in der live veröffentlichten Vergleichstabelle des Tessin- und des St.-Gallen-Beitrags steht das Wallis mit 9,0% nach Basel-Landschaft (ebenfalls 9,0%) und vor Freiburg (9,5%). Die echten Tarife sind monatsweise nach Lohnhöhe gestaffelt; massgebend sind die offiziellen ESTV-Tarifdokumente.</p>
+    </details>
+    <details>
+      <summary>Zahlt man im Wallis mehr Quellensteuer als in Zürich?</summary>
+      <p>Ja: Nach den vereinfachten Richtwerten der Kantonsübersicht liegt das Wallis mit 9,0% um 0,5 Prozentpunkte über Zürich (8,5%). Bei gleichem Bruttolohn von 84'500 CHF bleiben im Wallis 61'769.50 CHF netto im Jahr, in Zürich 62'192.00 CHF — also 422.50 CHF weniger. Die Beiträge zu <a href="quellensteuer-zuerich-2026.html">Zürich</a> und <a href="quellensteuer-bern-2026.html">Bern</a> zeigen dieselbe Rechnung mit den jeweiligen Sätzen; Bern teilt sich den Satz von 9,0% mit dem Wallis.</p>
+    </details>
+    <details>
+      <summary>Wer muss im Wallis Quellensteuer zahlen?</summary>
+      <p>Personen mit B-Bewilligung und Grenzgänger mit G-Bewilligung. Personen mit C-Bewilligung und Schweizer Pass werden ordentlich besteuert. Entscheidend ist der Aufenthaltsstatus, nicht der Wunsch. Details stehen in der <a href="quellensteuer-kantone.html">Kantonsübersicht</a>.</p>
+    </details>
+    <details>
+      <summary>Sind die Zahlen für das Wallis endgültig?</summary>
+      <p>Nein — es sind vereinfachte Richtwerte (Tarif A0, ledig, ohne Kinder, Stand Oktober 2026, vorläufig). Die echten Tarife sind monatsweise nach Lohnhöhe gestaffelt. Massgebend sind die offiziellen ESTV-Tarifdokumente und der Steuerbescheid des Kantons Wallis.</p>
+    </details>
+  </section>
+</main>
+
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
