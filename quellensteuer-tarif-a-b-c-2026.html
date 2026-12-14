@@ -1,0 +1,315 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: quellensteuer-tarif-a-b-c-2026.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-12-14), link it from index.html and from quellensteuer-kantone.html (Tarife section), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: cloned from the site's Dec 12 draft quellensteuer-wallis-2026.html (same template/nav/footer). Topic: Quellensteuer Tarif A0/B0 und Kinder-Tarife erklaert 2026 (all 26 cantons already have posts). Facts ONLY from the live quellensteuer-kantone.html (fetched 2026-12-14): A0 = ledige ohne Kinder, Standardtarif; B0 = verheiratet, Partner nicht erwerbstaetig, deutlich tiefer als A0; A1/B1 etc. sinken pro Kind weiter; Kirchensteuer = Zuschlag je nach Kanton/Konfession; Tarife kantonal unterschiedlich, echte Tarife monatsweise nach Lohnhoehe gestaffelt; B-/G-Bewilligung quellensteuerpflichtig, C-Bewilligung/Schweizer Pass ordentliche Besteuerung. NO B0/C percentages invented anywhere. Worked example: same 84.500 CHF gross, A0 Richtwerte from the kantone table only: Zug 6,0% = 5.070,00 CHF/Jahr (390,00/Monat bei 13); Zuerich 8,5% = 7.182,50 (552,50); Waadt 10,0% = 8.450,00 (650,00); differences Waadt-Zug 3.380,00, Zuerich-Zug 2.112,50, Waadt-Zuerich 1.267,50 — Quellensteuer amount ONLY, labelled simplified/preliminary Richtwerte (Stand Oktober 2026), not official tariffs, no netto claimed. All figures recomputed in Python (Decimal, half-up).
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quellensteuer Tarif A0, B0 & Kinder 2026 erklärt</title>
+<meta name="description" content="Quellensteuer Tarif A0, B0 und Kinder 2026 erklärt: Wer welchen Tarif hat, warum B0 tiefer liegt und was 84.500 CHF brutto in Zug, Zürich und Waadt kosten.">
+<meta name="keywords" content="quellensteuer tarif a0 b0 2026, quellensteuer tarif kinder, tarif a1 b1 quellensteuer, quellensteuer verheiratet b0, quellensteuer kirchensteuer zuschlag">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="Quellensteuer Tarif A0, B0 & Kinder 2026 erklärt">
+<meta property="og:description" content="Tarif A0, B0 und Kinder-Tarife der Quellensteuer 2026 erklärt — mit 84.500 CHF Beispiel für Zug, Zürich und Waadt. Vereinfachte Richtwerte, keine offiziellen Tarife.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quellensteuer Tarif A0, B0 & Kinder 2026 erklärt">
+<meta name="twitter:description" content="Tarif A0, B0 und Kinder-Tarife der Quellensteuer 2026 erklärt — mit 84.500 CHF Beispiel für Zug, Zürich und Waadt. Vereinfachte Richtwerte, keine offiziellen Tarife.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LohnRechner Schweiz",
+  "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+  "inLanguage": "de-CH"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Quellensteuer Tarif A0, B0 & Kinder 2026 erklärt",
+  "inLanguage": "de-CH",
+  "author": {
+    "@type": "Organization",
+    "name": "LohnRechner Schweiz"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LohnRechner Schweiz"
+  },
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "description": "Quellensteuer Tarif A0, B0 und Kinder 2026 erklärt: Wer welchen Tarif hat, warum B0 tiefer liegt und was 84.500 CHF brutto in Zug, Zürich und Waadt kosten.",
+  "mainEntityOfPage": "https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html",
+  "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html#article"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Quellensteuer Tarif A0, B0 und Kinder",
+      "item": "https://mirzacreative.github.io/lohnrechner-schweiz/quellensteuer-tarif-a-b-c-2026.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was bedeutet Tarif A0 bei der Quellensteuer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tarif A0 ist der Standardtarif für Ledige ohne Kinder. Die vereinfachten Richtwerte in der Kantonsübersicht dieser Website — zum Beispiel Zug 6,0%, Zürich 8,5% und Waadt 10,0% — gelten für diesen Tarif. Die echten Tarife sind kantonal unterschiedlich und monatsweise nach Lohnhöhe gestaffelt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was bedeutet Tarif B0 und warum ist er tiefer als A0?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tarif B0 gilt für Verheiratete, deren Partnerin oder Partner nicht erwerbstätig ist, und liegt deutlich tiefer als A0. Einen festen B0-Prozentsatz nennt diese Website bewusst nicht: Die echten Tarife sind kantonal unterschiedlich und nach Lohnhöhe gestaffelt, massgebend sind die offiziellen ESTV-Tarifdokumente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was bedeuten A1, B1 und die weiteren Kinder-Tarife?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Zahl im Tarifcode steht für die Kinder: A1, B1 und die weiteren Stufen senken die Quellensteuer pro Kind weiter. Wie viel das in Franken ausmacht, hängt vom Kanton, vom Lohn und von der Familiensituation ab und steht in den offiziellen Tarifen, nicht in den vereinfachten Richtwerten dieser Website."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kommt zur Quellensteuer noch Kirchensteuer dazu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wer kirchensteuerpflichtig ist, zahlt je nach Kanton und Konfession einen Zuschlag. Dieser Zuschlag ist in den vereinfachten A0-Richtwerten der Kantonsübersicht nicht enthalten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viel Quellensteuer kosten 84.500 CHF brutto in Zug, Zürich und Waadt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nur die Quellensteuer, nach den vereinfachten A0-Richtwerten (Stand Oktober 2026, vorläufig): Zug 6,0% = 5.070,00 CHF im Jahr, Zürich 8,5% = 7.182,50 CHF und Waadt 10,0% = 8.450,00 CHF. Das sind Richtwerte für den Vergleich, keine offiziellen Tarife und kein Nettolohn."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="quellensteuer-tarif-a-b-c-2026.html" class="active" aria-current="page">Quellensteuer Tarif A0/B0</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Quellensteuer Tarif A0, B0 &amp; Kinder 2026 erklärt</h1>
+    <p class="lead">Der Tarifcode auf der Lohnabrechnung entscheidet mit, wie viel Quellensteuer vom Lohn abgezogen wird — und er ist keine Kleinigkeit: <strong>Tarif A0</strong> ist der Standard für Ledige ohne Kinder, <strong>Tarif B0</strong> für Verheiratete mit nicht erwerbstätiger Partnerin oder nicht erwerbstätigem Partner liegt <strong>deutlich tiefer</strong>, und mit jedem Kind — A1, B1 und so weiter — sinkt die Belastung weiter. Dazu kommt je nach Kanton und Konfession ein Kirchensteuer-Zuschlag, und die Tarife sind kantonal unterschiedlich. Dieser Beitrag erklärt die Codes Schritt für Schritt, mit denselben Fakten wie unsere <a href="quellensteuer-kantone.html">Kantonsübersicht</a>, und rechnet ein einziges Beispiel durch: <strong>84.500 CHF brutto</strong> (6.500 CHF im Monat, 13. Monatslohn) kosten nach den vereinfachten A0-Richtwerten dieser Website in Zug 5.070,00 CHF Quellensteuer im Jahr, in Zürich 7.182,50 CHF und in der Waadt 8.450,00 CHF. Das sind vereinfachte, vorläufige Richtwerte (Stand Oktober 2026) für den Vergleich — keine offiziellen Tarife und kein Nettolohn. Für B0 und die Kinder-Tarife nennt dieser Beitrag bewusst keine Prozentsätze: Die echten Tarife sind monatsweise nach Lohnhöhe gestaffelt und stehen in den offiziellen ESTV-Tarifdokumenten.</p>
+  </div>
+</section>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › Quellensteuer Tarif A0, B0 und Kinder 2026</nav>
+
+  <article class="card prose" aria-labelledby="titel">
+    <h2 id="titel">Die Antwort in Kürze</h2>
+    <p>Die Quellensteuer-Tarife sind <strong>kantonal unterschiedlich</strong> und zusätzlich nach persönlicher Situation gestaffelt — genau dafür steht der Tarifcode. <strong>Tarif A0</strong> gilt für Ledige ohne Kinder und ist der Standardtarif für Alleinstehende. <strong>Tarif B0</strong> gilt für Verheiratete, deren Partnerin oder Partner nicht erwerbstätig ist, und liegt <strong>deutlich tiefer als A0</strong>. Die <strong>Tarife mit Kindern</strong> — zum Beispiel A1, B1 und die weiteren Stufen — senken die Belastung <strong>pro Kind weiter</strong>. Wer <strong>kirchensteuerpflichtig</strong> ist, zahlt je nach Kanton und Konfession einen <strong>Zuschlag</strong>. Mehr sagt der Code nicht, und mehr behauptet auch dieser Beitrag nicht: Er nennt keine B0-Prozentsätze und keine Frankenbeträge für Kinder-Tarife, weil die echten Tarife monatsweise nach Lohnhöhe gestaffelt sind — wer mehr verdient, zahlt prozentual mehr — und weil sie von Kanton zu Kanton anders ausfallen. Was sich dagegen sauber rechnen lässt, ist der Vergleich im Standardtarif A0: Bei <strong>84.500 CHF brutto im Jahr</strong> beträgt die Quellensteuer nach den vereinfachten Richtwerten der <a href="quellensteuer-kantone.html">Kantonsübersicht</a> in <strong>Zug 5.070,00 CHF</strong> (6,0%), in <strong>Zürich 7.182,50 CHF</strong> (8,5%) und in der <strong>Waadt 8.450,00 CHF</strong> (10,0%). Zwischen Zug und Waadt liegen damit 3.380,00 CHF im Jahr — bei exakt demselben Bruttolohn und demselben Tarif, nur der Kanton ist ein anderer. Wer den eigenen Lohn schätzen will, nutzt den <a href="index.html">Lohnrechner Schweiz</a>; wer die Codes verstehen will, liest hier weiter.</p>
+    <p>Warum ein eigener Beitrag zu den Tarifcodes, wo doch jeder der 26 Kantone auf dieser Website schon einen eigenen Beitrag hat? Weil die Kantonsbeiträge alle mit demselben Standardfall rechnen — ledig, ohne Kinder, Tarif A0 —, damit die Kantone direkt vergleichbar bleiben. Für alle, die nicht in diesen Standardfall fallen, fehlt dort die Einordnung: Verheiratete mit nicht erwerbstätiger Partnerin oder nicht erwerbstätigem Partner, Eltern und Kirchensteuerpflichtige sehen auf ihrer Lohnabrechnung einen anderen Code und einen anderen Abzug, ohne dass die Kantonsbeiträge erklären, warum. Dieser Beitrag schliesst diese Lücke, ohne an den Zahlen der Kantonsbeiträge etwas zu ändern: Er erklärt, was A0, B0 und die Kinder-Stufen bedeuten, warum B0 tiefer liegt, wo der Kirchensteuer-Zuschlag herkommt und warum ein fester Prozentsatz für B0 oder für ein Kind unseriös wäre. Die Reihenfolge ist bewusst so gewählt: zuerst der Code, dann das Rechenbeispiel, dann die Grenzen der Richtwerte. Wer nur die Zahl für den eigenen Kanton braucht, findet sie in der Kantonsübersicht; wer verstehen will, warum die eigene Zahl von der Tabelle abweicht, findet hier die Gründe.</p>
+    <h2>Wer zahlt Quellensteuer — und wer nicht?</h2>
+    <p>Bevor der Tarifcode eine Rolle spielt, entscheidet der Aufenthaltsstatus, ob überhaupt Quellensteuer anfällt — nicht der Wunsch und nicht der Kanton. Die Quellensteuer ist eine vereinfachte Form der Einkommensbesteuerung: Der Arbeitgeber zieht sie direkt vom Lohn ab und überweist sie an den Kanton, «an der Quelle» eben. Wer quellensteuerpflichtig ist, füllt in der Regel keine Steuererklärung aus; die Steuer ist mit dem Lohnabzug abgegolten. Das Gegenmodell ist die ordentliche Besteuerung: Einmal pro Jahr deklarieren Sie Einkommen und Vermögen in der Steuererklärung, und die Steuer fliesst getrennt an Bund, Kanton, Gemeinde und Kirche. Konkret gilt nach der Übersicht dieser Website: Wer eine <strong>B-Bewilligung</strong> (Aufenthalt) hat, ist quellensteuerpflichtig — das gilt für die meisten ausländischen Arbeitnehmenden mit Jahresaufenthalt. Wer eine <strong>G-Bewilligung</strong> (Grenzgänger) hat, ist ebenfalls quellensteuerpflichtig; die Schweiz zieht die Quellensteuer ab, und die definitive Besteuerung richtet sich nach dem Doppelbesteuerungsabkommen mit dem Wohnsitzstaat. Wer eine <strong>C-Bewilligung</strong> (Niederlassung) hat, wird ordentlich besteuert wie Schweizerinnen und Schweizer, und wer den <strong>Schweizer Pass</strong> besitzt, wird immer ordentlich besteuert. Wer eine C-Bewilligung erhält oder eine Person mit Schweizer Pass beziehungsweise C-Bewilligung heiratet, wechselt in der Regel in die ordentliche Besteuerung; umgekehrt kann der Kanton in manchen Fällen auch bei C-Bewilligung eine nachträgliche ordentliche Veranlagung verlangen. Erst wenn feststeht, dass Quellensteuer anfällt, stellt sich die nächste Frage — und das ist die nach dem Tarifcode.</p>
+    <p>Diese Reihenfolge ist wichtig, weil sie zwei verschiedene Fragen trennt, die im Alltag oft vermischt werden. Die erste Frage — Quellensteuer oder ordentliche Besteuerung? — hängt am Aufenthaltsstatus und lässt sich nicht wählen. Die zweite Frage — welcher Tarifcode? — hängt an der persönlichen Situation: ledig oder verheiratet, Partnerin oder Partner erwerbstätig oder nicht, Kinder oder keine, kirchensteuerpflichtig oder nicht. Wer den Code auf der eigenen Lohnabrechnung prüfen will, muss deshalb zuerst wissen, ob die Quellensteuer überhaupt das richtige System ist, und erst dann, ob der Code zur eigenen Situation passt. Ein falscher Code ist kein Rechenfehler des Arbeitgebers im engeren Sinn, sondern oft eine veraltete Ausgangslage: Heirat, ein Kind, der Wegfall oder die Aufnahme einer Erwerbstätigkeit der Partnerin oder des Partners — all das verändert die Situation, auf die der Code zugeschnitten ist. Die Details zu den Bewilligungen stehen in der <a href="quellensteuer-kantone.html">Kantonsübersicht</a>; dieser Beitrag bleibt bei den Codes selbst.</p>
+    <h2>Tarif A0: der Standard für Ledige ohne Kinder</h2>
+    <p><strong>Tarif A0</strong> ist der Standardtarif für Alleinstehende: ledig, ohne Kinder. Das «A» steht für die Gruppe der Ledigen, die «0» für null Kinder. Alle vereinfachten Richtwerte in der Kantonsübersicht dieser Website — die Prozentwerte pro Kanton, Stand Oktober 2026, vorläufig — sind A0-Werte: Sie zeigen, welcher Anteil des Bruttolohns bei einer ledigen Person ohne Kinder ungefähr als Quellensteuer abgezogen wird, als vereinfachter Durchschnittswert pro Kanton. Der Rechner dieser Website verwendet solche Durchschnittswerte, damit Sie in Sekunden eine realistische Schätzung erhalten; die echten Tarife sind dagegen monatsweise nach Lohnhöhe gestaffelt. Für den Kantonsvergleich ist A0 der richtige Massstab, weil er die persönliche Situation konstant hält und nur den Kanton variiert: Derselbe Bruttolohn, derselbe Code, drei Kantone — der Unterschied ist dann reine Kantonssache. Für den eigenen Lohn ist A0 dagegen nur dann der richtige Ausgangspunkt, wenn die eigene Situation auch wirklich «ledig, ohne Kinder» ist. Wer verheiratet ist oder Kinder hat und mit dem A0-Wert rechnet, überschätzt die eigene Quellensteuer systematisch — nicht um einen Rundungsbetrag, sondern, wie die Kantonsübersicht zum B0-Tarif sagt, deutlich.</p>
+    <p>Ein Beispiel macht den A0-Vergleich konkret, bevor die anderen Codes ins Spiel kommen. Der Bruttolohn ist derselbe wie in allen Kantonsbeiträgen dieser Website: 6.500 CHF im Monat mit 13. Monatslohn, also 84.500 CHF im Jahr. Gerechnet wird hier nur die Quellensteuer, nichts anderes — keine Sozialabzüge, kein Nettolohn. In Zug, mit dem tiefsten Richtwert der Übersicht, sind es 6,0% von 84.500 CHF, also 5.070,00 CHF im Jahr oder 390,00 CHF pro Monatslohn. In Zürich sind es 8,5%, also 7.182,50 CHF im Jahr oder 552,50 CHF pro Monatslohn. In der Waadt sind es 10,0%, also 8.450,00 CHF im Jahr oder 650,00 CHF pro Monatslohn. Alle drei Werte sind vereinfachte, vorläufige Richtwerte für Tarif A0, keine offiziellen Tarife. Die Einzelbeiträge zu <a href="quellensteuer-zug-2026.html">Zug</a>, <a href="quellensteuer-zuerich-2026.html">Zürich</a> und <a href="quellensteuer-waadt-2026.html">Waadt</a> zeigen dieselbe Rechnung mit allen Abzügen und dem Nettolohn; hier geht es nur um die Quellensteuer selbst und darum, was der Code mit ihr macht.</p>
+    <table>
+      <tr><th>Kanton (Tarif A0)</th><th>Richtwert</th><th>Quellensteuer/Jahr bei 84.500 CHF</th><th>Pro Monatslohn (13.)</th></tr>
+      <tr><td>Zug</td><td>6,0%</td><td>5.070,00 CHF</td><td>390,00 CHF</td></tr>
+      <tr><td>Zürich</td><td>8,5%</td><td>7.182,50 CHF</td><td>552,50 CHF</td></tr>
+      <tr><td>Waadt</td><td>10,0%</td><td>8.450,00 CHF</td><td>650,00 CHF</td></tr>
+    </table>
+    <p>Die Unterschiede sind beträchtlich: Zwischen Zürich und Zug liegen 2.112,50 CHF im Jahr, zwischen Waadt und Zürich 1.267,50 CHF und zwischen Waadt und Zug 3.380,00 CHF — fast ein halber Monatslohn Quellensteuer Unterschied, bei identischem Brutto und identischem Code. Der Grund steht in der Kantonsübersicht: Der Steuerfuss, also der kantonale und kommunale Steueransatz, prägt auch die Quellensteuer-Tarife, und die Unterschiede zwischen den Kantonen sind erheblich. Wer zwischen zwei Arbeitsorten in verschiedenen Kantonen wählt, sollte diesen Unterschied kennen, ihn aber auch nicht überschätzen: Er betrifft nur die Quellensteuer, nicht die Sozialabzüge, und Wohnkosten, Wegzeiten und der 13. Monatslohn wiegen in der Praxis oft schwerer. Und er ist nur die halbe Geschichte — die andere Hälfte ist der Code, denn dieselbe Person mit B0 statt A0 zahlt im selben Kanton deutlich weniger, ohne dass sich am Bruttolohn oder am Arbeitsort etwas ändert.</p>
+    <h2>Tarif B0: verheiratet, Partner nicht erwerbstätig — deutlich tiefer</h2>
+    <p><strong>Tarif B0</strong> gilt für Verheiratete, deren Partnerin oder Partner <strong>nicht erwerbstätig</strong> ist — und er liegt, so die Kantonsübersicht dieser Website, <strong>deutlich tiefer als A0</strong>. Die «0» bedeutet auch hier: keine Kinder. Der Gedanke dahinter lässt sich ohne einen einzigen Prozentsatz erklären: Ein Haushalt, in dem eine Person den Lohn für zwei erwachsene Personen verdient, wird im Tarif nicht so behandelt wie eine alleinstehende Person mit demselben Lohn. Deshalb ist B0 kein kleiner Rabatt auf A0, sondern ein eigener, deutlich tieferer Tarif. Wie viel tiefer, sagt dieser Beitrag bewusst nicht in Prozent oder Franken — und das ist keine Auslassung, sondern die ehrliche Antwort: Die echten Tarife sind kantonal unterschiedlich und monatsweise nach Lohnhöhe gestaffelt, sodass ein einziger B0-Prozentsatz für die ganze Schweiz schlicht falsch wäre. Wer eine Zahl braucht, findet sie in den offiziellen ESTV-Tarifdokumenten des eigenen Kantons, für den eigenen Monatslohn; wer eine Schätzung braucht, nutzt den <a href="index.html">Lohnrechner</a> mit der eigenen Familiensituation, statt den A0-Richtwert zu übernehmen und sich über die Differenz zu wundern.</p>
+    <p>Praktisch heisst das: Zwei Personen mit demselben Bruttolohn von 84.500 CHF im selben Kanton können Nettolöhne haben, die weit auseinanderliegen — die eine ledig im Tarif A0, die andere verheiratet mit nicht erwerbstätiger Partnerin oder nicht erwerbstätigem Partner im Tarif B0 —, und keine von beiden hat falsch gerechnet. Der Unterschied liegt nicht in der Rechnung, sondern in der Ausgangslage, und genau deshalb ist der Code auf der Lohnabrechnung der erste Blick, wenn die eigene Zahl von einer Tabelle abweicht. Umgekehrt gilt dieselbe Logik bei Veränderungen: Nimmt die Partnerin oder der Partner eine Erwerbstätigkeit auf, ist die Ausgangslage des B0-Tarifs nicht mehr dieselbe; heiratet eine Person mit B-Bewilligung eine Person mit Schweizer Pass oder C-Bewilligung, wechselt sie in der Regel gleich ganz in die ordentliche Besteuerung. In beiden Fällen ist der richtige Schritt derselbe: die veränderte Situation dem Arbeitgeber melden und den Code prüfen lassen, statt mit einem veralteten Tarif weiterzurechnen. Dieser Beitrag kann den eigenen Code nicht bestimmen — er kann nur erklären, wofür die Codes stehen, damit die Prüfung mit den richtigen Begriffen stattfindet.</p>
+    <h2>Kinder-Tarife A1, B1 und weiter: pro Kind sinkt die Belastung</h2>
+    <p>Die Zahl im Tarifcode zählt die Kinder: <strong>A1, B1 und die weiteren Stufen</strong> sind die Tarife mit Kindern, und <strong>pro Kind sinkt die Belastung weiter</strong>. Das gilt in beiden Gruppen: Eine ledige Person mit einem Kind fällt nicht unter A0, sondern unter die entsprechende Kinder-Stufe der A-Gruppe; eine verheiratete Person mit nicht erwerbstätiger Partnerin oder nicht erwerbstätigem Partner und Kindern fällt unter die Kinder-Stufen der B-Gruppe, also B1 und weiter. Auch hier nennt dieser Beitrag keine Frankenbeträge pro Kind, aus demselben Grund wie bei B0: Die echten Tarife sind kantonal unterschiedlich und nach Lohnhöhe gestaffelt, sodass der Wert einer Kinder-Stufe vom Kanton und vom Monatslohn abhängt. Was sich dagegen sicher sagen lässt, ist die Richtung und die Reihenfolge: A0 ist der höchste der hier besprochenen Ausgangspunkte, B0 liegt deutlich darunter, und jede Kinder-Stufe senkt die Belastung weiter. Wer also mit dem A0-Richtwert der Kantonsübersicht rechnet, obwohl Kinder im Haushalt leben, rechnet mit dem falschen Code und überschätzt die Quellensteuer — umso mehr, je mehr Kinder es sind.</p>
+    <p>Für Familien ist der Code deshalb kein Detail, sondern der grösste einzelne Hebel in der Quellensteuer-Rechnung, grösser als der Unterschied zwischen vielen Kantonen. Das Beispiel oben zeigt, wie viel allein der Kanton ausmacht: 3.380,00 CHF im Jahr zwischen Zug und Waadt bei 84.500 CHF brutto im Tarif A0. Der Wechsel von A0 zu einem Familien-Tarif mit Kindern wirkt in die andere Richtung und, nach der Einordnung der Kantonsübersicht, deutlich — auch wenn dieser Beitrag den Betrag offenlässt, weil er nur aus den offiziellen Tarifen des eigenen Kantons kommen kann. Wer ein Kind bekommt, sollte deshalb nicht nur an die Familienzulagen denken, sondern auch an den Tarifcode: Die veränderte Situation gehört dem Arbeitgeber gemeldet, damit der Abzug ab dem richtigen Monat mit dem richtigen Code läuft. Und wer zwei Stellenangebote in verschiedenen Kantonen vergleicht, sollte den Vergleich mit dem eigenen Code führen — mit B1 statt A0 sieht die Rangliste der Kantone in Franken anders aus als in der A0-Tabelle, auch wenn die Reihenfolge der Kantone dieselbe bleibt.</p>
+    <h2>Kirchensteuer: der Zuschlag obendrauf</h2>
+    <p>Wer <strong>kirchensteuerpflichtig</strong> ist, zahlt je nach Kanton und Konfession einen <strong>Zuschlag</strong> zur Quellensteuer. Dieser Zuschlag ist in den vereinfachten A0-Richtwerten der Kantonsübersicht nicht enthalten: Die Werte für Zug, Zürich und Waadt im Beispiel oben sind Quellensteuer ohne Kirchensteuer. Das ist der dritte Grund — neben B0 und den Kinder-Stufen —, warum die eigene Lohnabrechnung von der Tabelle abweichen kann, diesmal nach oben statt nach unten. Wie hoch der Zuschlag ist, hängt vom Kanton und von der Konfession ab; einen schweizweiten Wert gibt es nicht, und dieser Beitrag erfindet keinen. Wer kirchensteuerpflichtig ist und die eigene Abrechnung prüft, sollte den Zuschlag als eigene Zeile erwarten und ihn nicht mit einem falschen Tarifcode verwechseln: Code und Zuschlag sind zwei verschiedene Dinge, die beide auf derselben Lohnabrechnung stehen können. In der ordentlichen Besteuerung fliesst die Kirchensteuer übrigens als eigener Teil an die Kirche, getrennt von Bund, Kanton und Gemeinde — im Quellensteuer-System wird sie dagegen über den Zuschlag im Lohnabzug mit erledigt.</p>
+    <h2>Kanton und Code zusammen denken</h2>
+    <p>Die beiden Hebel — Kanton und Tarifcode — wirken gleichzeitig, und wer nur einen von beiden betrachtet, versteht die eigene Zahl nur halb. Der Kanton bestimmt, in welcher Grössenordnung die Tarife liegen: Die A0-Richtwerte der Übersicht reichen von 6,0% in Zug bis 10,0% in der Waadt und darüber hinaus, und diese Spannweite ist, wie die Kantonsübersicht sagt, erheblich. Der Code bestimmt, welcher Tarif innerhalb des Kantons gilt: A0 als Standard, B0 deutlich tiefer, Kinder-Stufen noch tiefer, Kirchensteuer als Zuschlag obendrauf. Für den Vergleich von Arbeitsorten heisst das: Erst den eigenen Code festlegen, dann die Kantone vergleichen — nicht umgekehrt. Für die Prüfung der eigenen Lohnabrechnung heisst es: Erst den Code auf der Abrechnung mit der eigenen Situation abgleichen — ledig oder verheiratet, Partnerin oder Partner erwerbstätig oder nicht, Kinder, Kirchensteuer —, dann erst die Zahl mit einer Tabelle vergleichen. Und für alle Zahlen gilt die Einschränkung, die auch über der Kantonsübersicht steht: Die Richtwerte sind vereinfachte Durchschnittswerte, Stand Oktober 2026, vorläufig; die echten Tarife sind monatsweise nach Lohnhöhe gestaffelt, und wer mehr verdient, zahlt prozentual mehr. Massgebend sind die offiziellen ESTV-Tarifdokumente und, im Zweifel, eine Auskunft des kantonalen Steueramts.</p>
+    <p>Ein letzter Punkt zur Einordnung, weil er in den Kantonsbeiträgen immer wieder auftaucht: Alle 26 Kantone haben auf dieser Website inzwischen einen eigenen Beitrag, vom <a href="quellensteuer-zug-2026.html">Zug</a>-Beitrag am tiefen Ende bis zu den Beiträgen für <a href="quellensteuer-waadt-2026.html">Waadt</a> und die anderen Kantone am hohen Ende, und alle rechnen mit demselben A0-Standardfall. Dieser Beitrag ersetzt keinen davon; er ergänzt sie um die Dimension, die in der A0-Rechnung konstant gehalten wird. Wer im Wallis arbeitet und verheiratet ist, liest den <a href="quellensteuer-wallis-2026.html">Wallis-Beitrag</a> für den Kanton und diesen Beitrag für den Code — und weiss danach, warum die eigene Quellensteuer tiefer liegt als die A0-Zahl im Wallis-Beitrag, ohne dass eine der beiden Zahlen falsch wäre. Genau dafür ist die Trennung da: Der Kantonsbeitrag beantwortet «wie viel in diesem Kanton?», dieser Beitrag beantwortet «warum bei mir anders?».</p>
+    <h2>Fazit</h2>
+    <p>Der Tarifcode ist die Kurzform der eigenen Situation: <strong>A0</strong> für Ledige ohne Kinder, <strong>B0</strong> für Verheiratete mit nicht erwerbstätiger Partnerin oder nicht erwerbstätigem Partner und deutlich tiefer als A0, <strong>A1, B1 und weiter</strong> mit sinkender Belastung pro Kind, plus <strong>Kirchensteuer-Zuschlag</strong> je nach Kanton und Konfession für Kirchensteuerpflichtige. Die Tarife sind kantonal unterschiedlich und echt monatsweise nach Lohnhöhe gestaffelt; die vereinfachten A0-Richtwerte dieser Website — bei 84.500 CHF brutto 5.070,00 CHF Quellensteuer in Zug, 7.182,50 CHF in Zürich und 8.450,00 CHF in der Waadt, Stand Oktober 2026, vorläufig — sind Vergleichswerte, keine offiziellen Tarife. Für B0 und die Kinder-Tarife gibt es bewusst keine Prozentsätze in diesem Beitrag: Sie stehen in den offiziellen ESTV-Tarifdokumenten des eigenen Kantons. Wer die eigene Lohnabrechnung prüfen will, gleicht zuerst den Code mit der eigenen Situation ab, meldet Veränderungen dem Arbeitgeber und rechnet dann mit dem <a href="index.html">Lohnrechner Schweiz</a> und der <a href="quellensteuer-kantone.html">Kantonsübersicht</a> weiter.</p>
+  </article>
+
+  <section class="card faq">
+    <h2>Häufige Fragen zu Tarif A0, B0 und Kinder-Tarifen 2026</h2>
+    <details>
+      <summary>Was bedeutet Tarif A0 bei der Quellensteuer?</summary>
+      <p>Tarif A0 ist der Standardtarif für Ledige ohne Kinder. Die vereinfachten Richtwerte in der Kantonsübersicht dieser Website — zum Beispiel Zug 6,0%, Zürich 8,5% und Waadt 10,0% — gelten für diesen Tarif. Die echten Tarife sind kantonal unterschiedlich und monatsweise nach Lohnhöhe gestaffelt.</p>
+    </details>
+    <details>
+      <summary>Was bedeutet Tarif B0 und warum ist er tiefer als A0?</summary>
+      <p>Tarif B0 gilt für Verheiratete, deren Partnerin oder Partner nicht erwerbstätig ist, und liegt deutlich tiefer als A0. Einen festen B0-Prozentsatz nennt diese Website bewusst nicht: Die echten Tarife sind kantonal unterschiedlich und nach Lohnhöhe gestaffelt, massgebend sind die offiziellen ESTV-Tarifdokumente.</p>
+    </details>
+    <details>
+      <summary>Was bedeuten A1, B1 und die weiteren Kinder-Tarife?</summary>
+      <p>Die Zahl im Tarifcode steht für die Kinder: A1, B1 und die weiteren Stufen senken die Quellensteuer pro Kind weiter. Wie viel das in Franken ausmacht, hängt vom Kanton, vom Lohn und von der Familiensituation ab und steht in den offiziellen Tarifen, nicht in den vereinfachten Richtwerten dieser Website.</p>
+    </details>
+    <details>
+      <summary>Kommt zur Quellensteuer noch Kirchensteuer dazu?</summary>
+      <p>Wer kirchensteuerpflichtig ist, zahlt je nach Kanton und Konfession einen Zuschlag. Dieser Zuschlag ist in den vereinfachten A0-Richtwerten der Kantonsübersicht nicht enthalten.</p>
+    </details>
+    <details>
+      <summary>Wie viel Quellensteuer kosten 84.500 CHF brutto in Zug, Zürich und Waadt?</summary>
+      <p>Nur die Quellensteuer, nach den vereinfachten A0-Richtwerten (Stand Oktober 2026, vorläufig): Zug 6,0% = 5.070,00 CHF im Jahr, Zürich 8,5% = 7.182,50 CHF und Waadt 10,0% = 8.450,00 CHF. Das sind Richtwerte für den Vergleich, keine offiziellen Tarife und kein Nettolohn.</p>
+    </details>
+  </section>
+</main>
+
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
