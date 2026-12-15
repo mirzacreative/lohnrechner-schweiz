@@ -1,0 +1,326 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: 13-monatslohn-schweiz-netto.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-12-15), link it from index.html (homepage guides section), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: cloned from the site's Dec 14 draft 13-monatslohn-schweiz-netto.html (same template/nav/footer). Topic: 13. Monatslohn Schweiz netto berechnen 2026. Figures ONLY from site-published rates/example as used in the gehaltsrechner/bruttolohn-netto posts: AHV/IV/EO 5,3%, ALV 1,10% up to 148'200 CHF, NBU ca. 1,5%, BVG age-dependent (no fixed rate claimed), example 7'000 CHF x 13 = 91'000 CHF. Recomputed in Python (Decimal, half-up): AHV 4'823.00/yr (371.00/payment), ALV 1'001.00 (77.00), NBU 1'365.00 (105.00), subtotal 7,9% = 7'189.00, netto before BVG/tax 83'811.00/yr = 6'447.00 per payment = 6'984.25 monthly equivalent; 91'000/12 = 7'583.33 gross monthly equivalent; 7'000 x 12 = 84'000. Labelled simplified model throughout; no invented rates, no tax amount claimed. Links: bruttolohn-netto.html, gehaltsrechner-schweiz.html, quellensteuer-kantone.html, 13-monatslohn-schweiz-netto.html (yesterday), homepage calculator.
+  Keyword basis: gap hypothesis (13th-salary angle; no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>13. Monatslohn Schweiz: netto berechnen 2026</title>
+<meta name="description" content="13. Monatslohn Schweiz 2026: So rechnen Sie 7'000 CHF mal 13 netto — AHV, ALV, NBU und BVG erklärt, mit Monatsbudget und Vergleich zu 12 Zahlungen.">
+<meta name="keywords" content="13. monatslohn schweiz netto, 13 monatslohn berechnen 2026, monatslohn mal 13 netto, jahreslohn schweiz 13 zahlungen, ahv alv nbu bvg abzuege">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="13. Monatslohn Schweiz: netto berechnen 2026">
+<meta property="og:description" content="13. Monatslohn Schweiz 2026 netto berechnen: 7'000 CHF mal 13 = 91'000 CHF, Abzüge AHV, ALV und NBU Schritt für Schritt, plus Monatsbudget statt Dezember-Bonus.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="13. Monatslohn Schweiz: netto berechnen 2026">
+<meta name="twitter:description" content="13. Monatslohn Schweiz 2026 netto berechnen: 7'000 CHF mal 13 = 91'000 CHF, Abzüge AHV, ALV und NBU Schritt für Schritt, plus Monatsbudget statt Dezember-Bonus.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LohnRechner Schweiz",
+  "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+  "inLanguage": "de-CH"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "13. Monatslohn Schweiz: netto berechnen 2026",
+  "inLanguage": "de-CH",
+  "author": {
+    "@type": "Organization",
+    "name": "LohnRechner Schweiz"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LohnRechner Schweiz"
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "description": "13. Monatslohn Schweiz 2026: So rechnen Sie 7'000 CHF mal 13 netto — AHV, ALV, NBU und BVG erklärt, mit Monatsbudget und Vergleich zu 12 Zahlungen.",
+  "mainEntityOfPage": "https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html",
+  "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html#article"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "13. Monatslohn Schweiz netto",
+      "item": "https://mirzacreative.github.io/lohnrechner-schweiz/13-monatslohn-schweiz-netto.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie berechne ich den 13. Monatslohn netto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiplizieren Sie zuerst den Monatslohn mit 13, um den Jahreslohn zu erhalten — im Beispiel 7'000 CHF mal 13 = 91'000 CHF. Ziehen Sie dann die Sozialabzüge ab: AHV/IV/EO 5,3%, ALV 1,10% und NBU ca. 1,5% ergeben zusammen 7,9% oder 7'189 CHF im Jahr. Vor BVG und Steuern bleiben 83'811 CHF, also 6'447 CHF pro Zahlung. BVG-Beitrag und Steuer hängen von Alter, Pensionskasse und Kanton ab und kommen noch dazu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ist der 13. Monatslohn ein Bonus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Der 13. Monatslohn ist kein Geschenk und kein Leistungsbonus, sondern einfach der Jahreslohn, der in 13 statt in 12 Teilen ausbezahlt wird. Wer 7'000 CHF mal 13 erhält, verdient 91'000 CHF im Jahr — genau gleich viel wie jemand mit 7'583.33 CHF mal 12. Entscheidend ist immer der Jahreslohn, nicht die Zahl der Zahlungen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum ist mein Monatsbudget mit 13 Zahlungen tiefer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Weil jede einzelne Zahlung kleiner ist als ein Zwölftel des Jahreslohns. Bei 91'000 CHF Jahreslohn sind es 7'000 CHF pro Zahlung statt 7'583.33 CHF bei 12 Zahlungen. Wer sein Budget auf den Zwölftel ausrichtet, gibt jeden Monat mehr aus, als hereinkommt, und der 13. Lohn füllt dann nur das Loch. Besser: Budget auf die normale Zahlung ausrichten und den 13. gezielt für Steuern, Ferien oder Sparen einplanen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Abzüge fallen auf den 13. Monatslohn an?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dieselben wie auf jeden anderen Lohnteil: AHV/IV/EO 5,3%, ALV 1,10% bis 148'200 CHF Jahreslohn, NBU ca. 1,5% je nach Betrieb und Branche, dazu der BVG-Beitrag an die Pensionskasse, der vom Alter und vom Vorsorgeplan abhängt. Auch die Quellensteuer beziehungsweise die ordentliche Steuer erfasst den vollen Jahreslohn inklusive 13. Zahlung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist besser: 12 oder 13 Monatslöhne?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Finanziell ist beides gleich, solange der Jahreslohn gleich ist. 12 Zahlungen geben jeden Monat mehr Spielraum und machen das Budget einfacher. 13 Zahlungen wirken wie ein Sparzwang: Die Dezember-Zahlung kann Steuern, Versicherungen oder Ferien decken. Vergleichen Sie bei einem Stellenwechsel immer den Jahreslohn und fragen Sie, ob der angegebene Monatslohn mal 12 oder mal 13 gemeint ist."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html" class="active" aria-current="page">13. Monatslohn</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html" class="active" aria-current="page">Quellensteuer Tarif A0/B0</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap">
+    <h1>13. Monatslohn Schweiz: netto berechnen 2026</h1>
+    <p class="lead">Der <strong>13. Monatslohn</strong> ist in der Schweiz weit verbreitet — und wird trotzdem ständig falsch gelesen: Er ist kein Bonus, sondern der Jahreslohn in 13 Teilen. Hier rechnen wir mit dem Beispiel <strong>7'000 CHF mal 13 = 91'000 CHF</strong> Schritt für Schritt, welche Abzüge anfallen, was netto pro Zahlung übrig bleibt und wie Sie Ihr Monatsbudget darauf ausrichten.</p>
+  </div>
+</section>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › 13. Monatslohn Schweiz netto 2026</nav>
+
+  <article class="card prose" aria-labelledby="titel">
+    <h2 id="titel">Die Antwort in Kürze</h2>
+    <p>Wer <strong>7'000 CHF Monatslohn mit 13. Monatslohn</strong> erhält, verdient <strong>91'000 CHF brutto im Jahr</strong> — nicht 84'000 CHF, wie es bei 12 Zahlungen wäre. Von diesen 91'000 CHF gehen die üblichen Sozialabzüge weg: <strong>AHV/IV/EO 5,3%</strong>, <strong>ALV 1,10%</strong> und <strong>NBU ca. 1,5%</strong>. Zusammen sind das 7,9% oder <strong>7'189 CHF im Jahr</strong>. Vor BVG und Steuern bleiben <strong>83'811 CHF netto</strong>, also <strong>6'447 CHF pro Zahlung</strong> — oder, auf 12 Monate umgerechnet, 6'984.25 CHF pro Monat. Der BVG-Beitrag an die Pensionskasse und die Steuer kommen noch dazu; beide hängen von Ihrer persönlichen Situation ab und lassen sich nicht mit einem einzigen Prozentsatz für alle angeben.</p>
+    <p>Die wichtigste Regel gleich zu Beginn: <strong>Vergleichen Sie immer den Jahreslohn, nie den Monatslohn allein.</strong> 7'000 CHF mal 13 sind 91'000 CHF. 7'000 CHF mal 12 sind 84'000 CHF. Der Unterschied beträgt einen vollen Monatslohn — 7'000 CHF — obwohl die Zahl auf dem Papier gleich aussieht. Umgekehrt entsprechen 91'000 CHF bei 12 Zahlungen einem Monatslohn von 7'583.33 CHF. Wer bei einem Stellenwechsel nur die Monatszahl vergleicht, vergleicht Äpfel mit Birnen und kann sich um mehrere tausend Franken im Jahr verschätzen. In diesem Beitrag zeigen wir die Rechnung im Detail, erklären jeden Abzug und geben eine einfache Budget-Regel für den 13. Lohn. Für Ihre eigenen Zahlen nutzen Sie den <a href="index.html">Lohnrechner auf der Startseite</a> und die Übersicht <a href="bruttolohn-netto.html">Bruttolohn zu Nettolohn</a>.</p>
+    <h2>12 oder 13 Zahlungen: derselbe Jahreslohn, anders verteilt</h2>
+    <p>Ob ein Arbeitgeber den Jahreslohn in 12 oder in 13 Teilen ausbezahlt, ändert am Jahreslohn selbst nichts — nur an der Verteilung über das Jahr. Bei 12 Zahlungen erhalten Sie jeden Monat ein Zwölftel, bei 13 Zahlungen jeden Monat ein Dreizehntel und im Dezember (oder je nach Betrieb auch im November oder aufgeteilt) eine zusätzliche Zahlung in gleicher Höhe. Im Beispiel: 91'000 CHF ergeben bei 13 Zahlungen je 7'000 CHF, bei 12 Zahlungen je 7'583.33 CHF. Die einzelne Zahlung ist bei 13 Lohnteilen also um 583.33 CHF tiefer, dafür kommt einmal im Jahr eine ganze Zahlung dazu.</p>
+    <p>Ob es überhaupt einen 13. Monatslohn gibt, steht im Arbeitsvertrag beziehungsweise im anwendbaren Gesamtarbeitsvertrag — er ist in der Schweiz üblich, aber nicht in jedem Arbeitsverhältnis automatisch enthalten. Lesen Sie deshalb im Vertrag genau nach, ob der genannte Monatslohn mal 12 oder mal 13 zu verstehen ist, und ob der 13. Lohn anteilig auch bei Eintritt oder Austritt während des Jahres ausbezahlt wird. Diese zwei Sätze im Vertrag sind mehr wert als jede Verhandlung über 100 CHF mehr oder weniger Monatslohn, weil sie über einen ganzen Monatslohn im Jahr entscheiden. Die Seite <a href="gehaltsrechner-schweiz.html">Gehaltsrechner Schweiz</a> zeigt, wie sich Monats- und Jahreslohn ineinander umrechnen lassen.</p>
+    <table>
+      <tr><th>Variante</th><th>Zahlungen</th><th>Brutto pro Zahlung</th><th>Brutto pro Jahr</th></tr>
+      <tr><td>Mit 13. Monatslohn</td><td>13</td><td>7'000 CHF</td><td>91'000 CHF</td></tr>
+      <tr><td>Ohne 13., gleicher Monatslohn</td><td>12</td><td>7'000 CHF</td><td>84'000 CHF</td></tr>
+      <tr><td>Ohne 13., gleicher Jahreslohn</td><td>12</td><td>7'583.33 CHF</td><td>91'000 CHF</td></tr>
+    </table>
+    <p>Die Tabelle zeigt die drei Fälle, die im Alltag verwechselt werden. Nur die erste und die dritte Zeile sind finanziell gleichwertig. Die zweite Zeile — gleicher Monatslohn, aber nur 12 Zahlungen — bedeutet 7'000 CHF weniger im Jahr. Genau dieser Fehler passiert, wenn in einem Stelleninserat nur «7'000 CHF Monatslohn» steht und niemand fragt, ob ein 13. Lohn dazukommt.</p>
+    <h2>Die Abzüge Schritt für Schritt: AHV, ALV, NBU und BVG</h2>
+    <p>Auf den 13. Monatslohn fallen dieselben Abzüge an wie auf jede andere Lohnzahlung — er ist ganz normaler Lohn. Die Rechnung für das Beispiel mit 91'000 CHF Jahreslohn sieht so aus. Die <strong>AHV/IV/EO</strong> beträgt 5,3% des Bruttolohns, also 4'823 CHF im Jahr oder 371 CHF pro Zahlung. Die <strong>ALV</strong> (Arbeitslosenversicherung) beträgt 1,10% bis zu einem Jahreslohn von 148'200 CHF; unser Beispiel liegt darunter, also sind es 1'001 CHF im Jahr oder 77 CHF pro Zahlung. Die <strong>NBU</strong> (Nichtberufsunfallversicherung) liegt bei ca. 1,5% und hängt von Betrieb und Branche ab; mit 1,5% gerechnet sind es 1'365 CHF im Jahr oder 105 CHF pro Zahlung. Zusammen ergeben die drei Abzüge 7,9% beziehungsweise 7'189 CHF im Jahr und 553 CHF pro Zahlung.</p>
+    <table>
+      <tr><th>Abzug</th><th>Satz</th><th>Pro Jahr bei 91'000 CHF</th><th>Pro Zahlung (13)</th></tr>
+      <tr><td>AHV/IV/EO</td><td>5,3%</td><td>4'823 CHF</td><td>371 CHF</td></tr>
+      <tr><td>ALV</td><td>1,10%</td><td>1'001 CHF</td><td>77 CHF</td></tr>
+      <tr><td>NBU</td><td>ca. 1,5%</td><td>1'365 CHF</td><td>105 CHF</td></tr>
+      <tr><td><strong>Total dieser Abzüge</strong></td><td><strong>7,9%</strong></td><td><strong>7'189 CHF</strong></td><td><strong>553 CHF</strong></td></tr>
+      <tr><td><strong>Netto vor BVG und Steuer</strong></td><td></td><td><strong>83'811 CHF</strong></td><td><strong>6'447 CHF</strong></td></tr>
+    </table>
+    <p>Dazu kommt der <strong>BVG-Beitrag</strong> an die Pensionskasse. Er ist der grösste Abzug nach den Sozialversicherungen, aber er lässt sich nicht als fester Prozentsatz für alle angeben: Er hängt vom Alter, vom versicherten Lohn und vom Vorsorgeplan des Arbeitgebers ab und steigt mit dem Alter in Stufen an. Zwei Personen mit demselben Bruttolohn können deshalb unterschiedliche BVG-Abzüge haben. Schauen Sie auf Ihrer Lohnabrechnung nach, wie hoch Ihr BVG-Beitrag pro Zahlung ist, und ziehen Sie ihn von den 6'447 CHF ab. Ebenfalls noch nicht eingerechnet ist die Steuer: Wer quellensteuerpflichtig ist, dem wird die Steuer direkt vom Lohn abgezogen — wie Tarif und Kanton zusammenwirken, erklärt unser Beitrag zu den <a href="quellensteuer-tarif-a-b-c-2026.html">Quellensteuer-Tarifen A0, B0 und Kinder</a> und die Übersicht <a href="quellensteuer-kantone.html">Quellensteuer nach Kantonen</a>. Alle Zahlen in diesem Beitrag sind ein <strong>vereinfachtes Modell</strong> mit den auf dieser Website publizierten Sätzen, keine Lohnabrechnung.</p>
+    <h2>Netto pro Zahlung und Monatsäquivalent richtig lesen</h2>
+    <p>Nach den drei Sozialabzügen bleiben im Beispiel 6'447 CHF pro Zahlung vor BVG und Steuer. Diese Zahl ist die ehrliche Monatszahl für Ihr Budget, weil sie dreizehnmal im Jahr hereinkommt. Rechnen Sie sie auf zwölf Monate um, erhalten Sie 6'984.25 CHF — das ist der Betrag, den eine Person mit 12 Zahlungen und gleichem Jahreslohn monatlich vor BVG und Steuer erhalten würde. Beide Zahlen beschreiben denselben Jahreslohn von 83'811 CHF vor BVG und Steuer; sie beantworten nur verschiedene Fragen. Die 6'447 CHF beantworten: «Was kommt jeden Monat aufs Konto?» Die 6'984.25 CHF beantworten: «Wie vergleicht sich mein Lohn mit einem Angebot mit 12 Zahlungen?»</p>
+    <p>Der häufigste Budget-Fehler mit 13. Monatslohn ist, die laufenden Kosten — Miete, Krankenkasse, Abos, Leasing — auf das Monatsäquivalent von 6'984.25 CHF auszurichten, obwohl jeden Monat nur 6'447 CHF hereinkommen. Die Differenz von gut 537 CHF pro Monat summiert sich bis Dezember auf einen Betrag in der Grössenordnung einer ganzen Zahlung, und der 13. Lohn füllt dann nur das entstandene Loch, statt für Steuern, Ferien oder Sparen zur Verfügung zu stehen. Wer umgekehrt die Fixkosten an der normalen Zahlung ausrichtet, erlebt den 13. Lohn als echten Spielraum. Genau dafür ist die Verteilung in 13 Zahlungen gedacht: Sie wirkt wie ein eingebauter Sparzwang, wenn man sie nicht durch ein zu grosszügiges Monatsbudget wieder aushebelt.</p>
+    <h2>Monatsbudget mit 13. Lohn: eine einfache Regel</h2>
+    <p>Eine bewährte Regel lautet: <strong>Leben Sie vom normalen Monatslohn und verplanen Sie den 13. im Voraus.</strong> Konkret heisst das erstens, alle monatlichen Fixkosten und den Alltag aus den zwölf normalen Zahlungen zu decken. Zweitens, den 13. Lohn schon im Januar fest zuzuweisen, zum Beispiel für die Steuerrechnung, die Krankenkassen-Prämien, Ferien oder einen Sparbeitrag. Drittens, grosse einmalige Ausgaben bewusst in den Dezember zu legen, statt sie über das Jahr auf Kredit zu verteilen. Wer so plant, muss im Dezember nichts «zurückzahlen», sondern kann die zusätzliche Zahlung tatsächlich für die vorgesehenen Zwecke verwenden.</p>
+    <p>Prüfen Sie ausserdem, wann Ihr Arbeitgeber den 13. Lohn ausbezahlt. Üblich ist der Dezember, manche Betriebe zahlen im November, andere teilen die Summe auf zwei Hälften im Sommer und im Dezember. Für die Budgetplanung macht das einen Unterschied: Kommt die Hälfte schon im Sommer, eignet sie sich für Ferien und Steuern; kommt alles im Dezember, sollten Sie die Steuerrechnung nicht schon im Herbst aus dem normalen Lohn begleichen müssen, ohne dass es eng wird. Ein Blick in den Vertrag oder eine kurze Frage an die Personalabteilung klärt den Zeitpunkt. Und wenn Sie den Job wechseln, achten Sie darauf, ob der 13. Lohn anteilig ausbezahlt wird — sonst fehlt beim Austritt im Herbst unter Umständen ein grosser Teil der erwarteten Summe.</p>
+    <h2>Stellenwechsel und Lohnverhandlung: immer der Jahreslohn zählt</h2>
+    <p>Bei einer Lohnverhandlung oder einem Stellenwechsel ist der Jahreslohn die einzige vergleichbare Zahl. Fragen Sie bei jedem Angebot ausdrücklich: «Ist der Monatslohn mal 12 oder mal 13 gemeint, und wie hoch ist der Jahreslohn?» Lassen Sie sich den Jahreslohn schriftlich bestätigen. Ein Angebot mit 7'300 CHF mal 12 ergibt 87'600 CHF im Jahr und ist damit tiefer als 7'000 CHF mal 13 mit 91'000 CHF — obwohl die Monatszahl höher aussieht. Umgekehrt ist ein Wechsel von 13 auf 12 Zahlungen bei gleichem Jahreslohn kein Verlust, sondern nur eine andere Verteilung, die das Monatsbudget sogar erleichtern kann.</p>
+    <p>Achten Sie daneben auf die Abzüge, die sich zwischen Arbeitgebern unterscheiden: Der BVG-Plan kann grosszügiger oder knapper sein, die NBU-Prämie hängt von der Branche ab, und manche Arbeitgeber übernehmen einen grösseren Teil der Pensionskassenbeiträge. Zwei Angebote mit identischem Brutto-Jahreslohn können deshalb netto spürbar auseinanderliegen. Die Rechnung in diesem Beitrag — Jahreslohn bilden, AHV 5,3%, ALV 1,10%, NBU ca. 1,5% abziehen, dann BVG und Steuer Ihrer Situation einsetzen — funktioniert für jedes Angebot gleich. Mit dem <a href="index.html">Rechner auf der Startseite</a> und der Anleitung <a href="bruttolohn-netto.html">Bruttolohn zu Nettolohn</a> können Sie beide Varianten nebeneinander durchrechnen, bevor Sie unterschreiben.</p>
+    <h2>Ein- und Austritt während des Jahres: der anteilige 13. Lohn</h2>
+    <p>Wer während des Jahres eine Stelle antritt oder verlässt, erhält den 13. Monatslohn in der Regel anteilig für die gearbeiteten Monate — sofern der Vertrag oder der anwendbare Gesamtarbeitsvertrag dies so vorsieht. Die Rechnung bleibt dieselbe, nur die Zahl der Monate ändert sich. Beispiel mit unserem Lohn: Wer am 1. Juli beginnt und 7'000 CHF mal 13 vereinbart hat, arbeitet sechs Monate; der anteilige Jahreslohn für das halbe Jahr beträgt 45'500 CHF, also die Hälfte von 91'000 CHF. Ausbezahlt wird das üblicherweise als sechs normale Zahlungen von 7'000 CHF plus eine halbe 13. Zahlung von 3'500 CHF im Dezember — zusammen 45'500 CHF. Die Abzüge fallen prozentual gleich aus: AHV/IV/EO 5,3%, ALV 1,10% und NBU ca. 1,5% auf den tatsächlich ausbezahlten Lohn, dazu BVG und Steuer nach Ihrer Situation.</p>
+    <p>Prüfen Sie beim Austritt unbedingt die letzte Lohnabrechnung: Ist der anteilige 13. Lohn aufgeführt, und stimmt die Zahl der berücksichtigten Monate? Gerade bei einem Austritt im Herbst geht dieser Posten im Trubel des Stellenwechsels leicht vergessen, obwohl er mehrere tausend Franken ausmachen kann. Umgekehrt sollten Sie beim Eintritt klären, ob der 13. Lohn schon im ersten, unvollständigen Jahr anteilig ausbezahlt wird oder erst ab dem folgenden vollen Jahr. Diese Frage gehört in jedes Vertragsgespräch, zusammen mit der Frage nach dem Auszahlungszeitpunkt. Wer sie vor der Unterschrift stellt, erlebt im Dezember keine Überraschung — weder eine erfreuliche noch eine unerfreuliche. Und wer zwei Angebote vergleicht, von denen eines erst Mitte Jahr beginnt, vergleicht am besten den vollen Jahreslohn beider Stellen und nicht die Summe des ersten Kalenderjahres, weil diese nur die unterschiedliche Startzeit widerspiegelt.</p>
+    <h2>Fazit</h2>
+    <p>Der 13. Monatslohn ist kein Bonus, sondern der Jahreslohn in 13 Teilen. Im Beispiel ergeben 7'000 CHF mal 13 einen Jahreslohn von 91'000 CHF; nach AHV/IV/EO 5,3%, ALV 1,10% und NBU ca. 1,5% bleiben 83'811 CHF vor BVG und Steuer, also 6'447 CHF pro Zahlung oder 6'984.25 CHF als Monatsäquivalent. Vergleichen Sie Angebote immer über den Jahreslohn, richten Sie Ihr Budget an der normalen Zahlung aus und verplanen Sie den 13. Lohn im Voraus. So wird aus der Dezember-Zahlung das, was sie sein soll: Spielraum statt Lückenfüller.</p>
+</article>
+
+  <section class="card faq">
+    <h2>Häufige Fragen zum 13. Monatslohn 2026</h2>
+    <details>
+      <summary>Wie berechne ich den 13. Monatslohn netto?</summary>
+      <p>Multiplizieren Sie zuerst den Monatslohn mit 13, um den Jahreslohn zu erhalten — im Beispiel 7'000 CHF mal 13 = 91'000 CHF. Ziehen Sie dann die Sozialabzüge ab: AHV/IV/EO 5,3%, ALV 1,10% und NBU ca. 1,5% ergeben zusammen 7,9% oder 7'189 CHF im Jahr. Vor BVG und Steuern bleiben 83'811 CHF, also 6'447 CHF pro Zahlung. BVG-Beitrag und Steuer hängen von Alter, Pensionskasse und Kanton ab und kommen noch dazu.</p>
+    </details>
+    <details>
+      <summary>Ist der 13. Monatslohn ein Bonus?</summary>
+      <p>Nein. Der 13. Monatslohn ist kein Geschenk und kein Leistungsbonus, sondern einfach der Jahreslohn, der in 13 statt in 12 Teilen ausbezahlt wird. Wer 7'000 CHF mal 13 erhält, verdient 91'000 CHF im Jahr — genau gleich viel wie jemand mit 7'583.33 CHF mal 12. Entscheidend ist immer der Jahreslohn, nicht die Zahl der Zahlungen.</p>
+    </details>
+    <details>
+      <summary>Warum ist mein Monatsbudget mit 13 Zahlungen tiefer?</summary>
+      <p>Weil jede einzelne Zahlung kleiner ist als ein Zwölftel des Jahreslohns. Bei 91'000 CHF Jahreslohn sind es 7'000 CHF pro Zahlung statt 7'583.33 CHF bei 12 Zahlungen. Wer sein Budget auf den Zwölftel ausrichtet, gibt jeden Monat mehr aus, als hereinkommt, und der 13. Lohn füllt dann nur das Loch. Besser: Budget auf die normale Zahlung ausrichten und den 13. gezielt für Steuern, Ferien oder Sparen einplanen.</p>
+    </details>
+    <details>
+      <summary>Welche Abzüge fallen auf den 13. Monatslohn an?</summary>
+      <p>Dieselben wie auf jeden anderen Lohnteil: AHV/IV/EO 5,3%, ALV 1,10% bis 148'200 CHF Jahreslohn, NBU ca. 1,5% je nach Betrieb und Branche, dazu der BVG-Beitrag an die Pensionskasse, der vom Alter und vom Vorsorgeplan abhängt. Auch die Quellensteuer beziehungsweise die ordentliche Steuer erfasst den vollen Jahreslohn inklusive 13. Zahlung.</p>
+    </details>
+    <details>
+      <summary>Was ist besser: 12 oder 13 Monatslöhne?</summary>
+      <p>Finanziell ist beides gleich, solange der Jahreslohn gleich ist. 12 Zahlungen geben jeden Monat mehr Spielraum und machen das Budget einfacher. 13 Zahlungen wirken wie ein Sparzwang: Die Dezember-Zahlung kann Steuern, Versicherungen oder Ferien decken. Vergleichen Sie bei einem Stellenwechsel immer den Jahreslohn und fragen Sie, ob der angegebene Monatslohn mal 12 oder mal 13 gemeint ist.</p>
+    </details>
+  </section>
+</main>
+
+
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
