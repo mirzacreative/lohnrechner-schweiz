@@ -1,0 +1,323 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: alv-beitrag-schweiz-abzug.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html
+  Post-upload steps (for the publisher): upload this file to the target repo, add the URL to sitemap.xml (lastmod 2026-12-18), link it from the homepage / blog listing (index.html), and request indexing only if Search Console is already signed in as aivideos146@gmail.com in that run's browser session (never sign in for this).
+  Figures note: cloned structure (head/styles/nav/footer/JSON-LD Article+BreadcrumbList+FAQPage, OG/Twitter, canonical) from drafts/ahv-beitrag-schweiz-abzug.html; all title/meta/keywords/canonical/OG/Twitter/JSON-LD headline/description/URLs/dates (2026-12-18) and body replaced with new original German (de-CH) content. Only site rates used: ALV 1,10% up to 148'200 CHF/year salary cap, AHV/IV/EO 5,3%, NBU ca. 1,5%. No other rates, thresholds, benefit amounts or durations stated; unemployment-insurance purpose explained qualitatively only. Examples recomputed in Python (Decimal, half-up) and labelled vereinfachte Illustration / vereinfachtes Beispiel: 5'000 CHF/month ALV 55.00/month, 660/year; 7'000 ALV 77/month, 924/year; 7'000x13=91'000 ALV 1'001/year, AHV 4'823, NBU ca. 1'365, sum of the three 7'189; 10'000 ALV 110/month, 1'320/year; cap 148'200 (=12'350x12) ALV max 1'630.20/year, 135.85/month, AHV 7'854.60, NBU ca. 2'223; 180'000 salary ALV still 1'630.20 (effektiv 0,91% of salary), AHV 9'540 (no cap in this simplified site model), NBU ca. 2'700; 200'000 ALV 1'630.20 (0,82%).
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALV-Beitrag Schweiz: Abzug erklärt 2026</title>
+<meta name="description" content="ALV-Beitrag Schweiz 2026 erklärt: 1,10 Prozent bis 148&#x27;200 CHF Jahreslohn, Höchstbetrag 1&#x27;630.20 CHF, mit Beispielen für 5&#x27;000 bis 10&#x27;000 CHF Monatslohn.">
+<meta name="keywords" content="alv beitrag schweiz, alv abzug lohn, arbeitslosenversicherung beitrag schweiz, alv 148200, alv hoechstbetrag">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="ALV-Beitrag Schweiz: Abzug erklärt 2026">
+<meta property="og:description" content="ALV-Beitrag Schweiz 2026 erklärt: 1,10 Prozent bis 148&#x27;200 CHF Jahreslohn, Höchstbetrag 1&#x27;630.20 CHF, mit Beispielen für 5&#x27;000 bis 10&#x27;000 CHF Monatslohn.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ALV-Beitrag Schweiz: Abzug erklärt 2026">
+<meta name="twitter:description" content="ALV-Beitrag Schweiz 2026 erklärt: 1,10 Prozent bis 148&#x27;200 CHF Jahreslohn, Höchstbetrag 1&#x27;630.20 CHF, mit Beispielen für 5&#x27;000 bis 10&#x27;000 CHF Monatslohn.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/#website",
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+      "name": "LohnRechner Schweiz",
+      "inLanguage": "de-CH"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html#article",
+      "headline": "ALV-Beitrag Schweiz: Abzug erklärt 2026",
+      "description": "ALV-Beitrag Schweiz 2026 erklärt: 1,10 Prozent bis 148'200 CHF Jahreslohn, Höchstbetrag 1'630.20 CHF, mit Beispielen für 5'000 bis 10'000 CHF Monatslohn.",
+      "inLanguage": "de-CH",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ALV-Beitrag Schweiz 2026",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/alv-beitrag-schweiz-abzug.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie hoch ist der ALV-Beitrag für Arbeitnehmer in der Schweiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Auf dieser Seite rechnen wir mit einem ALV-Abzug von 1,10 Prozent des Bruttolohns, höchstens jedoch auf einem Jahreslohn von 148'200 CHF. Bei 7'000 CHF Monatslohn sind das 77 CHF pro Monat beziehungsweise 924 CHF bei 84'000 CHF Jahreslohn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie hoch ist der maximale ALV-Abzug pro Jahr?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Höchstbetrag ergibt sich aus der Obergrenze: 1,10 Prozent von 148'200 CHF sind 1'630.20 CHF pro Jahr. Auf zwölf gleich grosse Monatslöhne verteilt entspricht das einem Monatslohn von 12'350 CHF und einem ALV-Abzug von 135.85 CHF pro Monat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert mit dem ALV-Abzug bei einem Lohn über 148'200 CHF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In unserer vereinfachten Darstellung steigt der ALV-Abzug oberhalb der Obergrenze nicht weiter. Bei 180'000 CHF Jahreslohn bleibt er bei 1'630.20 CHF, also effektiv 0,91 Prozent des Lohns; bei 200'000 CHF sind es ebenfalls 1'630.20 CHF, also effektiv 0,82 Prozent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wird der ALV-Beitrag auch auf den 13. Monatslohn berechnet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, in unserer Darstellung zählt der 13. Monatslohn zum Bruttolohn. Bei 7'000 CHF mal 13, also 91'000 CHF Jahreslohn, beträgt die ALV 1'001 CHF pro Jahr. Solange der Jahreslohn unter der Obergrenze von 148'200 CHF liegt, wird der volle Betrag mit 1,10 Prozent erfasst."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen ALV und AHV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die ALV ist die Arbeitslosenversicherung und wird hier mit 1,10 Prozent bis 148'200 CHF Jahreslohn berechnet, also gedeckelt. Die AHV/IV/EO rechnen wir dagegen mit 5,3 Prozent ohne Obergrenze in dieser vereinfachten Darstellung; sie wächst deshalb auch bei hohen Löhnen weiter mit, während die ALV bei 1'630.20 CHF stehen bleibt."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html" class="active" aria-current="page">13. Monatslohn</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html" class="active" aria-current="page">Quellensteuer Tarif A0/B0</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>ALV-Beitrag Schweiz: Abzug erklärt 2026</h1>
+    <p class="lead">Der <strong>ALV-Beitrag</strong> ist der Abzug für die Arbeitslosenversicherung auf Ihrer Schweizer Lohnabrechnung. Auf dieser Seite rechnen wir mit <strong>1,10 Prozent</strong> des Bruttolohns, höchstens jedoch auf einem Jahreslohn von <strong>148'200 CHF</strong>. Daraus ergibt sich ein Höchstbetrag von <strong>1'630.20 CHF pro Jahr</strong>. Unterhalb dieser Obergrenze ist die Rechnung einfach: Bei 5'000 CHF Monatslohn beträgt der Abzug 55 CHF, bei 7'000 CHF sind es 77 CHF und bei 10'000 CHF 110 CHF. Oberhalb der Grenze bleibt der Betrag dagegen stehen, während andere Abzüge wie die AHV weiter mitwachsen. Hier erklären wir die Obergrenze, den 13. Monatslohn und den Unterschied zur AHV — mit klar gekennzeichneten, vereinfachten Beispielen.</p>
+  </div>
+</section>
+<main class="wrap">
+
+  <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › ALV-Beitrag Schweiz 2026</nav>
+
+  <article class="card prose" aria-labelledby="titel">
+    <h2 id="titel">Die Antwort in Kürze</h2>
+    <p>Der ALV-Beitrag finanziert die Arbeitslosenversicherung. In der vereinfachten Darstellung auf dieser Seite beträgt der Arbeitnehmerabzug <strong>1,10 Prozent des Bruttolohns bis zu einem Jahreslohn von 148'200 CHF</strong>. Wer weniger verdient, bezahlt einfach 1,10 Prozent seines Lohns. Wer mehr verdient, bezahlt nicht mehr als 1,10 Prozent von 148'200 CHF, also höchstens <strong>1'630.20 CHF pro Jahr</strong>. Diese Obergrenze ist der wichtigste Unterschied zu anderen Prozentabzügen auf der Lohnabrechnung und der Grund, warum der effektive ALV-Satz bei sehr hohen Löhnen unter 1,10 Prozent sinkt.</p>
+    <p>Zum Vergleich stehen daneben meist die <a href="ahv-beitrag-schweiz-abzug.html">AHV/IV/EO mit 5,3 Prozent</a>, die NBU (Nichtberufsunfallversicherung) mit ca. 1,5 Prozent und die Pensionskasse als zweite Säule. Die ALV ist von diesen Positionen in der Regel die kleinste, aber sie ist die einzige in dieser Übersicht mit einer Lohnobergrenze. Wer die vier Zeilen auseinanderhalten kann, versteht seine Lohnabrechnung deutlich besser. Die Übersicht zu <a href="bruttolohn-netto.html">Bruttolohn und Netto</a> ordnet alle Abzüge nebeneinander ein, und mit dem <a href="index.html">Lohnrechner auf der Startseite</a> können Sie Ihre eigenen Zahlen nachrechnen.</p>
+
+    <h2>Wozu die Arbeitslosenversicherung da ist</h2>
+    <p>Die Arbeitslosenversicherung ist, wie der Name sagt, eine Versicherung gegen den Einkommensausfall bei Stellenverlust. Ihr Zweck ist es qualitativ, den Übergang zwischen zwei Stellen finanziell abzufedern und die Rückkehr ins Erwerbsleben zu unterstützen, statt dass ein verlorener Lohn von einem Tag auf den anderen vollständig wegfällt. Finanziert wird sie über Beiträge auf dem Lohn, die während der Erwerbstätigkeit anfallen — also genau über den ALV-Abzug, den Sie jeden Monat auf Ihrer Lohnabrechnung sehen.</p>
+    <p>Wichtig ist das Versicherungsprinzip: Der Beitrag ist kein persönliches Sparkonto, auf dem Ihr eingezahlter Betrag für Sie allein liegen bleibt. Er fliesst in ein gemeinsames System, aus dem Leistungen für Versicherte bezahlt werden, die sie brauchen. Darum hängt Ihr Abzug auch nicht davon ab, wie sicher Ihre eigene Stelle ist, sondern nur von Ihrem Lohn — bis zur Obergrenze von 148'200 CHF Jahreslohn. Welche Leistungen im Einzelfall bestehen, ist eine andere Frage als die Beitragsrechnung und wird auf dieser Seite bewusst nicht mit Beträgen oder Fristen beschrieben; hier geht es nur um den Abzug selbst.</p>
+
+    <h2>Satz und Obergrenze: die Formel</h2>
+    <p>Die vereinfachte Illustration auf dieser Seite lautet: <strong>ALV-Abzug = 1,10 Prozent des kleineren Betrags aus Jahreslohn und 148'200 CHF</strong>. Bei einem Jahreslohn von 84'000 CHF ist der kleinere Betrag der Lohn selbst, also 924 CHF ALV pro Jahr. Bei einem Jahreslohn von 180'000 CHF ist der kleinere Betrag die Obergrenze, also 1'630.20 CHF. Mehr als dieser Höchstbetrag fällt in dieser Darstellung nicht an, egal wie hoch der Lohn darüber steigt.</p>
+    <p>Die Obergrenze ist als Jahresbetrag formuliert. Teilt man sie durch zwölf, erhält man 12'350 CHF Monatslohn; 1,10 Prozent davon sind 135.85 CHF pro Monat. Diese Monatszahl ist eine reine Umrechnung für gleichmässig verteilte Löhne und hilft beim Lesen der Lohnabrechnung: Ein monatlicher ALV-Abzug von mehr als 135.85 CHF passt nicht zu dieser vereinfachten Rechnung, wenn der Lohn gleichmässig über das Jahr verteilt ist. Bei unregelmässigen Zahlungen, etwa einem 13. Monatslohn oder Boni, ist dagegen der Jahresvergleich aussagekräftiger als ein einzelner Monat.</p>
+
+    <h2>Beispiele nach Monatslohn: 5'000 bis 10'000 CHF</h2>
+    <p>Die folgende Tabelle ist eine <strong>vereinfachte Illustration</strong> für zwölf gleich grosse Monatslöhne ohne 13. Monatslohn. Sie zeigt den ALV-Abzug pro Monat und pro Jahr für drei typische Löhne sowie für den Lohn genau an der Obergrenze.</p>
+    <table>
+      <thead><tr><th>Monatslohn brutto</th><th>Jahreslohn</th><th>ALV 1,10% pro Monat</th><th>ALV pro Jahr</th></tr></thead>
+      <tbody>
+        <tr><td>5'000 CHF</td><td>60'000 CHF</td><td>55.00 CHF</td><td>660 CHF</td></tr>
+        <tr><td>7'000 CHF</td><td>84'000 CHF</td><td>77 CHF</td><td>924 CHF</td></tr>
+        <tr><td>10'000 CHF</td><td>120'000 CHF</td><td>110 CHF</td><td>1'320 CHF</td></tr>
+        <tr><td>12'350 CHF</td><td>148'200 CHF</td><td>135.85 CHF</td><td>1'630.20 CHF</td></tr>
+      </tbody>
+    </table>
+    <p>Man sieht die lineare Logik unterhalb der Grenze: Verdoppelt sich der Lohn von 5'000 auf 10'000 CHF, verdoppelt sich auch der ALV-Abzug von 55 auf 110 CHF. Erst die letzte Zeile markiert den Punkt, ab dem diese Linearität endet. Ein Lohn von 12'350 CHF pro Monat erreicht die Obergrenze genau; jeder Franken darüber erhöht den ALV-Abzug in dieser Rechnung nicht mehr.</p>
+    <p>Für die Einordnung in den Gesamtlohn hilft der Vergleich mit den Nachbarpositionen: Bei 7'000 CHF Monatslohn stehen den 77 CHF ALV eine AHV/IV/EO von 371 CHF (5,3 Prozent) und eine NBU von ca. 105 CHF (ca. 1,5 Prozent) gegenüber. Die ALV ist also spürbar, aber deutlich kleiner als die AHV. Wer seinen Netto-Lohn grob schätzen will, sollte die Positionen der Grösse nach abziehen und die Pensionskasse gesondert betrachten, weil sie nicht als fester Prozentsatz auf den ganzen Lohn funktioniert; dazu erklärt unser Artikel zum <a href="bvg-pensionskasse-abzug-schweiz.html">BVG-Pensionskasse Abzug in der Schweiz</a> die Logik.</p>
+
+    <h2>Der 13. Monatslohn zählt mit: Beispiel 7'000 CHF mal 13</h2>
+    <p>Ein häufiges Missverständnis betrifft den 13. Monatslohn: Er ist Lohn wie jeder andere und wird in unserer Darstellung voll zum Bruttolohn gezählt, solange die Obergrenze nicht erreicht ist. Nehmen wir als <strong>vereinfachtes Beispiel</strong> 7'000 CHF Monatslohn mit 13. Monatslohn, also 91'000 CHF Jahreslohn. Die ALV beträgt 1,10 Prozent davon, also <strong>1'001 CHF pro Jahr</strong>. In einem normalen Monat sind das 77 CHF; wird der 13. Monatslohn zusammen mit einem Monatslohn ausbezahlt, fällt der Abzug in diesem Monat entsprechend höher aus, weil der Bruttobetrag des Monats grösser ist.</p>
+    <p>Im selben Beispiel betragen die AHV/IV/EO 5,3 Prozent von 91'000 CHF, also 4'823 CHF, und die NBU ca. 1,5 Prozent, also rund 1'365 CHF. Zusammen ergeben diese drei festen Prozentabzüge 7'189 CHF pro Jahr, bevor die Pensionskasse berücksichtigt ist. Die ALV macht davon mit 1'001 CHF den kleinsten Teil aus. Trotzdem lohnt es sich, sie zu kennen, weil sie bei einem Lohnwechsel oder einer Lohnerhöhung proportional mitwächst — bis zur Obergrenze.</p>
+
+    <h2>Oberhalb der Grenze: wenn der Abzug stehen bleibt</h2>
+    <p>Jetzt zum eigentlichen Kern der ALV-Logik. Die folgende <strong>vereinfachte Illustration</strong> zeigt drei Jahreslöhne an und über der Obergrenze und stellt der gedeckelten ALV die AHV/IV/EO gegenüber, die wir in diesem vereinfachten Modell ohne Obergrenze mit 5,3 Prozent rechnen, sowie die NBU mit ca. 1,5 Prozent.</p>
+    <table>
+      <thead><tr><th>Jahreslohn</th><th>ALV 1,10% gedeckelt</th><th>AHV/IV/EO 5,3%</th><th>NBU ca. 1,5%</th></tr></thead>
+      <tbody>
+        <tr><td>148'200 CHF</td><td>1'630.20 CHF</td><td>7'854.60 CHF</td><td>ca. 2'223 CHF</td></tr>
+        <tr><td>180'000 CHF</td><td>1'630.20 CHF</td><td>9'540 CHF</td><td>ca. 2'700 CHF</td></tr>
+        <tr><td>200'000 CHF</td><td>1'630.20 CHF</td><td>10'600 CHF</td><td>ca. 3'000 CHF</td></tr>
+      </tbody>
+    </table>
+    <p>Bei 180'000 CHF Jahreslohn bleibt die ALV bei 1'630.20 CHF; das sind effektiv nur noch <strong>0,91 Prozent</strong> des Lohns statt 1,10 Prozent. Bei 200'000 CHF sind es ebenfalls 1'630.20 CHF, also effektiv <strong>0,82 Prozent</strong>. Der Frankenbetrag ändert sich nicht, aber sein Anteil am Lohn sinkt mit jedem weiteren Lohnfranken. Genau das ist der Effekt einer Obergrenze.</p>
+    <p>Die AHV verhält sich im selben Beispiel umgekehrt: Sie steigt von 7'854.60 CHF an der ALV-Grenze auf 9'540 CHF bei 180'000 CHF Lohn, weil die 5,3 Prozent in dieser vereinfachten Darstellung auf den ganzen Lohn angewendet werden. Dieser Kontrast — <strong>ALV gedeckelt, AHV weiter skalierend</strong> — erklärt, warum der prozentuale Gesamtabzug bei hohen Löhnen leicht sinkt, obwohl der grösste Abzug, die AHV, unverändert proportional mitwächst. Wer nur den ALV-Satz von 1,10 Prozent auf einen Lohn von 180'000 CHF anwendet, überschätzt den Abzug; richtig ist in dieser Rechnung der Höchstbetrag.</p>
+
+    <h2>ALV, AHV, NBU und BVG auseinanderhalten</h2>
+    <p>Vier Abzüge, vier Logiken. Die <strong>ALV</strong> versichert das Risiko Arbeitslosigkeit und ist hier mit 1,10 Prozent bis 148'200 CHF gedeckelt. Die <strong>AHV/IV/EO</strong> ist die erste Säule für Alter, Invalidität und Erwerbsersatz und wird hier mit 5,3 Prozent auf den ganzen Lohn gerechnet; unser Artikel zum <a href="ahv-beitrag-schweiz-abzug.html">AHV-Beitrag in der Schweiz</a> vertieft diese Position. Die <strong>NBU</strong> versichert Nichtberufsunfälle und liegt hier bei ca. 1,5 Prozent, wobei der genaue Satz je nach Betrieb abweichen kann. Das <strong>BVG</strong> schliesslich ist die Pensionskasse, die zweite Säule, bei der der Beitrag nicht als fester Satz auf den ganzen Lohn, sondern nach Vorsorgeplan und Alter bestimmt wird.</p>
+
+    <h2>Die ALV-Zeile auf der Lohnabrechnung prüfen</h2>
+    <p>Die Kontrolle dauert eine Minute. Erstens: Stimmt der Bruttolohn auf der Abrechnung mit dem Vertrag überein, inklusive 13. Monatslohn und allfälliger Zulagen? Zweitens: Liegt Ihr Jahreslohn unter 148'200 CHF, muss die ALV 1,10 Prozent des Bruttolohns betragen — bei 7'000 CHF Monatslohn also 77 CHF. Drittens: Liegt Ihr Jahreslohn darüber, darf die Jahressumme der ALV in dieser Darstellung 1'630.20 CHF nicht übersteigen; bei gleichmässigem Monatslohn entspricht das höchstens 135.85 CHF pro Monat. Viertens: Prüfen Sie im Auszahlungsmonat des 13. Monatslohns den Jahres- statt den Monatsvergleich.</p>
+    <p>Finden Sie eine Abweichung, ist das nicht automatisch ein Fehler. Lohnbestandteile können unterschiedlich behandelt werden, bei Ein- und Austritten wird anteilig gerechnet, und Rundungen verschieben Rappenbeträge. Die Personalabteilung kann jede Position erklären. Ihre eigenen Zahlen können Sie mit dem <a href="index.html">Lohnrechner auf der Startseite</a> gegenprüfen.</p>
+
+    <h2>Häufige Missverständnisse rund um den ALV-Abzug</h2>
+    <p>Erstes Missverständnis: «1,10 Prozent gilt für jeden Lohn.» Nein — die 1,10 Prozent gelten in dieser Darstellung nur bis 148'200 CHF Jahreslohn; darüber bleibt der Betrag bei 1'630.20 CHF stehen. Zweites Missverständnis: «Auf dem 13. Monatslohn fallen keine Abzüge an.» Doch — er zählt zum Bruttolohn und erhöht die ALV, solange die Obergrenze nicht erreicht ist. Drittes Missverständnis: «Mein ALV-Beitrag wird für mich persönlich angespart.» Nein — es ist eine Versicherung mit gemeinsamem System, kein individuelles Sparkonto wie die Pensionskasse.</p>
+    <p>Viertes Missverständnis: «ALV und AHV sind fast dasselbe.» Beide sind Prozentabzüge, aber die AHV ist mit 5,3 Prozent fast fünfmal so gross und in dieser Darstellung nicht gedeckelt, während die ALV mit 1,10 Prozent gedeckelt ist. Wer die beiden verwechselt, wundert sich entweder über die Höhe des einen oder über das Stehenbleiben des anderen Abzugs bei hohen Löhnen.</p>
+
+    <h2>Fazit</h2>
+    <p>Der ALV-Beitrag ist mit <strong>1,10 Prozent bis 148'200 CHF Jahreslohn</strong> der kleinste der festen Prozentabzüge, aber der einzige mit Obergrenze: 55 CHF pro Monat bei 5'000 CHF Lohn, 77 CHF bei 7'000 CHF, 110 CHF bei 10'000 CHF — und höchstens <strong>1'630.20 CHF pro Jahr</strong>, auch bei 180'000 oder 200'000 CHF Lohn. Die AHV mit 5,3 Prozent wächst dagegen in dieser vereinfachten Darstellung weiter mit. Wer diese Logik kennt, kann seine Lohnabrechnung Zeile für Zeile lesen und jedes Angebot realistisch einordnen.</p>
+  </article>
+
+  <section class="card faq">
+    <h2>Häufige Fragen zum ALV-Beitrag 2026</h2>
+    <details><summary>Wie hoch ist der ALV-Beitrag für Arbeitnehmer in der Schweiz?</summary><p>Auf dieser Seite rechnen wir mit einem ALV-Abzug von 1,10 Prozent des Bruttolohns, höchstens jedoch auf einem Jahreslohn von 148&#x27;200 CHF. Bei 7&#x27;000 CHF Monatslohn sind das 77 CHF pro Monat beziehungsweise 924 CHF bei 84&#x27;000 CHF Jahreslohn.</p></details>
+<details><summary>Wie hoch ist der maximale ALV-Abzug pro Jahr?</summary><p>Der Höchstbetrag ergibt sich aus der Obergrenze: 1,10 Prozent von 148&#x27;200 CHF sind 1&#x27;630.20 CHF pro Jahr. Auf zwölf gleich grosse Monatslöhne verteilt entspricht das einem Monatslohn von 12&#x27;350 CHF und einem ALV-Abzug von 135.85 CHF pro Monat.</p></details>
+<details><summary>Was passiert mit dem ALV-Abzug bei einem Lohn über 148&#x27;200 CHF?</summary><p>In unserer vereinfachten Darstellung steigt der ALV-Abzug oberhalb der Obergrenze nicht weiter. Bei 180&#x27;000 CHF Jahreslohn bleibt er bei 1&#x27;630.20 CHF, also effektiv 0,91 Prozent des Lohns; bei 200&#x27;000 CHF sind es ebenfalls 1&#x27;630.20 CHF, also effektiv 0,82 Prozent.</p></details>
+<details><summary>Wird der ALV-Beitrag auch auf den 13. Monatslohn berechnet?</summary><p>Ja, in unserer Darstellung zählt der 13. Monatslohn zum Bruttolohn. Bei 7&#x27;000 CHF mal 13, also 91&#x27;000 CHF Jahreslohn, beträgt die ALV 1&#x27;001 CHF pro Jahr. Solange der Jahreslohn unter der Obergrenze von 148&#x27;200 CHF liegt, wird der volle Betrag mit 1,10 Prozent erfasst.</p></details>
+<details><summary>Was ist der Unterschied zwischen ALV und AHV?</summary><p>Die ALV ist die Arbeitslosenversicherung und wird hier mit 1,10 Prozent bis 148&#x27;200 CHF Jahreslohn berechnet, also gedeckelt. Die AHV/IV/EO rechnen wir dagegen mit 5,3 Prozent ohne Obergrenze in dieser vereinfachten Darstellung; sie wächst deshalb auch bei hohen Löhnen weiter mit, während die ALV bei 1&#x27;630.20 CHF stehen bleibt.</p></details>
+  </section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
