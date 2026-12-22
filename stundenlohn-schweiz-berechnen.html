@@ -1,0 +1,300 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: stundenlohn-schweiz-berechnen.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html
+  Post-upload steps (for the publisher): upload this file to the target repo, add the URL to sitemap.xml (lastmod 2026-12-22), link it from the homepage/blog listing (index.html calculator/guides section), request indexing only if Search Console is already signed in as aivideos146@gmail.com in that run's browser session (never sign in for this).
+  NOTE: cloned from same-site draft lohnabrechnung-schweiz-erklaert.html (exact head/CSS/header/footer/JSON-LD structure); title/meta/keywords/canonical/OG/Twitter/JSON-LD/dates/H1/body/FAQ/internal links replaced with new original content dated 2026-12-22. Arithmetic examples recomputed in Python half-up, assumptions labelled: 6'500 CHF/42h = 182 Monatsstunden = 35.71 CHF/h; x13 = 84'500/2'184 = 38.69; 5'000/40h=28.85, x13=31.25; 8'000/42h=43.96, x13=47.62; 6'500/40h=37.50; reverse 40 CHF/h x182=7'280. No invented statutory rates; simplified deduction note only site rates AHV 5,3%/ALV 1,10% to 148'200/NBU ca.1,5% (=7,9%, 513.50 on 6'500, 5'986.50 before BVG/tax, ca.32.89/h).
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stundenlohn Schweiz berechnen: Formel &amp; Beispiele</title>
+<meta name="description" content="Stundenlohn Schweiz berechnen: Monatslohn durch Monatsstunden teilen, zum Beispiel 6500 CHF bei 42 Stunden pro Woche. Formeln, Beispiele und Hinweise.">
+<meta name="keywords" content="stundenlohn schweiz berechnen, stundenlohn berechnen formel, monatslohn in stundenlohn umrechnen, jahreslohn stundenlohn schweiz">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="Stundenlohn Schweiz berechnen: Formel &amp; Beispiele">
+<meta property="og:description" content="Stundenlohn Schweiz berechnen: Monatslohn durch Monatsstunden teilen, zum Beispiel 6500 CHF bei 42 Stunden pro Woche. Formeln, Beispiele und Hinweise.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stundenlohn Schweiz berechnen: Formel &amp; Beispiele">
+<meta name="twitter:description" content="Stundenlohn Schweiz berechnen: Monatslohn durch Monatsstunden teilen, zum Beispiel 6500 CHF bei 42 Stunden pro Woche. Formeln, Beispiele und Hinweise.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/#website",
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+      "name": "LohnRechner Schweiz",
+      "inLanguage": "de-CH"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html#article",
+      "headline": "Stundenlohn Schweiz berechnen: Formel & Beispiele",
+      "description": "Stundenlohn Schweiz berechnen: Monatslohn durch Monatsstunden teilen, zum Beispiel 6500 CHF bei 42 Stunden pro Woche. Formeln, Beispiele und Hinweise.",
+      "inLanguage": "de-CH",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html",
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stundenlohn Schweiz berechnen",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/stundenlohn-schweiz-berechnen.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie berechne ich den Stundenlohn aus dem Monatslohn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Teilen Sie den Monatslohn durch die Monatsstunden. Die Monatsstunden erhalten Sie aus Wochenstunden mal 52 geteilt durch 12. Beispiel: 6'500 CHF bei 42 Stunden pro Woche ergibt 182 Monatsstunden und 35.71 CHF pro Stunde."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Stunden hat ein Monat bei 42 Stunden pro Woche?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "42 Stunden mal 52 Wochen sind 2'184 Stunden pro Jahr, geteilt durch 12 also 182 Stunden pro Monat im Durchschnitt. Einzelne Kalendermonate haben mehr oder weniger Arbeitstage; der Durchschnitt ist die übliche Rechengrösse für Vergleiche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählt der 13. Monatslohn zum Stundenlohn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für einen fairen Vergleich ja: Rechnen Sie den Jahreslohn inklusive 13. Monatslohn durch die Jahresstunden. Aus 6'500 CHF mal 13, also 84'500 CHF, werden bei 2'184 Jahresstunden 38.69 CHF pro Stunde statt 35.71 CHF ohne 13. Monatslohn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist der berechnete Stundenlohn brutto oder netto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Formel mit dem Monatslohn ergibt den Brutto-Stundenlohn. Für eine grobe Netto-Näherung müssten Abzüge berücksichtigt werden, zum Beispiel AHV 5,3 Prozent, ALV 1,10 Prozent bis 148'200 CHF und NBU ca. 1,5 Prozent als vereinfachte Annahme, vor BVG und Steuern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum unterscheiden sich Stundenlöhne bei gleichem Monatslohn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weil die Wochenstunden den Nenner bestimmen: 6'500 CHF ergeben bei 40 Stunden pro Woche 37.50 CHF pro Stunde, bei 42 Stunden aber 35.71 CHF. Wer nur Monatslöhne vergleicht, übersieht diesen Unterschied."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html">13. Monatslohn</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html">Quellensteuer Tarif A0/B0</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>Stundenlohn Schweiz berechnen: Formel &amp; Beispiele</h1>
+    <p class="lead">Den <strong>Stundenlohn</strong> berechnen Sie in der Schweiz mit einer einfachen Division: <strong>Monatslohn geteilt durch Monatsstunden</strong>. Die Monatsstunden ergeben sich aus den Wochenstunden mal 52 geteilt durch 12. Beispiel: <strong>6'500 CHF Monatslohn bei 42 Stunden pro Woche</strong> sind 182 Monatsstunden und damit <strong>35.71 CHF pro Stunde</strong>. Diese Seite zeigt die Formeln für Monats- und Jahreslohn, mehrere durchgerechnete Beispiele und die Annahmen, auf die es beim Vergleich ankommt.</p>
+  </div>
+</section>
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › Stundenlohn Schweiz berechnen</nav>
+  <article class="card prose" aria-labelledby="titel">
+    <h2 id="titel">Die Antwort in Kürze</h2>
+    <p>Die Grundformel lautet: <strong>Stundenlohn = Monatslohn ÷ Monatsstunden</strong>, und die Monatsstunden berechnen Sie als <strong>Wochenstunden × 52 ÷ 12</strong>. Bei 42 Wochenstunden sind das 42 × 52 = 2'184 Stunden pro Jahr, geteilt durch 12 also <strong>182 Stunden pro Monat</strong> im Durchschnitt. Ein Monatslohn von 6'500 CHF ergibt damit 6'500 ÷ 182 = <strong>35.71 CHF pro Stunde</strong> brutto. Alle Beispiele auf dieser Seite sind reine Rechenbeispiele mit ausdrücklich genannten Annahmen; sie setzen keine gesetzlichen Sätze voraus.</p>
+    <p>Wichtig ist, was in den Monatslohn eingerechnet wird. Wer einen 13. Monatslohn erhält, sollte für Vergleiche den Jahreslohn verwenden: 6'500 CHF mal 13 sind 84'500 CHF pro Jahr, geteilt durch 2'184 Jahresstunden ergibt <strong>38.69 CHF pro Stunde</strong>. Ohne diese Korrektur wirkt ein Lohn mit 13. Monatslohn im Stundenvergleich schlechter, als er ist. Für die Umrechnung von Brutto zu Netto helfen der <a href="index.html">Lohnrechner auf der Startseite</a>, der <a href="gehaltsrechner-schweiz.html">Gehaltsrechner Schweiz</a> und der <a href="nettolohnrechner-schweiz.html">Nettolohnrechner Schweiz</a>.</p>
+
+    <h2>Formel 1: Monatslohn in Stundenlohn umrechnen</h2>
+    <p>Schritt eins: Monatsstunden bestimmen. Multiplizieren Sie Ihre vertragliche Wochenarbeitszeit mit 52 Wochen und teilen Sie durch 12 Monate. Bei 40 Stunden pro Woche erhalten Sie 40 × 52 ÷ 12 = 173.33 Monatsstunden; bei 42 Stunden sind es 182 Stunden; bei 45 Stunden sind es 195 Stunden. Schritt zwei: Monatslohn durch Monatsstunden teilen. Diese Durchschnittsrechnung glättet die unterschiedliche Zahl von Arbeitstagen pro Kalendermonat und ist deshalb die übliche Basis, um Monats- und Stundenlöhne miteinander zu vergleichen.</p>
+    <p>Ein Beispiel mit runden Zahlen: 5'000 CHF Monatslohn bei 40 Stunden pro Woche ergeben 5'000 ÷ 173.33 = <strong>28.85 CHF pro Stunde</strong>. Ein zweites Beispiel: 8'000 CHF bei 42 Stunden pro Woche ergeben 8'000 ÷ 182 = <strong>43.96 CHF pro Stunde</strong>. Und das Ausgangsbeispiel 6'500 CHF bei 42 Stunden ergibt 35.71 CHF. Beachten Sie die Rundung: 35.71 CHF mal 182 Stunden sind 6'499.22 CHF, also knapp unter 6'500 CHF; für exakte Werte rechnen Sie mit dem ungerundeten Quotienten weiter.</p>
+    <table><thead><tr><th>Monatslohn (Annahme)</th><th>Wochenstunden (Annahme)</th><th>Monatsstunden</th><th>Stundenlohn brutto</th></tr></thead><tbody>
+    <tr><td>5'000 CHF</td><td>40</td><td>173.33</td><td>28.85 CHF</td></tr>
+    <tr><td>6'500 CHF</td><td>42</td><td>182.00</td><td>35.71 CHF</td></tr>
+    <tr><td>6'500 CHF</td><td>40</td><td>173.33</td><td>37.50 CHF</td></tr>
+    <tr><td>8'000 CHF</td><td>42</td><td>182.00</td><td>43.96 CHF</td></tr>
+    </tbody></table>
+    <p>Die Tabelle zeigt den entscheidenden Punkt: Derselbe Monatslohn von 6'500 CHF entspricht bei 40 Wochenstunden einem Stundenlohn von 37.50 CHF, bei 42 Wochenstunden aber nur 35.71 CHF. Zwei Stellen mit gleichem Monatslohn können sich also deutlich unterscheiden, sobald die Arbeitszeit ins Spiel kommt. Umgekehrt kann ein tieferer Monatslohn bei kürzerer Arbeitszeit der bessere Stundenlohn sein.</p>
+
+    <h2>Formel 2: Jahreslohn in Stundenlohn umrechnen</h2>
+    <p>Für den Jahreslohn lautet die Formel: <strong>Stundenlohn = Jahreslohn ÷ Jahresstunden</strong>, mit Jahresstunden = Wochenstunden × 52. Diese Variante ist die sauberste, weil sie den 13. Monatslohn, Boni mit festem Betrag oder andere einmalige Zahlungen einfach in den Jahreslohn aufnehmen kann — sofern Sie diese Bestandteile bewusst einrechnen und das beim Vergleich auch so benennen. Beispiel: 6'500 CHF mal 13 sind 84'500 CHF Jahreslohn; bei 42 Wochenstunden, also 2'184 Jahresstunden, ergibt das 84'500 ÷ 2'184 = <strong>38.69 CHF pro Stunde</strong>.</p>
+    <p>Ohne 13. Monatslohn wären es 6'500 mal 12 = 78'000 CHF und damit 78'000 ÷ 2'184 = 35.71 CHF — derselbe Wert wie in der Monatsrechnung, was eine gute Kontrolle ist. Mit 13. Monatslohn steigt der rechnerische Stundenlohn um genau ein Zwölftel, also um 8.33 Prozent. Beim Vergleich zweier Angebote gehört deshalb immer die Frage dazu, ob ein 13. Monatslohn enthalten ist. Wie der 13. Monatslohn auf der Abrechnung erscheint, erklärt die Seite <a href="lohnabrechnung-schweiz-erklaert.html">Lohnabrechnung Schweiz erklärt</a>.</p>
+    <table><thead><tr><th>Annahme</th><th>Jahreslohn</th><th>Jahresstunden</th><th>Stundenlohn brutto</th></tr></thead><tbody>
+    <tr><td>6'500 CHF × 12, 42 Std./Woche</td><td>78'000 CHF</td><td>2'184</td><td>35.71 CHF</td></tr>
+    <tr><td>6'500 CHF × 13, 42 Std./Woche</td><td>84'500 CHF</td><td>2'184</td><td>38.69 CHF</td></tr>
+    <tr><td>5'000 CHF × 13, 40 Std./Woche</td><td>65'000 CHF</td><td>2'080</td><td>31.25 CHF</td></tr>
+    <tr><td>8'000 CHF × 13, 42 Std./Woche</td><td>104'000 CHF</td><td>2'184</td><td>47.62 CHF</td></tr>
+    </tbody></table>
+
+    <h2>Umgekehrt: vom Stundenlohn zum Monatslohn</h2>
+    <p>Die Rückrechnung ist ebenso einfach: <strong>Monatslohn = Stundenlohn × Monatsstunden</strong>. Ein Stundenlohn von 40 CHF bei 42 Wochenstunden, also 182 Monatsstunden, entspricht 40 × 182 = <strong>7'280 CHF Monatslohn</strong> brutto, beziehungsweise 87'360 CHF pro Jahr bei zwölf Zahlungen. Diese Richtung ist nützlich, wenn ein Stelleninserat einen Stundenlohn nennt und Sie ihn mit Ihrem heutigen Monatslohn vergleichen möchten — oder wenn Sie als Selbständige oder Selbständiger einen Stundensatz in ein Monatsäquivalent übersetzen wollen.</p>
+    <p>Achten Sie dabei auf die Annahmen hinter dem Stundenlohn: Gilt er für bezahlte Stunden inklusive Ferienanteil oder nur für effektiv gearbeitete Stunden? Enthält er Zuschläge? Diese Seite rechnet bewusst nur mit den genannten Annahmen — Wochenstunden, Monats- oder Jahreslohn — und erfindet keine Zuschlagssätze dazu. Massgebend sind Ihr Arbeitsvertrag und Ihre Lohnabrechnung.</p>
+
+    <h2>Brutto-Stundenlohn und eine vereinfachte Netto-Näherung</h2>
+    <p>Die bisher berechneten Stundenlöhne sind Bruttowerte. Für eine grobe Netto-Näherung können die Abzüge angesetzt werden, mit denen auch diese Website rechnet: <strong>AHV/IV/EO 5,3 Prozent</strong>, <strong>ALV 1,10 Prozent bis 148'200 CHF</strong> Jahreslohn und <strong>NBU ca. 1,5 Prozent</strong> als Näherungswert. Zusammen sind das vereinfacht 7,9 Prozent, solange der Jahreslohn unter der ALV-Grenze liegt. Auf 6'500 CHF Monatslohn wären das 513.50 CHF Abzüge und 5'986.50 CHF vor BVG und Steuern, also rechnerisch etwa 32.89 CHF netto pro Stunde bei 182 Monatsstunden — ausdrücklich eine vereinfachte Näherung, keine Abrechnung.</p>
+    <p>BVG-Beiträge und allfällige Quellensteuer hängen von Alter, Vorsorgeplan, Kanton und persönlicher Situation ab und lassen sich nicht mit einem einzigen Prozentsatz für alle angeben. Deshalb bleibt die Netto-Näherung hier bewusst grob. Für eine genauere Schätzung Ihres Nettolohns nutzen Sie den <a href="nettolohnrechner-schweiz.html">Nettolohnrechner Schweiz</a> und für die einzelnen Abzugzeilen die Erklärung zur <a href="lohnabrechnung-schweiz-erklaert.html">Lohnabrechnung Schweiz</a>.</p>
+
+    <h2>Annahmen und typische Fehler</h2>
+    <p>Der häufigste Fehler ist, den Monatslohn durch eine pauschale Stundenzahl zu teilen, die nicht zur eigenen Arbeitszeit passt — etwa immer durch 160 Stunden, obwohl der Vertrag 42 Wochenstunden vorsieht. Der zweite Fehler ist, den 13. Monatslohn zu vergessen und dadurch den eigenen Stundenlohn zu unterschätzen. Der dritte Fehler ist der Vergleich von Brutto- mit Nettowerten: Ein Stundenlohn aus einem Inserat ist in der Regel brutto, Ihr Kontoeingang dagegen netto. Der vierte Fehler ist, Ferien und Feiertage doppelt zu zählen: Die Durchschnittsrechnung mit 52 Wochen verteilt den Lohn auf alle bezahlten Stunden des Jahres; wer zusätzlich Ferienwochen abzieht, erhält einen höheren «Stundenlohn pro gearbeitete Stunde», muss das aber als andere Grösse benennen.</p>
+    <p>Für einen fairen Vergleich gilt deshalb: gleiche Formel, gleiche Annahmen, gleiche Lohnbestandteile. Notieren Sie zu jedem berechneten Stundenlohn kurz, ob der 13. Monatslohn enthalten ist, welche Wochenstunden Sie angesetzt haben und ob der Wert brutto oder netto ist. Mit diesen drei Angaben ist jede Zahl auf dieser Seite nachvollziehbar und mit anderen Angeboten vergleichbar.</p>
+
+    <h2>Fazit</h2>
+    <p>Stundenlohn berechnen heisst: Monatslohn durch Monatsstunden teilen, wobei Monatsstunden gleich Wochenstunden mal 52 durch 12 sind. <strong>6'500 CHF bei 42 Stunden pro Woche ergeben 35.71 CHF pro Stunde</strong>, mit 13. Monatslohn 38.69 CHF. Für Ihren eigenen Lohn rechnen Sie mit dem <a href="index.html">Lohnrechner auf der Startseite</a> oder dem <a href="gehaltsrechner-schweiz.html">Gehaltsrechner Schweiz</a> weiter.</p>
+
+    <h2>Häufige Fragen zum Stundenlohn in der Schweiz</h2>
+    <details><summary>Wie berechne ich den Stundenlohn aus dem Monatslohn?</summary><p>Teilen Sie den Monatslohn durch die Monatsstunden. Die Monatsstunden erhalten Sie aus Wochenstunden mal 52 geteilt durch 12. Beispiel: 6'500 CHF bei 42 Stunden pro Woche ergibt 182 Monatsstunden und 35.71 CHF pro Stunde.</p></details><details><summary>Wie viele Stunden hat ein Monat bei 42 Stunden pro Woche?</summary><p>42 Stunden mal 52 Wochen sind 2'184 Stunden pro Jahr, geteilt durch 12 also 182 Stunden pro Monat im Durchschnitt. Einzelne Kalendermonate haben mehr oder weniger Arbeitstage; der Durchschnitt ist die übliche Rechengrösse für Vergleiche.</p></details><details><summary>Zählt der 13. Monatslohn zum Stundenlohn?</summary><p>Für einen fairen Vergleich ja: Rechnen Sie den Jahreslohn inklusive 13. Monatslohn durch die Jahresstunden. Aus 6'500 CHF mal 13, also 84'500 CHF, werden bei 2'184 Jahresstunden 38.69 CHF pro Stunde statt 35.71 CHF ohne 13. Monatslohn.</p></details><details><summary>Ist der berechnete Stundenlohn brutto oder netto?</summary><p>Die Formel mit dem Monatslohn ergibt den Brutto-Stundenlohn. Für eine grobe Netto-Näherung müssten Abzüge berücksichtigt werden, zum Beispiel AHV 5,3 Prozent, ALV 1,10 Prozent bis 148'200 CHF und NBU ca. 1,5 Prozent als vereinfachte Annahme, vor BVG und Steuern.</p></details><details><summary>Warum unterscheiden sich Stundenlöhne bei gleichem Monatslohn?</summary><p>Weil die Wochenstunden den Nenner bestimmen: 6'500 CHF ergeben bei 40 Stunden pro Woche 37.50 CHF pro Stunde, bei 42 Stunden aber 35.71 CHF. Wer nur Monatslöhne vergleicht, übersieht diesen Unterschied.</p></details>
+  </article>
+  <section class="card faq"><h2>Weiterrechnen</h2><p>Zum <a href="index.html">Lohnrechner</a>, zum <a href="gehaltsrechner-schweiz.html">Gehaltsrechner Schweiz</a>, zum <a href="nettolohnrechner-schweiz.html">Nettolohnrechner Schweiz</a> oder zur Erklärung <a href="lohnabrechnung-schweiz-erklaert.html">Lohnabrechnung Schweiz erklärt</a>.</p></section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
