@@ -1,0 +1,309 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: mutterschaftsentschaedigung-schweiz-erklaert.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html
+  Keyword: Mutterschaftsentschädigung Schweiz erklärt
+  Post-upload steps (for the publisher): upload this file to the target repo, add the URL to sitemap.xml (lastmod 2027-01-01), link it from the homepage/blog listing (index.html), add incoming internal links from pflegezulage-schweiz-erklaert.html and betreuungszulage-schweiz-erklaert.html, request indexing only if Search Console is already signed in as aivideos146@gmail.com in that run's browser session (never sign in for this; if a sign-in page appears, leave indexing pending).
+  NOTE: cloned from pflegezulage-schweiz-erklaert.html (exact head/CSS/header/footer/JSON-LD structure); title/meta/keywords/canonical/hreflang/OG/Twitter/JSON-LD/dates/H1/body/FAQ/internal links replaced with new original content dated 2027-01-01. General/simplified explainer only, no legal advice.
+  Facts verified 2027-01-01 on official sources: Informationsstelle AHV/IV, Mutterschaftsentschädigung (https://www.ahv-iv.ch/de/Sozialversicherungen/Leistungen-der-EO-MSE-EAE-BUE-AdopE/Mutterschaftsentsch%C3%A4digung) — 14 Wochen/98 Tage ab Geburtstag, 80% des durchschnittlichen Erwerbseinkommens, max. 220 CHF/Tag, Maximum bei 8'250 CHF/Monat bzw. 99'000 CHF/Jahr selbstständig, 9 Monate AHV-versichert + mind. 5 Monate erwerbstätig, Antrag via Arbeitgeber bzw. direkt bei AHV-Ausgleichskasse, Geltendmachung bis 5 Jahre nach Ablauf, Spitalverlängerung >14 Tage max. 56 Tage unter Bedingungen, beitragspflichtig AHV/IV/EO (+ALV für Arbeitnehmerinnen), Auszahlung Monatsende bzw. <200 CHF/Monat am Ende; ch.ch Mutterschaftsurlaub (https://www.ch.ch/de/arbeit/familie-und-arbeit/mutterschaftsurlaub/) — 14 Wochen, 80%, max. 220 CHF/Tag, kantonale/Personalreglement/GAV-Lösungen können grosszügiger sein, Arbeitsaufnahme vor 14 Wochen beendet Restanspruch, erste 8 Wochen Arbeitsverbot. Examples recomputed in Python: 4'500x0.8/30=120/Tag x98=11'760; 6'000->160->15'680; 8'250->220->21'560; 10'000 capped 220->21'560.
+  PAA/related questions collected via browser.search (German, Switzerland-targeted queries) from official/competitor headings; competitor H2/H3 mined (UBS, familienleben.ch, ch.ch/AHV-IV): duration, prerequisites, amount, application, other parent. Gap heading competitors miss: 'Lohnabrechnung während der Mutterschaft prüfen: Taggeld, Abzüge und Arbeitgeber-Aufstockung getrennt sehen' with timeline/checklist asset.
+  Google Trends 30/90d attempted 2027-01-01 via direct fetch: HTTP 429, unreachable — no trend numbers claimed.
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mutterschaftsentschädigung Schweiz erklärt: 80 % &amp; 14 Wochen</title>
+<meta name="description" content="Mutterschaftsentschädigung Schweiz erklärt: 14 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.">
+<meta name="keywords" content="mutterschaftsentschädigung schweiz, mutterschaftsentschädigung erklärt, mutterschaftsurlaub schweiz, 80 prozent lohn mutterschaft, ahv ausgleichskasse mutterschaft">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="Mutterschaftsentschädigung Schweiz erklärt: 80 % &amp; 14 Wochen">
+<meta property="og:description" content="Mutterschaftsentschädigung Schweiz erklärt: 14 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mutterschaftsentschädigung Schweiz erklärt: 80 % &amp; 14 Wochen">
+<meta name="twitter:description" content="Mutterschaftsentschädigung Schweiz erklärt: 14 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/#website",
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+      "name": "LohnRechner Schweiz",
+      "inLanguage": "de-CH"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html#article",
+      "headline": "Mutterschaftsentschädigung Schweiz erklärt: 80 % & 14 Wochen",
+      "description": "Mutterschaftsentschädigung Schweiz erklärt: 14 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.",
+      "inLanguage": "de-CH",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html"
+      },
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mutterschaftsentschädigung Schweiz erklärt",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/mutterschaftsentschaedigung-schweiz-erklaert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie lange dauert die Mutterschaftsentschädigung in der Schweiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Anspruch beginnt am Tag der Geburt und endet spätestens nach 14 Wochen beziehungsweise 98 Tagen. Nehmen Sie die Erwerbstätigkeit in dieser Zeit ganz oder teilweise wieder auf, endet der Anspruch vorzeitig. In den ersten acht Wochen nach der Geburt dürfen Arbeitnehmerinnen nicht arbeiten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie hoch ist die Mutterschaftsentschädigung in der Schweiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie beträgt 80 Prozent des vor der Niederkunft erzielten durchschnittlichen Erwerbseinkommens, höchstens aber 220 Franken pro Tag. Das Maximum wird bei einem Monatseinkommen von 8'250 Franken erreicht, bei Selbstständigerwerbenden bei einem Jahreseinkommen von 99'000 Franken."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer hat Anspruch auf Mutterschaftsentschädigung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anspruch haben unter anderem Arbeitnehmerinnen und Selbstständigerwerbende, wenn sie in den neun Monaten unmittelbar vor der Geburt obligatorisch AHV-versichert waren und in dieser Zeit mindestens fünf Monate erwerbstätig waren. Auch arbeitslose oder arbeitsunfähige Mütter können unter den offiziellen Bedingungen anspruchsberechtigt sein."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie und wo beantrage ich die Mutterschaftsentschädigung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arbeitnehmerinnen machen den Anspruch via Arbeitgeber bei der zuständigen AHV-Ausgleichskasse geltend. Selbstständigerwerbende, arbeitslose oder arbeitsunfähige Mütter wenden sich direkt an die zuständige AHV-Ausgleichskasse. Der Anspruch kann bis fünf Jahre nach Ablauf des 14-wöchigen Mutterschaftsurlaubs geltend gemacht werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert, wenn mein Kind nach der Geburt im Spital bleiben muss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muss das Kind direkt nach der Geburt länger als 14 Tage im Spital bleiben, verlängert sich der Anspruch um die Spitalzeit, höchstens aber um 56 Tage. Dafür müssen Sie nach dem Mutterschaftsurlaub wieder eine Erwerbstätigkeit ausüben, die Spitaldauer angeben, ein ärztliches Attest vorlegen und die Weiterführung der Erwerbstätigkeit nachweisen."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html">13. Monatslohn</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html">Quellensteuer Tarif A0/B0</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero"><div class="wrap">
+<h1 id="titel">Mutterschaftsentschädigung Schweiz erklärt: 80 % &amp; 14 Wochen</h1>
+<p class="lead">Die <strong>Mutterschaftsentschädigung Schweiz erklärt</strong> in einem Satz: Nach der Geburt erhalten anspruchsberechtigte Mütter während <strong>14 Wochen beziehungsweise 98 Tagen</strong> ein Taggeld von <strong>80 Prozent</strong> ihres durchschnittlichen Erwerbseinkommens vor der Niederkunft, <strong>höchstens 220 Franken pro Tag</strong>. Entscheidend sind ausserdem die Voraussetzungen — in den neun Monaten vor der Geburt obligatorisch AHV-versichert und davon mindestens fünf Monate erwerbstätig — und der richtige Antragsweg über Arbeitgeber oder direkt bei der AHV-Ausgleichskasse. Diese Seite ist eine vereinfachte, allgemeine Erklärung mit nachgerechneten Beispielen und ersetzt keine Auskunft der zuständigen Ausgleichskasse.</p>
+</div></section>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › Mutterschaftsentschädigung Schweiz erklärt</nav>
+<article class="card prose" aria-labelledby="titel">
+<h2>Die Antwort in Kürze</h2>
+<p>Die Mutterschaftsentschädigung ist die finanzielle Seite des Mutterschaftsurlaubs: Sie ersetzt einen Teil des Erwerbseinkommens, während Sie nach der Geburt nicht arbeiten. Der Anspruch beginnt am Tag der Geburt und endet spätestens nach 14 Wochen beziehungsweise 98 Tagen. Das sind Kalendertage, nicht nur Arbeitstage — das Taggeld wird also auch für Wochenenden ausgerichtet. Nehmen Sie die Erwerbstätigkeit während dieser Zeit ganz oder teilweise wieder auf, endet der Anspruch vorzeitig; der Rest verfällt und lässt sich nicht einfach später anhängen. In den ersten acht Wochen nach der Geburt ist Arbeiten für Arbeitnehmerinnen zudem nicht erlaubt.</p>
+<p>Bezahlt wird die Entschädigung nicht als Prozentsatz Ihres letzten Monatslohns in einer einzigen Summe, sondern als Taggeld: 80 Prozent des vor der Niederkunft erzielten durchschnittlichen Erwerbseinkommens, gedeckelt bei 220 Franken pro Tag. Kantonale Regelungen, Personalreglemente und Gesamtarbeitsverträge können grosszügigere Lösungen vorsehen — etwa einen längeren Urlaub oder eine Aufstockung durch den Arbeitgeber. Was in Ihrem Fall gilt, steht deshalb immer in zwei Dokumenten: in der bundesrechtlichen Grundregel und in Ihrem Arbeitsvertrag beziehungsweise Reglement. Lesen Sie beides zusammen, bevor Sie Ihr Budget für die ersten Monate mit dem Kind planen.</p>
+<h2>Wer Anspruch hat: die Voraussetzungen im Detail</h2>
+<p>Anspruch haben Frauen, die im Zeitpunkt der Geburt Arbeitnehmerinnen oder Selbstständigerwerbende sind. Ebenfalls erfasst sind Mütter, die im Betrieb des Ehemannes oder der eingetragenen Partnerin beziehungsweise des eingetragenen Partners mitarbeiten und dafür einen Barlohn erhalten. Auch wer arbeitslos ist und bereits ein Taggeld der Arbeitslosenversicherung bezieht oder die Voraussetzungen dafür erfüllen würde, kann anspruchsberechtigt sein. Gleiches gilt für Mütter, die wegen Krankheit, Unfall oder Invalidität arbeitsunfähig sind und ein Taggeld einer Sozial- oder Privatversicherung beziehen, sofern dieses auf einem vorangegangenen Lohn berechnet wurde — sowie für Frauen in einem gültigen Arbeitsverhältnis, deren Lohnfortzahlung oder Taggeldanspruch ausgeschöpft ist.</p>
+<p>Zu dieser Situation am Geburtstag kommen zwei Zeitbedingungen: Sie waren während neun Monaten unmittelbar vor der Geburt im Sinne des AHV-Gesetzes obligatorisch versichert und haben in dieser Zeit mindestens fünf Monate lang eine Erwerbstätigkeit ausgeübt. Bei einer vorzeitigen Geburt verkürzt sich die Versicherungsfrist: auf sechs Monate bei Niederkunft vor dem siebten Schwangerschaftsmonat, auf sieben Monate vor dem achten und auf acht Monate vor dem neunten Schwangerschaftsmonat. Versicherungs- und Beschäftigungszeiten im Vereinigten Königreich oder in einem EU- oder EFTA-Mitgliedstaat werden berücksichtigt. Ob Ihre Zeiten zählen, entscheidet die Ausgleichskasse anhand Ihrer Unterlagen — sammeln Sie Arbeitsverträge, Lohnabrechnungen und Versicherungsnachweise früh, statt sie nach der Geburt zu suchen.</p>
+<h2>So wird die Entschädigung berechnet</h2>
+<p>Die Formel lautet: durchschnittliches Erwerbseinkommen vor der Niederkunft mal 80 Prozent, umgerechnet auf den Tag, höchstens 220 Franken. Das Maximum wird mit einem Monatseinkommen von 8'250 Franken erreicht — 8'250 mal 0,8 geteilt durch 30 Tage ergibt genau 220 Franken pro Tag. Bei Selbstständigerwerbenden wird das Maximum mit einem Jahreseinkommen von 99'000 Franken erreicht: 99'000 mal 0,8 geteilt durch 360 Tage ergibt ebenfalls 220 Franken. Wer mehr verdient, erhält bundesrechtlich nicht mehr als dieses Taggeld; eine allfällige Differenz kann nur ein Arbeitgeber, ein Gesamtarbeitsvertrag oder eine kantonale Regelung ausgleichen.</p>
+<table><thead><tr><th>Monatseinkommen (Beispiel)</th><th>Taggeld 80 %</th><th>98 Tage gesamt</th><th>Einordnung</th></tr></thead><tbody>
+<tr><td>4'500 CHF</td><td>120 CHF</td><td>11'760 CHF</td><td>unter dem Maximum</td></tr>
+<tr><td>6'000 CHF</td><td>160 CHF</td><td>15'680 CHF</td><td>unter dem Maximum</td></tr>
+<tr><td>8'250 CHF</td><td>220 CHF</td><td>21'560 CHF</td><td>Maximum erreicht</td></tr>
+<tr><td>10'000 CHF</td><td>220 CHF (gedeckelt)</td><td>21'560 CHF</td><td>über dem Maximum, Deckel wirkt</td></tr>
+</tbody></table>
+<p>Diese Beispiele sind bewusst einfach gehalten: Sie zeigen die Rechenlogik der offiziellen Formel, nicht Ihre persönliche Berechnung. Massgebend ist Ihr durchschnittliches Einkommen vor der Geburt, und die Ausgleichskasse stützt sich auf die Bescheinigung Ihres Arbeitgebers über Arbeitsverhältnis, massgebenden Lohn und allfällige Lohnzahlungen während des Taggeldbezugs. Für Ihre übrige Lohnplanung nutzen Sie den <a href="index.html">Lohnrechner Schweiz</a> und tragen die Entschädigung als eigenen Posten ein, getrennt vom ordentlichen Monatslohn.</p>
+<h2>Antrag und Auszahlung: wer was einreicht</h2>
+<p>Arbeitnehmerinnen machen den Anspruch via Arbeitgeber geltend: Sie melden sich bei ihm, er bescheinigt Dauer des Arbeitsverhältnisses, massgebenden Lohn und den während der Anspruchsdauer ausgerichteten Lohn und leitet den Antrag an die zuständige AHV-Ausgleichskasse weiter. Selbstständigerwerbende, arbeitslose oder arbeitsunfähige Mütter stellen den Antrag direkt bei der zuständigen Ausgleichskasse. Auch der Arbeitgeber kann den Anspruch geltend machen, wenn die Mutter es unterlässt und er während der Dauer einen Lohn ausrichtet; Angehörige können es, wenn die Mutter ihren Unterhalts- oder Unterstützungspflichten nicht nachkommt. Der Anspruch kann bis fünf Jahre nach Ablauf des 14-wöchigen Mutterschaftsurlaubs geltend gemacht werden — danach erlischt er. Diese lange Frist ist ein Sicherheitsnetz, kein Grund zu warten: Je früher der Antrag läuft, desto planbarer ist Ihr Geldfluss.</p>
+<p>Ausgerichtet wird die Entschädigung durch den Arbeitgeber beziehungsweise die Ausgleichskasse. Leistet der Arbeitgeber Lohnfortzahlungen, zahlt die Ausgleichskasse ihm die Entschädigung aus; in den übrigen Fällen zahlt sie direkt an die Mutter oder die auszahlungsberechtigte Person. Bei Differenzen mit dem Arbeitgeber oder besonderen Umständen — etwa Zahlungsunfähigkeit — kann die Mutter die direkte Auszahlung verlangen. Die Entschädigung wird am Ende eines Monats nachschüssig ausbezahlt; beträgt sie weniger als 200 Franken pro Monat, erfolgt die Auszahlung am Ende des Mutterschaftsurlaubs. Planen Sie diese Nachschüssigkeit in Ihrem Budget ein: Der erste Betrag kommt nicht am Geburtstag, sondern nach der Bearbeitung und Monatsabrechnung.</p>
+<h2>Besondere Situationen: Spital, andere Taggelder, anderer Elternteil</h2>
+<p>Muss Ihr Kind direkt nach der Geburt länger als 14 Tage im Spital bleiben, verlängert sich der Anspruch um die Spitalzeit, höchstens aber um 56 Tage. Voraussetzung ist, dass Sie nach dem Ende des Mutterschaftsurlaubs wieder eine Erwerbstätigkeit ausüben; dazu geben Sie auf dem Antragsformular die Spitaldauer an, legen ein ärztliches Attest vor und erbringen den Nachweis über die Weiterführung der Erwerbstätigkeit. Ein solcher Anspruch kann auch bestehen, wenn Sie Leistungen der Arbeitslosenversicherung beziehen, die Taggelder bis zur Geburt nicht ausgeschöpft haben und im Zeitpunkt der Geburt noch eine Rahmenfrist offen ist. Klären Sie diese Konstellation früh mit der Ausgleichskasse, weil sie Unterlagen verlangt, die Sie nur zeitnah vollständig haben.</p>
+<p>Fällt die Entschädigung mit anderen Leistungen zusammen — etwa Taggeldern der Arbeitslosen-, Invaliden-, Unfall- oder Militärversicherung — geht die Mutterschaftsentschädigung diesen vor und entspricht mindestens dem bisher bezogenen Taggeld. Und auch der andere Elternteil hat ein eigenes Recht: Erwerbstätige Väter beziehungsweise Ehefrauen von Frauen, die ein Kind geboren haben, können innerhalb der ersten sechs Monate nach der Geburt zwei Wochen bezahlten Urlaub beziehen, finanziert durch die Erwerbsersatzordnung. Das ist eine separate Leistung und verkürzt Ihren Anspruch nicht.</p>
+<h2>Abgrenzung zu Familien-, Geburts- und Betreuungszulage</h2>
+<p>Die Mutterschaftsentschädigung ersetzt Einkommen während 14 Wochen; sie ist keine Kinderleistung. Die <a href="familienzulage-schweiz-erklaert.html">Familienzulage Schweiz erklärt</a> — Kinder- und Ausbildungszulage — folgt dagegen dem Kind und läuft über Monate und Jahre. Die <a href="geburtszulage-schweiz-erklaert.html">Geburtszulage</a> ist, wo es sie gibt, eine einmalige Zulage bei der Geburt und ersetzt keinen Lohn. Die <a href="betreuungszulage-schweiz-erklaert.html">Betreuungszulage</a> meint auf dieser Website einen möglichen Beitrag an Kinderbetreuungskosten, etwa bei der Rückkehr in den Beruf. Und die <a href="pflegezulage-schweiz-erklaert.html">Pflegezulage</a> betrifft die Pflege von Angehörigen — ein ganz anderes Thema, das oft mit ähnlichen Wörtern gesucht wird. Wer diese Töpfe trennt, beantragt jede Leistung bei der richtigen Stelle und zur richtigen Zeit.</p>
+<p>Die offizielle Übersicht der Informationsstelle AHV/IV zur <a href="https://www.ahv-iv.ch/de/Sozialversicherungen/Leistungen-der-EO-MSE-EAE-BUE-AdopE/Mutterschaftsentsch%C3%A4digung" rel="nofollow noopener" target="_blank">Mutterschaftsentschädigung</a> beschreibt Anspruch, Voraussetzungen, Berechnung und Antrag aus Sicht der Sozialversicherungen; die Seite <a href="https://www.ch.ch/de/arbeit/familie-und-arbeit/mutterschaftsurlaub/" rel="nofollow noopener" target="_blank">Mutterschaftsurlaub auf ch.ch</a> fasst Dauer, Satz und Maximum kurz zusammen. Prüfen Sie Ihren konkreten Fall dort beziehungsweise bei Ihrer Ausgleichskasse.</p>
+<h2>Lohnabrechnung während der Mutterschaft prüfen: Taggeld, Abzüge und Arbeitgeber-Aufstockung getrennt sehen</h2>
+<p>Dieser Abschnitt ist der praktische Kern dieser Seite, weil er zeigt, was nach der Zusage auf Ihrer Abrechnung stehen sollte. Die direkt ausgerichtete Mutterschaftsentschädigung gilt als Einkommen: Darauf müssen AHV-, IV- und EO-Beiträge entrichtet werden, und für Arbeitnehmerinnen wird zudem der Beitrag an die Arbeitslosenversicherung abgezogen. Der Betrag wird in Ihr individuelles AHV-Konto eingetragen und kann bei künftigen Renten mitberücksichtigt werden. Wie AHV-Beiträge auf einer Abrechnung erscheinen, erklärt die Seite zum <a href="ahv-beitrag-schweiz-abzug.html">AHV-Beitrag Schweiz</a>; den Aufbau der Abrechnung selbst zeigt die <a href="lohnabrechnung-schweiz-erklaert.html">Lohnabrechnung Schweiz erklärt</a>.</p>
+<p>Prüfen Sie jede Abrechnung während der 14 Wochen in drei Blöcken. Erstens das Taggeld selbst: Stimmt der Tagessatz mit 80 Prozent Ihres massgebenden Einkommens beziehungsweise mit dem Maximum von 220 Franken, und stimmen die abgerechneten Kalendertage? Zweitens die Abzüge: Erscheinen AHV/IV/EO und gegebenenfalls ALV als eigene Zeilen, statt pauschal zu fehlen oder doppelt zu laufen? Drittens die Arbeitgeber-Leistung: Zahlt Ihr Arbeitgeber freiwillig oder nach Reglement mehr als die bundesrechtliche Entschädigung — etwa den vollen Lohn —, muss diese Aufstockung getrennt erkennbar sein, damit Sie wissen, welcher Teil nach 14 Wochen wegfällt. Auch der Versicherungsschutz läuft weiter: Arbeitnehmerinnen bleiben während des Mutterschaftsurlaubs obligatorisch unfallversichert und sind grundsätzlich von der Prämienzahlung befreit, und der Schutz der beruflichen Vorsorge wird im gleichen Umfang weitergeführt, wobei die Arbeitnehmerin die Herabsetzung des koordinierten Lohns verlangen kann. Fragen zur Höhe der BVG-Beiträge beantwortet Ihre Vorsorgeeinrichtung; auf der Mutterschaftsentschädigung selbst werden keine BVG-Beiträge erhoben.</p>
+<h2>Zeitstrahl und Checkliste: von der Geburt bis zur Rückkehr</h2>
+<table><thead><tr><th>Zeitpunkt</th><th>Was zu tun / zu prüfen ist</th><th>Wer</th></tr></thead><tbody>
+<tr><td>Vor der Geburt</td><td>Arbeitsvertrag, Personalreglement und Gesamtarbeitsvertrag auf Aufstockung oder längeren Urlaub prüfen; Unterlagen zu AHV-Versicherung und Erwerbstätigkeit sammeln</td><td>Sie, Arbeitgeber</td></tr>
+<tr><td>Tag der Geburt</td><td>Anspruch beginnt; 14 Wochen beziehungsweise 98 Kalendertage laufen; erste acht Wochen Arbeitsverbot beachten</td><td>—</td></tr>
+<tr><td>Nach der Geburt</td><td>Antrag via Arbeitgeber oder direkt bei der AHV-Ausgleichskasse einreichen; Arbeitgeber bescheinigt Arbeitsverhältnis und massgebenden Lohn</td><td>Sie, Arbeitgeber, Ausgleichskasse</td></tr>
+<tr><td>Bei Spitalaufenthalt des Kindes über 14 Tage</td><td>Verlängerung um Spitalzeit (maximal 56 Tage) mit ärztlichem Attest und Nachweis der Weiterführung der Erwerbstätigkeit beantragen</td><td>Sie, Ausgleichskasse</td></tr>
+<tr><td>Monatsende</td><td>Auszahlung nachschüssig prüfen; unter 200 Franken pro Monat erst am Ende des Urlaubs; Abzüge AHV/IV/EO und ALV kontrollieren</td><td>Arbeitgeber / Ausgleichskasse</td></tr>
+<tr><td>Vor Ablauf der 14 Wochen</td><td>Rückkehr planen: Arbeitsaufnahme beendet den Restanspruch; Teilzeit-Rückkehr vorher mit Arbeitgeber und Ausgleichskasse klären</td><td>Sie, Arbeitgeber</td></tr>
+<tr><td>Bis 5 Jahre nach Ablauf</td><td>Letzte Frist zur Geltendmachung; danach erlischt der Anspruch</td><td>Sie</td></tr>
+</tbody></table>
+<p>Die Checkliste dazu in Kurzform: Voraussetzungen (neun Monate AHV, fünf Monate Erwerbstätigkeit) dokumentiert; Antragsweg geklärt; Tagessatz mit der Formel 80 Prozent und Maximum 220 Franken nachgerechnet; Auszahlungstermin und Nachschüssigkeit im Budget; Abzüge und allfällige Arbeitgeber-Aufstockung getrennt geprüft; Rückkehrdatum so gewählt, dass kein Restanspruch unbeabsichtigt verfällt. Für die Zeit danach helfen der <a href="nettolohnrechner-schweiz.html">Nettolohnrechner Schweiz</a> und die Übersicht zur Betreuungszulage, wenn Kinderbetreuungskosten anfallen.</p>
+<h2>Typische Fehler und Missverständnisse</h2>
+<p>Der erste Fehler ist, mit 100 Prozent Lohn zu rechnen, obwohl die bundesrechtliche Entschädigung 80 Prozent beträgt und bei 220 Franken pro Tag gedeckelt ist — wer 10'000 Franken verdient, erhält nicht 8'000, sondern maximal das Taggeld von 220 Franken. Der zweite ist, 98 Arbeitstage statt Kalendertage anzunehmen und die Dauer zu überschätzen. Der dritte ist, den Urlaub zu unterbrechen oder Teilzeit zu arbeiten und zu erwarten, der Rest bleibe erhalten: Die Wiederaufnahme der Erwerbstätigkeit beendet den Anspruch vorzeitig. Der vierte Fehler ist, den Antrag aufzuschieben, weil die Fünfjahresfrist lang wirkt, und dann mit Nachschüssigkeit und Bearbeitungszeit in einen Engpass zu laufen.</p>
+<p>Ein fünftes Missverständnis ist, die Entschädigung mit der Geburts- oder Familienzulage zu verwechseln und nur einen der Ansprüche zu stellen. Und schliesslich: Grosszügigere kantonale, betriebliche oder gesamtarbeitsvertragliche Lösungen sind möglich, aber sie stehen nicht im Bundesrecht — sie stehen in Ihrem Reglement. Diese Seite ist allgemeine, vereinfachte Information und ersetzt keine Rechts-, Steuer- oder Sozialversicherungsberatung für Ihren Einzelfall.</p>
+<h2>Fazit</h2>
+<p>Die Mutterschaftsentschädigung gibt Ihnen 14 Wochen beziehungsweise 98 Tage ab Geburtstag ein Taggeld von 80 Prozent Ihres durchschnittlichen Erwerbseinkommens, höchstens 220 Franken pro Tag — bei 6'000 Franken Monatseinkommen zum Beispiel 160 Franken pro Tag und 15'680 Franken über die ganze Dauer, bei 8'250 Franken und darüber maximal 21'560 Franken. Voraussetzung sind neun Monate AHV-Versicherung und fünf Monate Erwerbstätigkeit vor der Geburt; beantragt wird via Arbeitgeber oder direkt bei der AHV-Ausgleichskasse. Rechnen Sie Ihren Tagessatz nach, prüfen Sie Abzüge und Aufstockung getrennt auf der Lohnabrechnung und planen Sie die Rückkehr so, dass kein Anspruch verfällt: Dann ist aus der Formel ein verlässlicher Budgetposten für die ersten Monate geworden.</p>
+<h2>Häufige Fragen zur Mutterschaftsentschädigung in der Schweiz</h2>
+<details><summary>Wie lange dauert die Mutterschaftsentschädigung in der Schweiz?</summary><p>Der Anspruch beginnt am Tag der Geburt und endet spätestens nach 14 Wochen beziehungsweise 98 Tagen. Nehmen Sie die Erwerbstätigkeit in dieser Zeit ganz oder teilweise wieder auf, endet der Anspruch vorzeitig. In den ersten acht Wochen nach der Geburt dürfen Arbeitnehmerinnen nicht arbeiten.</p></details><details><summary>Wie hoch ist die Mutterschaftsentschädigung in der Schweiz?</summary><p>Sie beträgt 80 Prozent des vor der Niederkunft erzielten durchschnittlichen Erwerbseinkommens, höchstens aber 220 Franken pro Tag. Das Maximum wird bei einem Monatseinkommen von 8&#x27;250 Franken erreicht, bei Selbstständigerwerbenden bei einem Jahreseinkommen von 99&#x27;000 Franken.</p></details><details><summary>Wer hat Anspruch auf Mutterschaftsentschädigung?</summary><p>Anspruch haben unter anderem Arbeitnehmerinnen und Selbstständigerwerbende, wenn sie in den neun Monaten unmittelbar vor der Geburt obligatorisch AHV-versichert waren und in dieser Zeit mindestens fünf Monate erwerbstätig waren. Auch arbeitslose oder arbeitsunfähige Mütter können unter den offiziellen Bedingungen anspruchsberechtigt sein.</p></details><details><summary>Wie und wo beantrage ich die Mutterschaftsentschädigung?</summary><p>Arbeitnehmerinnen machen den Anspruch via Arbeitgeber bei der zuständigen AHV-Ausgleichskasse geltend. Selbstständigerwerbende, arbeitslose oder arbeitsunfähige Mütter wenden sich direkt an die zuständige AHV-Ausgleichskasse. Der Anspruch kann bis fünf Jahre nach Ablauf des 14-wöchigen Mutterschaftsurlaubs geltend gemacht werden.</p></details><details><summary>Was passiert, wenn mein Kind nach der Geburt im Spital bleiben muss?</summary><p>Muss das Kind direkt nach der Geburt länger als 14 Tage im Spital bleiben, verlängert sich der Anspruch um die Spitalzeit, höchstens aber um 56 Tage. Dafür müssen Sie nach dem Mutterschaftsurlaub wieder eine Erwerbstätigkeit ausüben, die Spitaldauer angeben, ein ärztliches Attest vorlegen und die Weiterführung der Erwerbstätigkeit nachweisen.</p></details>
+</article>
+<section class="card faq"><h2>Weiterrechnen</h2><p>Zum <a href="index.html">Lohnrechner</a>, zur Seite <a href="familienzulage-schweiz-erklaert.html">Familienzulage Schweiz erklärt</a>, zur <a href="geburtszulage-schweiz-erklaert.html">Geburtszulage Schweiz erklärt</a>, zur Seite <a href="betreuungszulage-schweiz-erklaert.html">Betreuungszulage Schweiz erklärt</a>, zur <a href="pflegezulage-schweiz-erklaert.html">Pflegezulage Schweiz erklärt</a> oder zum <a href="nettolohnrechner-schweiz.html">Nettolohnrechner Schweiz</a>.</p></section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
