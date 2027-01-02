@@ -1,0 +1,336 @@
+<!--
+DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/lohnrechner-schweiz
+  Target filename: vaterschaftsentschaedigung-schweiz-erklaert.html
+  Target URL: https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html
+  Keyword: Vaterschaftsentschädigung Schweiz erklärt
+  Post-upload steps (for the publisher): upload this file to the target repo, add the URL to sitemap.xml (lastmod 2027-01-02), link it from the homepage/blog listing (index.html), add incoming internal links from mutterschaftsentschaedigung-schweiz-erklaert.html and pflegezulage-schweiz-erklaert.html, request indexing only if Search Console is already signed in as aivideos146@gmail.com in that run's browser session (never sign in for this). Prepared publish edits: drafts/publish-edits-2027-01-02/lohnrechner-schweiz/ (sitemap.xml, index.html, mutterschaftsentschaedigung-schweiz-erklaert.html, pflegezulage-schweiz-erklaert.html), fetched live 2027-01-02.
+  NOTE: cloned from mutterschaftsentschaedigung-schweiz-erklaert.html (exact head/CSS/header/footer structure); title/meta/keywords/canonical/hreflang/OG/Twitter/JSON-LD/dates/H1/body/FAQ/internal links replaced with new original content dated 2027-01-02. General/simplified explainer only, no legal advice. Target verified HTTP 404 live 2027-01-02.
+  Facts verified 2027-01-02 via browser.search on official BSV page EO bei Vaterschaft (https://www.bsv.admin.ch/de/eo-bei-vaterschaft, linked rel=nofollow on page): 2 weeks leave within 6 months of birth, whole or by days; part-time 10 days per workload = 14 daily allowances at 80% of effective part-time income; legal father / wife of mother; employed or receiving corresponding daily allowance at birth; 9 months AHV-insured + at least 5 months employed; 80% of average income, max 220 CHF/day, 14 allowances = max 3'080 CHF; not automatic, apply at Ausgleichskasse, paid to employer if salary continued; no claim on adoption; EO contribution 0,5% of salary, employer pays half for employees; 2024 revision survivor rule noted generally. Examples recomputed in Python: 4'500/30x0.8=120/day x14=1'680; 6'000->160->2'240; 7'500->200->2'800; 8'250->220->3'080; 10'000 capped 220->3'080. Example salaries labelled as assumptions.
+  PAA/related questions via German browser.search 2027-01-02 from official/competitor headings: Dauer, Hohe, Anspruch, Antrag, Adoption. Gap heading: "Lohnabrechnung wahrend des Vaterschaftsurlaubs prufen: Taggeld, Abzuge und Aufstockung getrennt sehen" with timeline/checklist asset. Google Trends attempted 2027-01-02, HTTP 429, no trend numbers claimed.
+-->
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaterschaftsentschädigung Schweiz erklärt: 80 % &amp; 2 Wochen</title>
+<meta name="description" content="Vaterschaftsentschädigung Schweiz erklärt: 2 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.">
+<meta name="keywords" content="vaterschaftsentschädigung schweiz, vaterschaftsurlaub schweiz, entschädigung des andern elternteils, 80 prozent lohn vaterschaft, ahv ausgleichskasse vaterschaft">
+<link rel="canonical" href="https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LohnRechner Schweiz">
+<meta name="theme-color" content="#DA291C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="LohnRechner Schweiz">
+<meta property="og:title" content="Vaterschaftsentschädigung Schweiz erklärt: 80 % &amp; 2 Wochen">
+<meta property="og:description" content="Vaterschaftsentschädigung Schweiz erklärt: 2 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.">
+<meta property="og:url" content="https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html">
+<meta property="og:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vaterschaftsentschädigung Schweiz erklärt: 80 % &amp; 2 Wochen">
+<meta name="twitter:description" content="Vaterschaftsentschädigung Schweiz erklärt: 2 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.">
+<meta name="twitter:image" content="https://mirzacreative.github.io/lohnrechner-schweiz/assets/logo.svg">
+<link rel="alternate" hreflang="de-CH" href="https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/#website",
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/",
+      "name": "LohnRechner Schweiz",
+      "inLanguage": "de-CH"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html#article",
+      "headline": "Vaterschaftsentschädigung Schweiz erklärt: 80 % & 2 Wochen",
+      "description": "Vaterschaftsentschädigung Schweiz erklärt: 2 Wochen, 80 Prozent des Einkommens, maximal 220 Franken pro Tag – Anspruch, Antrag und Rechenbeispiele.",
+      "inLanguage": "de-CH",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LohnRechner Schweiz",
+        "url": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html"
+      },
+      "url": "https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Vaterschaftsentschädigung Schweiz erklärt: 80 % & 2 Wochen",
+          "item": "https://mirzacreative.github.io/lohnrechner-schweiz/vaterschaftsentschaedigung-schweiz-erklaert.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie lange dauert der Vaterschaftsurlaub in der Schweiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zwei Wochen, also zehn Arbeitstage beziehungsweise 14 Taggelder. Der Urlaub kann am Stück oder tageweise bezogen werden, muss aber innerhalb von sechs Monaten ab der Geburt genommen werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie hoch ist die Vaterschaftsentschädigung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens vor der Geburt, höchstens 220 Franken pro Tag. Für die zwei Wochen werden 14 Taggelder ausbezahlt, also höchstens 3'080 Franken."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer hat Anspruch auf die Entschädigung des andern Elternteils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der rechtliche Vater des Kindes beziehungsweise die Ehefrau der Mutter, wenn sie bei der Geburt erwerbstätig sind oder ein entsprechendes Taggeld beziehen, in den neun Monaten vor der Geburt AHV-versichert waren und mindestens fünf Monate erwerbstätig waren."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich die Vaterschaftsentschädigung beantragen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Sie wird nicht automatisch ausbezahlt, sondern bei der zuständigen AHV-Ausgleichskasse beantragt – bei Arbeitnehmenden in der Regel über den Arbeitgeber, bei Selbstständigen direkt bei der eigenen Kasse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es Vaterschaftsentschädigung bei Adoption?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Bei einer Adoption besteht kein Anspruch auf die Entschädigung des andern Elternteils; für adoptierende Eltern gibt es stattdessen die Adoptionsentschädigung mit eigenen Voraussetzungen."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LohnRechner Schweiz – Startseite">
+      <img src="assets/logo.svg" alt="LohnRechner Schweiz Logo" width="38" height="38">
+      <span>LohnRechner Schweiz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Rechner</a></li>
+      <li><a href="lohnrechner-schweiz-erklaert.html">Anleitung</a></li>
+      <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich</a></li>
+      <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern</a></li>
+      <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf</a></li>
+      <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug</a></li>
+      <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz</a></li>
+      <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt</a></li>
+      <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+      <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura</a></li>
+      <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern</a></li>
+      <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau</a></li>
+      <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg</a></li>
+      <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt</a></li>
+      <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft</a></li>
+      <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri</a></li>
+      <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden</a></li>
+      <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden</a></li>
+      <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden</a></li>
+      <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden</a></li>
+      <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden</a></li>
+      <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau</a></li>
+      <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin</a></li>
+      <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis</a></li>
+      <li><a href="quellensteuer-kantone.html">Quellensteuer</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html">13. Monatslohn</a></li>
+      <li><a href="13-monatslohn-schweiz-netto.html">Quellensteuer Tarif A0/B0</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+    </ul>
+  </div>
+</header>
+<section class="hero"><div class="wrap">
+<h1 id="titel">Vaterschaftsentschädigung Schweiz erklärt: 80 % &amp; 2 Wochen</h1>
+<p class="lead">Die <strong>Vaterschaftsentschädigung Schweiz erklärt</strong> in einem Satz: Erwerbstätige Väter beziehungsweise die Ehefrau der Mutter erhalten für <strong>zwei Wochen Urlaub</strong> innerhalb von sechs Monaten nach der Geburt ein Taggeld von <strong>80 Prozent</strong> ihres durchschnittlichen Erwerbseinkommens, <strong>höchstens 220 Franken pro Tag</strong>. Gesetzlich heisst die Leistung seit 2024 «Entschädigung des andern Elternteils»; der umgangssprachliche Name Vaterschaftsentschädigung ist aber weiterhin gebräuchlich.</p>
+</div></section>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Brotkrumen"><a href="index.html">Start</a> › Vaterschaftsentschädigung Schweiz erklärt</nav>
+<article class="card prose" aria-labelledby="titel">
+
+<h2>Die Antwort in Kürze</h2>
+<p>Die Vaterschaftsentschädigung ist die finanzielle Seite des Vaterschaftsurlaubs: Sie ersetzt einen Teil des Erwerbseinkommens, während Sie nach der Geburt Ihres Kindes Urlaub beziehen. Der Anspruch umfasst zwei Wochen, also zehn Arbeitstage beziehungsweise 14 Taggelder, weil das Taggeld auch für Wochenenden ausgerichtet wird. Der Urlaub kann am Stück oder tageweise bezogen werden, muss aber innerhalb von sechs Monaten ab der Geburt genommen werden; was in dieser Frist nicht bezogen wird, verfällt. Teilzeiterwerbstätige haben Anspruch auf zehn Urlaubstage entsprechend ihrem Beschäftigungsgrad, was ebenfalls 14 Taggeldern in Höhe von 80 Prozent des effektiven Teilzeiteinkommens entspricht.</p>
+<p>Bezahlt wird die Entschädigung als Taggeld: 80 Prozent des vor der Geburt erzielten durchschnittlichen Erwerbseinkommens, gedeckelt bei 220 Franken pro Tag. Für die zwei Wochen ergibt das höchstens 3'080 Franken. Kantonale Regelungen, Personalreglemente und Gesamtarbeitsverträge können grosszügigere Lösungen vorsehen, etwa einen längeren Urlaub oder eine Aufstockung durch den Arbeitgeber. Was in Ihrem Fall gilt, steht deshalb immer in zwei Dokumenten: in der bundesrechtlichen Grundregel und in Ihrem Arbeitsvertrag beziehungsweise Reglement. Lesen Sie beides zusammen, bevor Sie Ihr Budget für die ersten Monate mit dem Kind planen. Die Angaben auf dieser Seite sind allgemeine Informationen und keine Rechtsberatung; massgebend sind die Merkblätter der Ausgleichskassen und die offiziellen Stellen, die unten verlinkt sind.</p>
+
+<h2>Wer Anspruch hat: die Voraussetzungen im Detail</h2>
+<p>Anspruchsberechtigt ist der rechtliche Vater des Kindes beziehungsweise die Ehefrau der Mutter. Das Kindesverhältnis zum Vater entsteht durch die Eheschliessung mit der Mutter, durch Vaterschaftsanerkennung oder durch ein Gerichtsurteil. Der Anspruch der Ehefrau der Mutter entsteht, wenn sie im Zeitpunkt der Geburt mit der Mutter verheiratet ist und das Kind nach dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung durch eine Samenspende gezeugt wurde. Bei einer Adoption besteht kein Anspruch auf die Entschädigung des andern Elternteils; für adoptierende Eltern gibt es stattdessen eine eigene Adoptionsentschädigung mit anderen Voraussetzungen, die wir auf der Seite zur <a href="adoptionszulage-schweiz-erklaert.html">Adoptionsentschädigung</a> erklären.</p>
+<p>Im Zeitpunkt der Geburt müssen Sie eine unselbstständige oder selbstständige Erwerbstätigkeit ausüben. Auch wer wegen Arbeitslosigkeit oder wegen Arbeitsunfähigkeit aufgrund von Krankheit, Unfall oder Invalidität entsprechende Taggelder bezieht, kann anspruchsberechtigt sein. Dazu kommen zwei Zeitbedingungen: Sie waren in den neun Monaten unmittelbar vor der Geburt obligatorisch bei der AHV versichert und haben in dieser Zeit während mindestens fünf Monaten eine Erwerbstätigkeit ausgeübt. Diese 9-und-5-Monate-Regel ist dieselbe wie bei der <a href="mutterschaftsentschaedigung-schweiz-erklaert.html">Mutterschaftsentschädigung</a>, die wir in der verlinkten Übersicht erklären.</p>
+<p>Finanziert wird der Urlaub über die Erwerbsersatzordnung (EO), also überwiegend mit Beiträgen der Erwerbstätigen und der Arbeitgeber. Der EO-Beitrag entspricht 0,5 Prozent des Lohnes; bei Arbeitnehmenden übernehmen die Arbeitgeber die Hälfte davon. Die Entschädigung ist damit keine Leistung des einzelnen Arbeitgebers, sondern eine Sozialversicherung, auch wenn der Arbeitgeber sie in der Praxis oft über die Lohnabrechnung weiterleitet.</p>
+
+<h2>So wird die Entschädigung berechnet</h2>
+<p>Das Taggeld beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens vor der Geburt, höchstens aber 220 Franken pro Tag. Bei Arbeitnehmenden wird der Monatslohn zur Berechnung in der Regel durch 30 geteilt und mit 80 Prozent multipliziert. Die folgende Tabelle zeigt vier durchgerechnete Beispiele; die Monatslöhne sind Annahmen zur Veranschaulichung, die Formel ist die offizielle Grundregel.</p>
+<table>
+<thead><tr><th>Monatslohn (Annahme)</th><th>Rechnung pro Tag</th><th>Taggeld</th><th>14 Taggelder</th></tr></thead>
+<tbody>
+<tr><td>4'500 CHF</td><td>4'500 / 30 × 80 %</td><td>120 CHF</td><td>1'680 CHF</td></tr>
+<tr><td>6'000 CHF</td><td>6'000 / 30 × 80 %</td><td>160 CHF</td><td>2'240 CHF</td></tr>
+<tr><td>7'500 CHF</td><td>7'500 / 30 × 80 %</td><td>200 CHF</td><td>2'800 CHF</td></tr>
+<tr><td>8'250 CHF</td><td>8'250 / 30 × 80 % = 220 CHF</td><td>220 CHF (Maximum)</td><td>3'080 CHF</td></tr>
+<tr><td>10'000 CHF</td><td>10'000 / 30 × 80 % = 266.67 CHF, gedeckelt</td><td>220 CHF (Maximum)</td><td>3'080 CHF</td></tr>
+</tbody></table>
+<p>Das Maximum von 220 Franken pro Tag wird bei einem Monatslohn von 8'250 Franken erreicht; darüber steigt die Entschädigung nicht weiter mit. Wer mehr verdient, erhält also weniger als 80 Prozent seines Lohnes ersetzt, sofern der Arbeitgeber nicht freiwillig oder aufgrund eines Reglements aufstockt. Prüfen Sie deshalb in Ihrem Vertrag, ob eine Aufstockung auf 100 Prozent oder ein längerer Urlaub vorgesehen ist. Auf dem Taggeld werden Beiträge an AHV, IV und EO abgezogen, bei Arbeitnehmenden auch an die Arbeitslosenversicherung, und die Entschädigung ist als Einkommen steuerbar. Wie sich das auf dem Lohnausweis zeigt, erklären wir in der Übersicht zur <a href="lohnabrechnung-schweiz-erklaert.html">Lohnabrechnung Schweiz</a>.</p>
+
+<h2>Antrag und Auszahlung: wer was einreicht</h2>
+<p>Die Entschädigung wird nicht automatisch ausbezahlt. Sie muss bei der zuständigen AHV-Ausgleichskasse beantragt werden. Bei Arbeitnehmenden läuft der Antrag in der Regel über den Arbeitgeber, der die Lohnangaben bestätigt; Selbstständige reichen ihn direkt bei ihrer eigenen Ausgleichskasse ein. Die Entschädigung wird an den Arbeitgeber ausbezahlt, wenn dieser Ihnen während des Urlaubs weiterhin Lohn entrichtet; andernfalls geht sie direkt an Sie. Ausgerichtet wird sie als einmalige Zahlung, sobald alle Urlaubstage bezogen wurden oder die sechsmonatige Rahmenfrist abgelaufen ist.</p>
+<p>Praktisch heisst das: Melden Sie den geplanten Urlaub frühzeitig beim Arbeitgeber, beziehen Sie die Tage innerhalb der Sechsmonatsfrist und reichen Sie das Anmeldeformular mit den nötigen Belegen ein, sobald der Bezug feststeht. Die offiziellen Informationen des Bundesamts für Sozialversicherungen finden Sie auf der Seite <a href="https://www.bsv.admin.ch/de/eo-bei-vaterschaft" rel="nofollow">EO bei Vaterschaft (bsv.admin.ch)</a>. Für die Berechnung Ihres Nettolohns ausserhalb der Urlaubszeit hilft der <a href="index.html">Lohnrechner Schweiz auf der Startseite</a>.</p>
+
+<h2>Besondere Situationen: Teilzeit, Arbeitslosigkeit, Tod der Mutter</h2>
+<p>Bei Teilzeit richtet sich der Urlaub nach dem Beschäftigungsgrad: zehn Urlaubstage entsprechend dem Pensum, entschädigt mit 14 Taggeldern auf Basis des effektiven Teilzeiteinkommens. Wer bei der Geburt arbeitslos ist oder wegen Krankheit, Unfall oder Invalidität Taggelder bezieht, kann ebenfalls Anspruch haben, sofern die Versicherungs- und Erwerbsbedingungen erfüllt sind. Die Entschädigung des andern Elternteils schliesst den gleichzeitigen Bezug bestimmter anderer Taggelder aus, etwa der Arbeitslosen-, Invaliden- oder Unfallversicherung; die Ausgleichskasse prüft die Abgrenzung im Einzelfall.</p>
+<p>Eine besondere Regel gilt seit der EO-Revision per 1. Januar 2024: Stirbt die Mutter kurz nach der Geburt, soll der überlebende Vater beziehungsweise die überlebende Ehefrau Anspruch auf einen längeren Urlaub von 14 Wochen erhalten, damit die Betreuung des Kindes gesichert ist. Die genauen Bedingungen stehen in den Merkblättern der Ausgleichskassen; in einer solchen Situation ist der direkte Kontakt mit der zuständigen Kasse der richtige erste Schritt. Generell gilt: Je ungewöhnlicher die Situation, desto wichtiger ist die Auskunft der Ausgleichskasse statt einer allgemeinen Übersicht wie dieser.</p>
+
+<h2>Abgrenzung zu Mutterschafts-, Familien- und Betreuungszulage</h2>
+<p>Die Vaterschaftsentschädigung wird oft mit anderen Familienleistungen verwechselt. Die <a href="mutterschaftsentschaedigung-schweiz-erklaert.html">Mutterschaftsentschädigung</a> dauert 14 Wochen beziehungsweise 98 Tage und richtet sich an die Mutter. Die <a href="familienzulage-schweiz-erklaert.html">Familienzulagen</a> mit Kinder- und Ausbildungszulage sind monatliche Beiträge an die Kosten der Kinder, keine Lohnersatzleistung für einen Urlaub. Die <a href="betreuungszulage-schweiz-erklaert.html">Betreuungsentschädigung</a> betrifft Eltern, die ein gesundheitlich schwer beeinträchtigtes Kind betreuen, und die <a href="pflegezulage-schweiz-erklaert.html">Pflegeentschädigung</a> andere Betreuungssituationen. Jede Leistung hat eigene Voraussetzungen, eigene Fristen und ein eigenes Formular; wer sie vermischt, riskiert verpasste Fristen.</p>
+
+<h2>Lohnabrechnung während des Vaterschaftsurlaubs prüfen: Taggeld, Abzüge und Aufstockung getrennt sehen</h2>
+<p>Die meisten Leitfäden erklären Anspruch und Höhe, aber nicht, wie die Entschädigung auf der Lohnabrechnung aussieht. Prüfen Sie deshalb diese vier Zeilen getrennt: erstens das EO-Taggeld als Bruttobetrag für die bezogenen Urlaubstage, zweitens die darauf abgezogenen Sozialversicherungsbeiträge, drittens eine allfällige Aufstockung durch den Arbeitgeber als eigene Lohnart und viertens den normalen Lohn für die übrige Zeit des Monats. Wenn der Arbeitgeber den Lohn während des Urlaubs weiterzahlt und die Entschädigung von der Kasse erhält, darf Ihr Nettolohn in dieser Zeit nicht doppelt gekürzt werden: Die Aufstockung ist dann die Differenz zwischen Ihrem üblichen Lohn und dem Taggeld.</p>
+<table>
+<thead><tr><th>Zeile auf der Abrechnung</th><th>Was sie bedeutet</th><th>Prüffrage</th></tr></thead>
+<tbody>
+<tr><td>EO-Taggeld (14 Tage)</td><td>80 % des Einkommens, max. 220 CHF/Tag</td><td>Stimmt die Zahl der Urlaubstage?</td></tr>
+<tr><td>Sozialabzüge auf dem Taggeld</td><td>AHV/IV/EO, bei Angestellten auch ALV</td><td>Werden sie nur einmal abgezogen?</td></tr>
+<tr><td>Arbeitgeber-Aufstockung</td><td>Freiwillige oder reglementarische Differenz zum Lohn</td><td>Steht sie im Vertrag oder Reglement?</td></tr>
+<tr><td>Restlicher Monatslohn</td><td>Lohn für die gearbeitete Zeit</td><td>Ist der Monat korrekt aufgeteilt?</td></tr>
+</tbody></table>
+<p>Stimmt eine Zeile nicht, fragen Sie zuerst die Lohnbuchhaltung und dann die Ausgleichskasse; beide können ihre Berechnung offenlegen. Bewahren Sie Anmeldeformular, Verfügung der Kasse und die Lohnabrechnungen der betroffenen Monate zusammen auf, damit Sie die Beträge auch bei der Steuererklärung korrekt deklarieren können.</p>
+
+<h2>Zeitstrahl und Checkliste: von der Geburt bis zur Auszahlung</h2>
+<ol>
+<li><strong>Vor der Geburt:</strong> Vertrag und Reglement auf längeren Urlaub oder Aufstockung prüfen; Urlaubsplanung mit dem Arbeitgeber besprechen.</li>
+<li><strong>Bei der Geburt:</strong> Rahmenfrist von sechs Monaten beginnt; rechtliche Vaterschaft beziehungsweise Ehe mit der Mutter muss bestehen oder innerhalb der Frist entstehen.</li>
+<li><strong>Innerhalb von sechs Monaten:</strong> zwei Wochen Urlaub am Stück oder tageweise beziehen; nicht bezogene Tage verfallen danach.</li>
+<li><strong>Nach dem Bezug:</strong> Anmeldeformular bei der Ausgleichskasse einreichen, bei Angestellten über den Arbeitgeber, als Selbstständiger direkt.</li>
+<li><strong>Auszahlung:</strong> einmalige Zahlung an Arbeitgeber oder an Sie, sobald alle Tage bezogen sind oder die Frist abgelaufen ist.</li>
+<li><strong>Danach:</strong> Lohnabrechnung prüfen, Verfügung aufbewahren, Entschädigung in der Steuererklärung deklarieren.</li>
+</ol>
+
+<h2>Typische Fehler und Missverständnisse</h2>
+<p>Der erste Fehler ist anzunehmen, die Entschädigung komme automatisch: Ohne Antrag bei der Ausgleichskasse fliesst kein Geld. Der zweite Fehler ist, die Sechsmonatsfrist zu verpassen, weil der Urlaub «später ruhiger» wäre; nach Ablauf der Rahmenfrist ist der Anspruch weg. Der dritte Fehler ist zu glauben, 80 Prozent bedeute immer 80 Prozent des eigenen Lohnes: Ab 8'250 Franken Monatslohn greift das Maximum von 220 Franken pro Tag. Der vierte Fehler ist die Verwechslung mit der Adoptionsentschädigung, für die andere Regeln gelten. Der fünfte Fehler ist, die Entschädigung in der Steuererklärung zu vergessen: Sie ist steuerbares Einkommen.</p>
+
+<h2>Fazit</h2>
+<p>Die Vaterschaftsentschädigung gibt erwerbstätigen Vätern und der Ehefrau der Mutter zwei Wochen bezahlten Urlaub innerhalb von sechs Monaten nach der Geburt, entschädigt mit 80 Prozent des Einkommens und höchstens 220 Franken pro Tag, also maximal 3'080 Franken. Entscheidend sind die 9-und-5-Monate-Bedingung, der Antrag bei der Ausgleichskasse und der Blick in den eigenen Vertrag für allfällige Aufstockungen. Offizielle Informationen: <a href="https://www.bsv.admin.ch/de/eo-bei-vaterschaft" rel="nofollow">Bundesamt für Sozialversicherungen, EO bei Vaterschaft</a>. Allgemeine Information, keine Rechtsberatung.</p>
+
+<h2>Häufige Fragen zur Vaterschaftsentschädigung in der Schweiz</h2>
+<h3>Wie lange dauert der Vaterschaftsurlaub in der Schweiz?</h3>
+<p>Zwei Wochen, also zehn Arbeitstage beziehungsweise 14 Taggelder. Der Urlaub kann am Stück oder tageweise bezogen werden, muss aber innerhalb von sechs Monaten ab der Geburt genommen werden.</p>
+<h3>Wie hoch ist die Vaterschaftsentschädigung?</h3>
+<p>Sie beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens vor der Geburt, höchstens 220 Franken pro Tag. Für die zwei Wochen werden 14 Taggelder ausbezahlt, also höchstens 3'080 Franken.</p>
+<h3>Wer hat Anspruch auf die Entschädigung des andern Elternteils?</h3>
+<p>Der rechtliche Vater des Kindes beziehungsweise die Ehefrau der Mutter, wenn sie bei der Geburt erwerbstätig sind oder ein entsprechendes Taggeld beziehen, in den neun Monaten vor der Geburt AHV-versichert waren und mindestens fünf Monate erwerbstätig waren.</p>
+<h3>Muss ich die Vaterschaftsentschädigung beantragen?</h3>
+<p>Ja. Sie wird nicht automatisch ausbezahlt, sondern bei der zuständigen AHV-Ausgleichskasse beantragt – bei Arbeitnehmenden in der Regel über den Arbeitgeber, bei Selbstständigen direkt bei der eigenen Kasse.</p>
+<h3>Gibt es Vaterschaftsentschädigung bei Adoption?</h3>
+<p>Nein. Bei einer Adoption besteht kein Anspruch auf die Entschädigung des andern Elternteils; für adoptierende Eltern gibt es stattdessen die Adoptionsentschädigung mit eigenen Voraussetzungen.</p>
+
+<h2>Weiterrechnen</h2>
+<p><a href="index.html">Lohnrechner Schweiz</a> · <a href="mutterschaftsentschaedigung-schweiz-erklaert.html">Mutterschaftsentschädigung erklärt</a> · <a href="familienzulage-schweiz-erklaert.html">Familienzulage erklärt</a> · <a href="lohnabrechnung-schweiz-erklaert.html">Lohnabrechnung erklärt</a></p>
+</article>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.svg" alt="" width="36" height="36"><span>LohnRechner Schweiz</span></div>
+        <p class="small">Kostenloser Brutto-Netto-Rechner für die Schweiz 2026. Nettolohn berechnen mit AHV, ALV, BVG und Quellensteuer – für alle 26 Kantone.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Wissen</h4>
+        <ul>
+          <li><a href="index.html">Lohnrechner Schweiz</a></li>
+          <li><a href="lohnrechner-schweiz-erklaert.html">Lohnabzüge erklärt</a></li>
+          <li><a href="quellensteuer-kantone.html">Quellensteuer Kantone</a></li>
+          <li><a href="quellensteuer-zuerich-2026.html">Quellensteuer Zürich 2026</a></li>
+          <li><a href="quellensteuer-bern-2026.html">Quellensteuer Bern 2026</a></li>
+          <li><a href="quellensteuer-genf-2026.html">Quellensteuer Genf 2026</a></li>
+          <li><a href="quellensteuer-zug-2026.html">Quellensteuer Zug 2026</a></li>
+          <li><a href="quellensteuer-schwyz-2026.html">Quellensteuer Schwyz 2026</a></li>
+          <li><a href="quellensteuer-waadt-2026.html">Quellensteuer Waadt 2026</a></li>
+          <li><a href="quellensteuer-neuenburg-2026.html">Quellensteuer Neuenburg</a></li>
+          <li><a href="quellensteuer-jura-2026.html">Quellensteuer Jura 2026</a></li>
+          <li><a href="quellensteuer-luzern-2026.html">Quellensteuer Luzern 2026</a></li>
+          <li><a href="quellensteuer-aargau-2026.html">Quellensteuer Aargau 2026</a></li>
+          <li><a href="quellensteuer-freiburg-2026.html">Quellensteuer Freiburg 2026</a></li>
+          <li><a href="quellensteuer-basel-stadt-2026.html">Quellensteuer Basel-Stadt 2026</a></li>
+          <li><a href="quellensteuer-basel-landschaft-2026.html">Quellensteuer Basel-Landschaft 2026</a></li>
+          <li><a href="quellensteuer-uri-2026.html">Quellensteuer Uri 2026</a></li>
+          <li><a href="quellensteuer-obwalden-2026.html">Quellensteuer Obwalden 2026</a></li>
+          <li><a href="quellensteuer-nidwalden-2026.html">Quellensteuer Nidwalden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-ausserrhoden-2026.html">Quellensteuer Appenzell Ausserrhoden 2026</a></li>
+          <li><a href="quellensteuer-appenzell-innerrhoden-2026.html">Quellensteuer Appenzell Innerrhoden 2026</a></li>
+          <li><a href="quellensteuer-graubuenden-2026.html">Quellensteuer Graubünden 2026</a></li>
+          <li><a href="quellensteuer-thurgau-2026.html">Quellensteuer Thurgau 2026</a></li>
+          <li><a href="quellensteuer-tessin-2026.html">Quellensteuer Tessin 2026</a></li>
+          <li><a href="quellensteuer-wallis-2026.html">Quellensteuer Wallis 2026</a></li>
+          <li><a href="quellensteuer-solothurn-2026.html">Quellensteuer Solothurn 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Über uns</h4>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-jahr>2026</span> LohnRechner Schweiz. Alle Rechte vorbehalten.</span>
+      <span>Vereinfachte Berechnung, keine Steuerberatung. Alle Angaben ohne Gewähr.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um diese Website zuverlässig zu betreiben und zu verbessern. Details finden Sie in unserer <a href="cookie-richtlinie.html" style="color:#fff;text-decoration:underline">Cookie-Richtlinie</a>.</p>
+  <div class="row">
+    <button class="btn" id="cookie-ok" type="button">Akzeptieren</button>
+    <a class="btn ghost" href="cookie-richtlinie.html">Mehr erfahren</a>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
